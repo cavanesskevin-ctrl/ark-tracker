@@ -1141,7 +1141,7 @@ def ele_events(ele, start, end):
     """All (time, kind) with start < time <= end, in order."""
     open_s, closed_s = ele['open_min'] * 60, ele['closed_min'] * 60
     cycle = open_s + closed_s
-    first_open = ele['at'] if ele['state'] == 'open' else ele['at'] + closed_s
+    first_open = int(ele['at']) + (0 if ele['state'] == 'open' else closed_s)  # whole seconds, or ele_next finds the same one again
     out = []
     n = int((start - first_open) // cycle) - 1
     while first_open + n * cycle - ELE_WARN <= end:
