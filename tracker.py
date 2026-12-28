@@ -10,6 +10,9 @@ WEBHOOK_URL = os.environ.get('DISCORD_WEBHOOK', '').strip()
 BOT_TOKEN = os.environ.get('DISCORD_BOT_TOKEN', '').strip()
 # If set, the bot posts here itself and the webhook is not used
 CHANNEL_ID = os.environ.get('DISCORD_CHANNEL_ID', '').strip()
+# Optional separate channel: commands are only read and answered here, alerts stay in CHANNEL_ID
+COMMAND_CHANNEL_ID = os.environ.get('DISCORD_COMMAND_CHANNEL_ID', '').strip() or CHANNEL_ID
+POST_TO = {'channel': CHANNEL_ID}  # where bot messages go right now (switched while handling commands)
 BOT_NAME = os.environ.get('BOT_NAME', 'ARK Tracker')  # name shown on every message
 
 # Starting list -- only used the very first time; after that !add / !remove in Discord control it
@@ -44,7 +47,7 @@ def discord_message(method, body, msg_id=None):
     """Post (or edit msg_id) as the bot when a channel is set, otherwise through the webhook."""
     headers = {'User-Agent': DISCORD_UA}
     if use_bot():
-        url = f'{DISCORD_API}/channels/{CHANNEL_ID}/messages' + (f'/{msg_id}' if msg_id else '')
+        url = f'{DISCORD_API}/channels/{POST_TO["channel"]}/messages' + (f'/{msg_id}' if msg_id else '')
         headers['Authorization'] = f'Bot {BOT_TOKEN}'
         body = {k: v for k, v in body.items() if k != 'username'}  # webhook-only field
     else:
@@ -114,17 +117,17 @@ def bot_get(path):
 
 
 def get_channel_id():
-    # commands are read from the same channel the tracker posts to
+    # the command channel if one is set, otherwise the channel the tracker posts to
     try:
-        cid = CHANNEL_ID or http_json(WEBHOOK_URL, headers={'User-Agent': DISCORD_UA})['channel_id']
+        cid = COMMAND_CHANNEL_ID or http_json(WEBHOOK_URL, headers={'User-Agent': DISCORD_UA})['channel_id']
         me = bot_get('/users/@me')
         print(f'[commands] bot {me.get("username")} reading channel {cid}')
         bot_get(f'/channels/{cid}')  # fails here if the bot can't see the channel
         return cid
     except urllib.error.HTTPError as e:
         print(f'[commands] could not use channel: HTTP {e.code} {e.read()[:300]!r}')
-        send_to_discord(f'⚠️ Commands are off: the bot can\'t access this channel (HTTP {e.code}). '
-                        'Make sure the ARK Tracker bot is in the server and can view this channel.')
+        send_to_discord(f'⚠️ Commands are off: the bot can\'t access the command channel (HTTP {e.code}). '
+                        'Make sure the ARK Tracker bot is in the server and can view that channel.')
         return None
     except Exception as e:
         print(f'[commands] could not look up channel: {e}')
@@ -476,7 +479,15 @@ def handle_command(state, text):
 
 
 def check_commands(state, channel_id):
-    """Returns True if the server list changed."""
+    """Returns True if the server list changed. Replies go to the command channel."""
+    POST_TO['channel'] = COMMAND_CHANNEL_ID
+    try:
+        return read_commands(state, channel_id)
+    finally:
+        POST_TO['channel'] = CHANNEL_ID
+
+
+def read_commands(state, channel_id):
     last_id = state.get('last_msg_id')
     try:
         if last_id:
@@ -943,12 +954,16 @@ def update_board(state):
     ids = state.get('board')
     if not ids or not SALT_SERVERS or not LAST_LIST.get('servers'):
         return
-    for msg_id, page in zip(ids, board_pages(state)):
-        if not webhook_edit(msg_id, page):
-            state.pop('board', None)
-            send_to_discord('Salt board message was deleted, so the board is off. `!saltboard` to post it again.')
-            return
-        time.sleep(0.6)
+    POST_TO['channel'] = COMMAND_CHANNEL_ID  # the board lives where !saltboard was typed
+    try:
+        for msg_id, page in zip(ids, board_pages(state)):
+            if not webhook_edit(msg_id, page):
+                state.pop('board', None)
+                send_to_discord('Salt board message was deleted, so the board is off. `!saltboard` to post it again.')
+                return
+            time.sleep(0.6)
+    finally:
+        POST_TO['channel'] = CHANNEL_ID
 
 
 def saltboard_command(state, parts):
