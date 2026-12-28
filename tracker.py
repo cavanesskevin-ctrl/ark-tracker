@@ -516,7 +516,7 @@ def read_commands(state, channel_id):
             continue
         before = set(state['servers'])
         if handle_command(state, m.get('content', '')):
-            print(f'[commands] {m["author"].get("username")}: {m.get("content")}')
+            print(f'[commands] {m["content"].split()[0]}')  # logs are public: no names or details
             changed = changed or set(state['servers']) != before
     return changed
 
@@ -1229,6 +1229,29 @@ def ele_command(state, parts, now=None):
                     f'Last sync <t:{int(ele["at"])}:R> · {ele["open_min"]} min open, {ele["closed_min"]} min closed{ele_note(ele, now)}')
 
 
+# ---------- ARK library (build-templates, ini-pvp, dino-dex, item-and-resource-finder) ----------
+
+from library import library
+
+
+def library_api(method, path, body=None):
+    return http_json(DISCORD_API + path, method, body, timeout=15,
+                     headers={'Authorization': f'Bot {BOT_TOKEN}', 'User-Agent': DISCORD_UA})
+
+
+def fetch_text(url):
+    with urllib.request.urlopen(urllib.request.Request(url, headers=HEADERS), timeout=15) as r:
+        return r.read().decode('utf-8', 'replace')
+
+
+def library_step(state):
+    if use_bot():
+        library.read_channels(state, library_api, fetch_text)
+        key = library.post_next(state, library_api)
+        if key:
+            print(f'[library] posted {key}')
+
+
 # ---------- main loop ----------
 
 state = load_state()
@@ -1244,7 +1267,7 @@ reported_errors = set()
 
 while time.time() < end_at:
     # a bug in one part must never stop the whole tracker: log it, tell Discord once, keep going
-    for step in ('commands', 'gens', 'ele', 'servers', 'board', 'guide', 'welcome'):
+    for step in ('commands', 'gens', 'ele', 'servers', 'board', 'guide', 'welcome', 'library'):
         try:
             if step == 'commands' and channel_id and check_commands(state, channel_id):
                 next_server_check = 0  # new server added: check it right away
@@ -1262,6 +1285,8 @@ while time.time() < end_at:
                 sync_guide(state)
             elif step == 'welcome':
                 greet_new_members(state)
+            elif step == 'library':
+                library_step(state)
         except Exception as e:
             traceback.print_exc()
             key = f'{step}:{type(e).__name__}:{e}'
