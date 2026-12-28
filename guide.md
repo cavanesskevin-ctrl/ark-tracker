@@ -3,7 +3,7 @@ We're an ARK: Survival Ascended **Small Tribes PvP** tribe. Here's everything yo
 
 **1️⃣ First, do this**
 • Say hi in <#1586935300700242032> with your in-game name
-• Ask the **Tribe Owner** for your role: Scout, Trader, Breeder or Raid Leader
+• Ask any **Admin** for your role: Scout, Trader, Breeder or Raid Leader
 • Right-click <#1586935767916220446> → Notification Settings → **All Messages**, so you don't miss a raid
 
 **2️⃣ Where things go**
