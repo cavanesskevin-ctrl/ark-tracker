@@ -1068,6 +1068,60 @@ def servers_command(state, parts):
     print(f'[servers] posted {total} servers in {len(msgs)} messages')
 
 
+# ---------- new members: guide message + greeting ----------
+
+GUIDE_CHANNEL_ID = os.environ.get('DISCORD_GUIDE_CHANNEL_ID', '').strip()      # start-here
+WELCOME_CHANNEL_ID = os.environ.get('DISCORD_WELCOME_CHANNEL_ID', '').strip()  # where Discord says "X joined"
+GUIDE_FILE = 'guide.md'
+USER_JOIN = 7  # Discord's message type for "X joined the server"
+
+
+def bot_send(channel, body, msg_id=None):
+    POST_TO['channel'] = channel
+    try:
+        return discord_message('PATCH' if msg_id else 'POST', body, msg_id)
+    finally:
+        POST_TO['channel'] = CHANNEL_ID
+
+
+def sync_guide(state):
+    """Keep one guide message in start-here matching guide.md (edited in place when the file changes)."""
+    if not (use_bot() and GUIDE_CHANNEL_ID):
+        return
+    with open(GUIDE_FILE, encoding='utf-8') as f:
+        text = f.read().strip()
+    saved = state.get('guide') or {}
+    if saved.get('text') == text:
+        return
+    body = {'content': text, 'allowed_mentions': {'parse': []}}
+    try:
+        msg = bot_send(GUIDE_CHANNEL_ID, body, saved.get('id'))
+    except urllib.error.HTTPError as e:
+        if not (saved.get('id') and e.code == 404):
+            raise
+        msg = bot_send(GUIDE_CHANNEL_ID, body)  # the old message was deleted
+    state['guide'] = {'id': msg['id'], 'text': text}
+
+
+def greet_new_members(state):
+    if not (use_bot() and WELCOME_CHANNEL_ID and GUIDE_CHANNEL_ID):
+        return
+    last = state.get('welcome_last_id')
+    path = f'/channels/{WELCOME_CHANNEL_ID}/messages'
+    if not last:  # first run: don't greet people who joined earlier
+        msgs = bot_get(path + '?limit=1')
+        state['welcome_last_id'] = msgs[0]['id'] if msgs else '1'
+        return
+    for m in sorted(bot_get(f'{path}?after={last}&limit=50'), key=lambda m: int(m['id'])):
+        state['welcome_last_id'] = m['id']
+        who = m.get('author', {})
+        if m.get('type') != USER_JOIN or who.get('bot'):
+            continue
+        bot_send(WELCOME_CHANNEL_ID, {
+            'content': f'👋 Welcome <@{who["id"]}>! Read <#{GUIDE_CHANNEL_ID}> first, it has everything you need.',
+            'allowed_mentions': {'users': [who['id']]}})
+
+
 # ---------- main loop ----------
 
 state = load_state()
@@ -1083,7 +1137,7 @@ reported_errors = set()
 
 while time.time() < end_at:
     # a bug in one part must never stop the whole tracker: log it, tell Discord once, keep going
-    for step in ('commands', 'gens', 'servers', 'board'):
+    for step in ('commands', 'gens', 'servers', 'board', 'guide', 'welcome'):
         try:
             if step == 'commands' and channel_id and check_commands(state, channel_id):
                 next_server_check = 0  # new server added: check it right away
@@ -1095,6 +1149,10 @@ while time.time() < end_at:
             elif step == 'board' and time.time() >= next_board:
                 next_board = time.time() + BOARD_SECONDS
                 update_board(state)
+            elif step == 'guide':
+                sync_guide(state)
+            elif step == 'welcome':
+                greet_new_members(state)
         except Exception as e:
             traceback.print_exc()
             key = f'{step}:{type(e).__name__}:{e}'

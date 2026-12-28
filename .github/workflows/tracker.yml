@@ -22,6 +22,8 @@ jobs:
     timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main  # newest saved state, not the one from when this run was queued
 
       - uses: actions/setup-python@v5
         with:
@@ -33,6 +35,8 @@ jobs:
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
           DISCORD_CHANNEL_ID: '1586935528396300379'  # ark-tracker in 404 Base Not Found
           DISCORD_COMMAND_CHANNEL_ID: '1586940586123067482'  # private tracker-commands
+          DISCORD_GUIDE_CHANNEL_ID: '1586943390530928711'  # start-here
+          DISCORD_WELCOME_CHANNEL_ID: '1586935300700242032'  # general
           SALT_DATA: ${{ secrets.SALT_DATA }}
           RUN_SECONDS: ${{ inputs.run_seconds || '19800' }}
         run: python -u tracker.py
