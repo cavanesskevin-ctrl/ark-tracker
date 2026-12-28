@@ -87,9 +87,11 @@ YLZ3ciHcy_A|Cliff platform starter base|Etholdir|Oct 2024|Not PvP specific. OLD:
 BUILD_TAGS = ['Importable', 'Video', 'Starter', 'Rathole', 'Cave', 'Turret Tower', 'FOB', 'Bunker', 'Defense Parts',
               'Raid Dino', 'Water', 'Dragontopia', 'Over cap', 'Check rules', 'Outdated?', 'Guide']
 INI_TAGS = ['Max Visibility', 'Max FPS', 'Night', 'Underwater', 'Raid', 'Light', 'Reset', 'Console Safe', 'Check rules',
-            'Tested', 'Broken']
+            'Tested', 'Broken', 'Community', 'Archive']
 STEAM = 'https://steamcommunity.com/'
 INIS = [
+    ('404 main INI', 'Ours, minus see-through and tree/rock hiding', ['Max Visibility', 'Max FPS', 'Raid', 'Check rules'], '', '',
+     'r.grass.DesityQualityLevel 0 | grass.sizeScale 0 | r.ShadowQuality 0 | r.Water.SingleLayer.OptimizedClear 0 | r.Lumen.Reflections.Allow 0 | r.EarlyZPass 0 | r.AOOverwriteSceneColor 0 | r.Lumen.Reflections.Contrast 0 | wp.Runtime.HLOD.ForceDisable 1 | r.Color.Grading 0 | r.MotionBlur.Amount 0 | r.Fog 0 | r.DistanceFieldShadowing 0 | r.LightCulling.Quality 0 | sg.FoliageQuality 0 | r.Water.SingleLayer.Reflection 0 | r.LightShaftQuality 0 | sg.TextureQuality 0 | r.BloomQuality 0 | r.Water.SingleLayer 0 | wp.Runtime.HLOD 0 | r.VolumetricFog 0 | r.SkylightIntensityMultiplier 3 | r.Shadow.CSM.MaxCascades 0 | r.Nanite.MaxPixelsPerEdge 3 | r.PostProcessing.DisableMaterials 1 | r.ContactShadows 0 | r.VolumetricCloud 0 | sg.GlobalIlluminationQuality 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | r.SSR.Quality 1 | r.HFShadowQuality 0 | fx.niagara.emitter.maxgpubufferelements 0 | r.VT.EnableFeedback 0 | r.mipmaplodbias 0 | R.lumen.hardwareraytracing 0 | R.fidelityfx.fsr3.reactivemaskreflectionscale 0 | R.raytracing.reflections.directlighting 0 | r.MaxAnisotropy 1 | r.LensFlareQuality 0 | r.FidelityFX.FSR3.UseNativeDX12 1 | grass.densityscale 0 | r.depthoffieldquality 0 | r.materialqualitylevel 2 | r.lumen.screenprobegather.radiancecache.proberesolution 16 | r.vsync 0 | r.Shading.FurnaceTest.SampleCount 0 | r.SkyAtmosphere 1 | r.Tonemapper.Sharpen 3 | r.nanite.vsmmeshshaderrasterization 0 | r.dynamicglobalilluminationmethod 0 | r.Shadow.Virtual.Enable 0 | r.ScreenPercentage 100 | r.Streaming.PoolSize 1 | r.detailmode 0 | slate.contrast 2 | stat fps | gamma 2.8 | Slate.GlobalScrollAmount 50 | r.Lumen.DiffuseIndirect.Allow 1 | r.Lumen.ScreenProbeGather.ScreenTraces 0 | r.AOverwriteSceneColor 1 | fx.EnableNiagaraSpriteRendering 0 | r.MinRoughnessOverride 1 | grass.DisableDynamicShadows 1 | r.LightShafts 0 | FX.MaxCPUParticlesPerEmitter 1'),
     ('Max visibility', 'Our own mix for seeing players through grass, fog and shadow', ['Max Visibility', 'Raid'], '', '',
      'grass.sizeScale 0 | grass.densityScale 0 | sg.FoliageQuality 0 | r.Fog 0 | r.VolumetricFog 0 | r.VolumetricCloud 0 | r.LightShaftQuality 0 | r.BloomQuality 0 | r.ShadowQuality 0 | r.ContactShadows 0 | r.DistanceFieldShadowing 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Lumen.Reflections.Allow 0 | r.Water.SingleLayer.Reflection 0 | wp.Runtime.HLOD 0 | r.SkylightIntensityMultiplier 4 | gamma 3'),
     ('Tobalo PvP 2026', 'Newest PvP set we have, made for Small Tribes. Try this one first', ['Max Visibility', 'Raid'], 'Tobalo 84', YT + 'nnTjM1ctXZE',
@@ -183,6 +185,36 @@ forum.append({'key': 'read-first', 'forum': 'builds', 'title': '📌 READ FIRST 
               '• **Outdated?** = 2023 or 2024 video, the game has changed since.\n\n'
               'Every build starts as **Untested by us**. Use 👍 and 👎 so we learn what really works.'})
 
+# INIs people shared on Discord, from build_found_inis.py. No server or player names: this repo is public.
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'found_inis.json'), encoding='utf-8') as f:
+    FOUND = json.load(f)
+CUT = '✂️ Some commands were taken out (tree and rock removal, see-through, or only right for one PC)\n'
+parts = []
+for year in sorted(FOUND['archive']):
+    entries, key = FOUND['archive'][year], f'ini-archive-{year}'
+    chunks, cur = [], ''
+    for i, e in enumerate(entries, 1):
+        block = f"**{year} #{i}** · {e['last']}" + (' · ⚠️ ' + ', '.join(e['risk']) if e['risk'] else '') + (' · ✂️' if e['cut'] else '') + f"\n```\n{e['cmd']}\n```\n"
+        assert len(block) <= 2000, len(block)
+        if len(cur) + len(block) > 1995:
+            chunks.append(cur)
+            cur = ''
+        cur += block
+    chunks.append(cur)
+    forum.append({'key': key, 'forum': 'ini', 'title': f'🗃️ Archive {year} · {len(entries)} more INIs', 'tags': ['Archive'], 'text':
+                  f'**INIs shared on Discord in {year}**\nOne-offs that few people shared, newest first.' +
+                  (' Old ones may no longer work after game updates.' if year < '2026' else '') +
+                  '\n⚠️ = check the server rules first · ✂️ = we took out tree or rock removal, see-through, or one-PC-only commands\n**All UNTESTED by us.**'})
+    parts += [{'key': f'{key}-{i}', 'thread': key, 'text': c.strip()} for i, c in enumerate(chunks, 1)]
+for m in reversed(FOUND['main']):
+    kind = next((t for t in ('Max Visibility', 'Max FPS', 'Light') if t in m['tags']), 'Mixed')
+    forum.append({'key': f"ini-shared-{m['n']}", 'forum': 'ini', 'title': f"Shared #{m['n']} · {kind} · {m['count']} commands",
+                  'tags': ['Community'] + m['tags'], 'react': ['👍', '👎'], 'text':
+                  f"**Shared #{m['n']}**\n📝 {'; '.join(m['what']).capitalize()}\n```\n{m['cmd']}\n```" +
+                  (f"⚠️ Check the server rules first: {', '.join(m['risk'])}\n" if m['risk'] else '') + (CUT if m['cut'] else '') +
+                  f"Source: shared on Discord, posted {m['seen']} times (near copies counted), last seen {m['last']}\n" +
+                  '**UNTESTED by us.** 👍 works on Official · 👎 broken'})
+
 for name, note, tags, by, src, cmd in reversed(INIS):
     forum.append({'key': 'ini-' + name.lower().replace(' ', '-'), 'forum': 'ini', 'title': name, 'tags': tags, 'react': ['👍', '👎'], 'text':
                   f'**{name}**\n📝 {note}\n```\n{cmd}\n```' + (f'Source: {by}, <{src}>\n' if src else '')
@@ -228,6 +260,7 @@ for n in sorted(res):
 sheet.append('• **Gold Ore**: on the drifting Golden Isles, no fixed spot')
 sheet.append('More spots and the nearest watchtower: `!resource metal`')
 messages[2]['text'] = '\n'.join(sheet)
+messages += parts
 
 out = {'tags': {'builds': BUILD_TAGS, 'ini': INI_TAGS}, 'forum': forum, 'messages': messages,
        'dragons': {n: {'tame': t, 'pvp': p} for n, (t, p) in DRAGONS.items()}}

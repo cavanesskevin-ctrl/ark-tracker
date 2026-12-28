@@ -399,6 +399,7 @@ def forum_tags(state, forum, api):
 
 
 _existing = {}
+_thread_text = {}
 
 
 def existing_threads(forum, api):
@@ -443,7 +444,16 @@ def post_next(state, api, now=None):
         for p in POSTS['messages']:
             if p['key'] in done:
                 continue
-            cid = {'dino': DINO_CHANNEL, 'item': ITEM_CHANNEL}[p['channel']]
+            if p.get('thread'):
+                cid = done[p['thread']]
+                if cid not in _thread_text:  # already there after a lost state file?
+                    _thread_text[cid] = {x['content'].split('\n')[0]: x['id'] for x in api('GET', f'/channels/{cid}/messages?limit=100')}
+                there = _thread_text[cid].get(p['text'].split('\n')[0])
+                if there:
+                    done[p['key']] = there
+                    return p['key']
+            else:
+                cid = {'dino': DINO_CHANNEL, 'item': ITEM_CHANNEL}[p['channel']]
             m = api('POST', f'/channels/{cid}/messages', {'content': p['text'], 'flags': SILENT | NO_EMBED,
                                                           'allowed_mentions': {'parse': []}})
             done[p['key']] = m['id']

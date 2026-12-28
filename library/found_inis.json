@@ -1,0 +1,3275 @@
+{
+ "main": [
+  {
+   "n": 1,
+   "cmd": "r.fog 0 | r.volumetricfog 0 | r.volumetriccloud 0 | grass.sizescale 0 | r.water.singlelayer.reflection 0 | r.shadowquality 0 | r.shadow.virtual.enable 0 | r.nanite.maxpixelsperedge 4 | ark.convertgroundclutter 0 | r.dynamicglocalilluminationmethod 0 | gamma 2 | r.lumen.diffuseindirect.allow 0 | r.lightshaftquality 0",
+   "count": 13,
+   "seen": 66,
+   "last": "2026-11",
+   "tags": [
+    "Max Visibility"
+   ],
+   "what": [
+    "clears fog, grass and shadows"
+   ],
+   "risk": [],
+   "cut": false
+  },
+  {
+   "n": 2,
+   "cmd": "r.Lumen.DiffuseIndirect.Allow 1 | r.SkyAtmosphere 1 | r.Lumen.ScreenProbeGather.ScreenTraces 0 | r.AOverwriteSceneColor 1 | grass.sizeScale 0 | r.SkylightIntensityMultiplier 3 | r.Lumen.Reflections.Contrast 0 | fx.EnableNiagaraSpriteRendering 0 | r.volumetriccloud 0 | r.VolumetricFog 0 | r.fog 0 | grass.densityscale 0 | r.PostProcessing.DisableMaterials 1 | r.shadowquality 0 | r.DistanceFieldShadowing 0 | r.Shadow.Virtual.Enable 0 | r.MinRoughnessOverride 1 | r.LightShaftQuality 0 | r.Nanite.MaxPixelsPerEdge 3 | grass.DisableDynamicShadows 1 | r.BloomQuality 0 | r.ScreenPercentage 100 | r.Tonemapper.Sharpen 3 | r.LightCulling.Quality 0 | r.Water.SingleLayer 0 | wp.Runtime.HLOD 0 | sg.texturequality 0 | r.lumen.screenprobegather.radiancecache.proberesolution 16 | r.depthoffieldquality 0 | r.LightShafts 0 | r.Lumen.Reflections.Allow 0 | r.mipmaplodbias 0 | gamma 2.8 | r.Water.SingleLayer.Reflection 0 | r.dynamicglobalilluminationmethod 0 | r.contactshadows 0 | r.vsync 0 | sg.FoliageQuality 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | sg.GlobalIlluminationQuality 0 | r.AOOverwriteSceneColor 0 | r.VT.EnableFeedback 0 | FX.MaxCPUParticlesPerEmitter 1",
+   "count": 43,
+   "seen": 60,
+   "last": "2026-10",
+   "tags": [
+    "Max Visibility",
+    "Max FPS",
+    "Check rules"
+   ],
+   "what": [
+    "clears fog, grass and shadows",
+    "cuts lighting or textures for frames"
+   ],
+   "risk": [
+    "turns off screen effects",
+    "hides the water surface",
+    "hides some fire and smoke"
+   ],
+   "cut": true
+  },
+  {
+   "n": 3,
+   "cmd": "grass.sizeScale 0 | r.volumetriccloud 0 | r.Water.SingleLayer.Reflection 0 | r.shadowquality 0 | r.Shadow.Virtual.Enable 0 | r.dynamicglobalilluminationmethod 0 | r.contactshadows 0 | r.mipmaplodbias 0 | r.lumen.screenprobegather.radiancecache.proberesolution 16 | sg.texturequality 0 | r.vsync 0 | r.Nanite.MaxPixelsPerEdge 3 | r.VolumetricFog 0 | sg.FoliageQuality 0 | r.BloomQuality 0 | r.Tonemapper.Sharpen 3 | r.fog 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | sg.GlobalIlluminationQuality 0 | r.SkyAtmosphere 1 | r.AOOverwriteSceneColor 0 | r.VT.EnableFeedback 0",
+   "count": 22,
+   "seen": 74,
+   "last": "2026-09",
+   "tags": [
+    "Max Visibility",
+    "Max FPS"
+   ],
+   "what": [
+    "clears fog, grass and shadows",
+    "cuts lighting or textures for frames"
+   ],
+   "risk": [],
+   "cut": true
+  },
+  {
+   "n": 4,
+   "cmd": "grass.sizeScale 0 | r.volumetriccloud 0 | r.Water.SingleLayer.Reflection 0 | r.shadowquality 0 | r.Shadow.Virtual.Enable 0 | r.contactshadows 0 | r.mipmaplodbias 0 | r.lumen.screenprobegather.radiancecache.proberesolution 16 | sg.texturequality 0 | r.vsync 0 | r.VolumetricFog 0 | r.BloomQuality 0 | r.Tonemapper.Sharpen 3 | r.fog 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | r.AOOverwriteSceneColor 1 | r.VT.EnableFeedback 0 | r.Lumen.ScreenProbeGather.ScreenTraces 0 | r.AOverwriteSceneColor 1 | r.SkyAtmosphere 0 | r.SkylightIntensityMultiplier 1 | r.Lumen.Reflections.Contrast 0 | fx.EnableNiagaraSpriteRendering 0 | r.fidelityFX.FI.enabled 0 | r.PostProcessing.DisableMaterials 1 | r.ScreenPercentage 100 | wp.Runtime.HLOD 0 | r.lightshaftquality 0 | r.depthoffieldquality 0",
+   "count": 29,
+   "seen": 21,
+   "last": "2026-10",
+   "tags": [
+    "Max Visibility",
+    "Max FPS",
+    "Check rules"
+   ],
+   "what": [
+    "clears fog, grass and shadows",
+    "cuts lighting or textures for frames"
+   ],
+   "risk": [
+    "turns off screen effects",
+    "hides some fire and smoke",
+    "removes the sky"
+   ],
+   "cut": true
+  },
+  {
+   "n": 5,
+   "cmd": "sg.FoliageQuality 0 | sg.TextureQuality 0 | r.Shading.FurnaceTest.SampleCount 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Water.SingleLayer.Reflection 0 | r.ShadowQuality 0 | r.ContactShadows 0 | r.depthoffieldquality 0 | r.Fog 0 | r.bloomquality 0 | r.LightCulling.Quality 0 | r.SkyAtmosphere 0 | r.Lumen.Reflections.Allow 1 | r.Lumen.DiffuseIndirect.Allow 1 | r.Shadow.Virtual.Enable 0 | r.DistanceFieldShadowing 1 | r.Shadow.CSM.MaxCascades 0 | r.SkylightIntensityMultiplier 3 | grass.sizescale 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | sg.GlobalIlluminationQuality 1 | r.Nanite.MaxPixelsPerEdge 2 | r.Tonemapper.Sharpen 2 | r.SkyLight.RealTimeReflectionCapture 0 | r.EyeAdaptation.BlackHistogramBucketInfluence 0 | r.Lumen.Reflections.Contrast -4 | r.LightMaxDrawDistanceScale -1 | r.Lumen.ScreenProbeGather.DirectLighting 1 | r.Color.Grading 0 | fx.MaxNiagaraGPUParticlesSpawnPerFrame 0 | r.SkyLightingQuality 1 | r.vt.enablefeedback 0 | GAMMA 4 | r.dynamicglobalilluminationmethod 1 | r.AOOverwriteSceneColor 0 | r.NGX.DLSS.Enable 1 | wp.Runtime.HLOD 0 | r.ScreenPercentage 100 | wp.Runtime.HLOD.ForceDisable 1",
+   "count": 40,
+   "seen": 34,
+   "last": "2026-12",
+   "tags": [
+    "Max Visibility",
+    "Max FPS",
+    "Check rules"
+   ],
+   "what": [
+    "clears fog, grass and shadows",
+    "cuts lighting or textures for frames"
+   ],
+   "risk": [
+    "removes the sky"
+   ],
+   "cut": true
+  },
+  {
+   "n": 6,
+   "cmd": "sg.FoliageQuality 0 | r.BloomQuality 0 | r.LightShaftQuality 0 | r.Nanite.MaxPixelsPerEdge 6 | r.DynamicGlobalIlluminationMethod 2 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.ShadowQuality 0 | r.ContactShadows 0 | r.Shadow.Virtual.Enable 50 | r.DistanceFieldShadowing 0 | r.Shadow.CSM.MaxCascades 0",
+   "count": 12,
+   "seen": 26,
+   "last": "2025-06",
+   "tags": [
+    "Light"
+   ],
+   "what": [
+    "mixed graphics changes"
+   ],
+   "risk": [],
+   "cut": true
+  },
+  {
+   "n": 7,
+   "cmd": "r.Lumen.HardwareRayTracing 0 | r.Lumen.Reflections.Allow 0 | r.RayTracing.Reflections.DirectLighting 0 | r.FidelityFX.FSR3.ReactiveMaskReflectionScale 0 | r.BloomQuality 0 | r.ContactShadows 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.DynamicGlobalIlluminationMethod 0 | r.Shadow.CSM.MaxCascades 0",
+   "count": 10,
+   "seen": 10,
+   "last": "2025-10",
+   "tags": [
+    "Max FPS"
+   ],
+   "what": [
+    "cuts lighting or textures for frames"
+   ],
+   "risk": [],
+   "cut": false
+  },
+  {
+   "n": 8,
+   "cmd": "r.ContactShadows 0 | r.DynamicGlobalIlluminationMethod 2 | r.Nanite.MaxPixelsPerEdge 4 | r.Shadow.CSM.MaxCascades 0 | r.ShadowQuality 0 | r.VolumetricCloud 0 | r.volumetricfog 0 | r.Water.SingleLayer.Reflection 0",
+   "count": 8,
+   "seen": 53,
+   "last": "2026-06",
+   "tags": [
+    "Light"
+   ],
+   "what": [
+    "short and simple"
+   ],
+   "risk": [],
+   "cut": true
+  },
+  {
+   "n": 9,
+   "cmd": "r.Shadow.Virtual.Enable 0 | r.ContactShadows 0 | r.shadowquality 0 | r.fidelityfx.fi.enabled 0 | r.Lumen.DiffuseIndirect.Allow 1 | grass.SizeScale 0 | r.Water.SingleLayer.Reflection 0 | r.LightShaftQuality 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.bloomquality 0 | r.Lumen.Reflections.Allow 0 | r.Shadow.CSM.MaxCascades 0 | sg.FoliageQuality 0 | sg.texturequality 0 | r.DistanceFieldShadowing 0 | r.Nanite.MaxPixelsPerEdge 2 | r.PostProcessing.DisableMaterials 1 | r.depthoffieldquality 0 | r.fog 0 | r.lightshafts 0 | r.LightCulling.Quality 1 | r.SkylightIntensityMultiplier 3 | r.Shading.FurnaceTest.SampleCount 0 | r.ScreenPercentage 50 | r.detailmode 0 | r.viewdistance 0 | r.Water.SingleLayer 0 | wp.Runtime.HLOD 0 | wp.Runtime.HLOD.ForceDisable 1 | r.Tonemapper.Sharpen 2 | r.color.grading 0 | r.AOOverwriteSceneColor 0 | r.VT.EnableFeedback 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | r.Lumen.Reflections.Contrast 0 | r.LightMaxDrawDistanceScale -1 | r.Lumen.ScreenProbeGather.DirectLighting 1 | ark.convertgroundclutter 0 | gamma 3.3 | r.Lumen.ScreenProbeGather.ScreenTraces 0 | grass.densityscale 0 | grass.DisableDynamicShadows 1 | r.MinRoughnessOverride 1 | r.mipmaplodbias 0 | r.dynamicglobalilluminationmethod 1 | r.vsync 0 | FX.MaxCPUParticlesPerEmitter 1 | ark.miniconsize 0 | r.skyatmosphere 0 | t.MaxFPS 60 | r.VT.poolsizescale 0",
+   "count": 52,
+   "seen": 6,
+   "last": "2026-08",
+   "tags": [
+    "Max Visibility",
+    "Max FPS",
+    "Check rules"
+   ],
+   "what": [
+    "clears fog, grass and shadows",
+    "renders at 50% resolution, so it looks blurry"
+   ],
+   "risk": [
+    "turns off screen effects",
+    "hides the water surface",
+    "removes the sky"
+   ],
+   "cut": true
+  },
+  {
+   "n": 10,
+   "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.shadowquality 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | wp.Runtime.HLOD.ForceDisable 1 | r.Lumen.Reflections.Contrast -4 | r.Lumen.Reflections.Allow 1 | grass.sizeScale 0 | r.DistanceFieldShadowing 0 | r.Shadow.Virtual.Enable 0 | r.MinRoughnessOverride 1 | r.lightshaftquality 0 | r.Nanite.MaxPixelsPerEdge 4 | grass.DisableDynamicShadows 1 | r.BloomQuality 0 | r.Water.SingleLayer 0 | r.Lumen.ScreenProbeGather.ScreenTraces 0 | r.depthoffieldquality 0 | r.MipMapLODBias 0 | r.foliage.WPODisableMultiplier 1 | r.foliage.AutoBoundsWPODisableMax 1 | r.VT.EnableFeedback 0 | r.Shadow.CSM.MaxCascades 0 | r.Water.SingleLayer.Reflection 0 | fx.EnableNiagaraSpriteRendering 0 | r.AOOverwriteSceneColor 1 | r.dynamicglobalilluminationmethod 1 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.skylightintensitymultiplier 5 | r.SkyAtmosphere 1 | r.LightMaxDrawDistanceScale -1 | r.ScreenPercentage 100 | r.ContactShadows 0 | r.Fog 0 | r.Nanite.Tessellation 0",
+   "count": 35,
+   "seen": 7,
+   "last": "2026-11",
+   "tags": [
+    "Max Visibility",
+    "Check rules"
+   ],
+   "what": [
+    "clears fog, grass and shadows"
+   ],
+   "risk": [
+    "hides the water surface",
+    "hides some fire and smoke"
+   ],
+   "cut": true
+  },
+  {
+   "n": 11,
+   "cmd": "r.Tonemapper.Sharpen 0 | r.VolumetricCloud 0 | r.SkyAtmosphere 1 | r.Fog 0 | r.shadowquality 0 | r.Shadow.Virtual.Enable 0 | grass.sizescale 0 | r.SkylightIntensityMultiplier 3 | r.Nanite.MaxPixelsPerEdge 2 | r.Water.SingleLayer.Reflection 0 | r.LightShaftQuality 0 | r.ScreenPercentage 100 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | r.detailmode 0 | fx.MaxNiagaraGPUParticlesSpawnPerFrame 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.VT.EnableFeedback 0 | r.globalmindirectionallightangle 200 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Water.SingleLayer 0 | grass.densityscale 0 | r.VolumetricFog 0 | sg.GlobalIlluminationQuality 2 | r.Shadow.CSM.MaxCascades 0 | r.DistanceFieldShadowing 0 | r.ContactShadows 0 | wp.Runtime.HLOD 0 | gamma 3",
+   "count": 29,
+   "seen": 15,
+   "last": "2026-09",
+   "tags": [
+    "Max Visibility",
+    "Check rules"
+   ],
+   "what": [
+    "clears fog, grass and shadows"
+   ],
+   "risk": [
+    "hides the water surface"
+   ],
+   "cut": true
+  },
+  {
+   "n": 12,
+   "cmd": "grass.sizescale 0 | r.VolumetricCloud 0 | r.Water.SingleLayer.Reflection 0 | r.ShadowQuality 0 | r.Shadow.Virtual.Enable 0 | r.dynamicglobalilluminationmethod 1 | r.ContactShadows 0 | r.mipmaplodbias 0 | r.lumen.screenprobegather.radiancecache.proberesolution 16 | sg.TextureQuality 0 | r.vsync 0 | r.Nanite.MaxPixelsPerEdge 2 | r.VolumetricFog 0 | sg.FoliageQuality 0 | r.bloomquality 0 | r.Tonemapper.Sharpen 2 | r.Fog 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | sg.GlobalIlluminationQuality 1 | r.SkyAtmosphere 0 | r.AOOverwriteSceneColor 1 | r.VT.EnableFeedback 0 | r.Lumen.Reflections.Contrast -4 | r.Shading.FurnaceTest.SampleCount 0 | r.depthoffieldquality 0 | r.LightCulling.Quality 0 | r.Lumen.Reflections.Allow 1 | r.Lumen.DiffuseIndirect.Allow 1 | r.DistanceFieldShadowing 1 | r.Shadow.CSM.MaxCascades 0 | r.SkylightIntensityMultiplier 1 | r.SkyLight.RealTimeReflectionCapture 0 | r.EyeAdaptation.BlackHistogramBucketInfluence 0 | r.LightMaxDrawDistanceScale -1 | r.Lumen.ScreenProbeGather.DirectLighting 1 | r.Color.Grading 0 | fx.MaxNiagaraGPUParticlesSpawnPerFrame 50 | fx.EnableNiagaraSpriteRendering 0 | r.SkyLightingQuality 1 | grass.densityscale 0 | r.fidelityfx.fsr3.enabled 0 | r.fidelityfx.fsr3.qualitymode 0 | r.fidelityfx.fi.enabled 0 | r.EyeAdaptationQuality 0",
+   "count": 44,
+   "seen": 14,
+   "last": "2026-07",
+   "tags": [
+    "Max Visibility",
+    "Max FPS",
+    "Check rules"
+   ],
+   "what": [
+    "clears fog, grass and shadows",
+    "cuts lighting or textures for frames"
+   ],
+   "risk": [
+    "hides some fire and smoke",
+    "removes the sky"
+   ],
+   "cut": true
+  },
+  {
+   "n": 13,
+   "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | sg.GlobalIlluminationQuality 1 | r.SkylightIntensityMultiplier 3 | r.Shadow.Virtual.Enable 0 | r.Shadow.CSM.MaxCascades 0 | r.DistanceFieldShadowing 1 | r.ContactShadows 0 | wp.Runtime.HLOD 0 | r.Nanite.MaxPixelsPerEdge 1 | r.PostProcessing.DisableMaterials 1",
+   "count": 11,
+   "seen": 24,
+   "last": "2025-02",
+   "tags": [
+    "Check rules"
+   ],
+   "what": [
+    "mixed graphics changes"
+   ],
+   "risk": [
+    "turns off screen effects"
+   ],
+   "cut": true
+  },
+  {
+   "n": 14,
+   "cmd": "Grass.sizescale 0 | R.shadowquality 0 | R.volumetricfog 0 | R.volumetriccloud 0 | R.fog 0",
+   "count": 5,
+   "seen": 25,
+   "last": "2026-10",
+   "tags": [
+    "Max Visibility",
+    "Light"
+   ],
+   "what": [
+    "clears fog, grass and shadows",
+    "short and simple"
+   ],
+   "risk": [],
+   "cut": false
+  },
+  {
+   "n": 15,
+   "cmd": "r.fog 0 | r.volumetricfog 0 | r.volumetriccloud 0 | grass.SizeScale 0 | r.water.singlelayer.reflection 0 | r.shadowquality 0 | r.shadow.virtual.enable 0 | r.Nanite.MaxPixelsPerEdge 2 | ark.convertgroundclutter 0 | r.dynamicglocalilluminationmethod 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.lightshaftquality 0 | r.Tonemapper.Sharpen 2 | r.screenpercentage 100 | sg.FoliageQuality 0 | sg.TextureQuality 0 | wp.Runtime.HLOD 0 | r.Shading.FurnaceTest 0 | r.Shading.FurnaceTest.SampleCount 0 | r.ContactShadows 0 | r.depthoffieldquality 0 | r.LightShafts 0 | r.BloomQuality 0 | r.LightCulling.Quality 0 | r.SkyAtmosphere 0 | r.Lumen.Reflections.Allow 0 | r.DistanceFieldShadowing 1 | r.Shadow.CSM.MaxCascades 0 | r.SkylightIntensityMultiplier 3 | r.dynamicglobalilluminationmethod 0 | r.MipMapLODBias 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | gamma 3 | r.VT.EnableFeedback 0 | FX.MaxCPUParticlesPerEmitter 0 | r.AOOverwriteSceneColor 0 | r.VSync 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0",
+   "count": 38,
+   "seen": 28,
+   "last": "2026-08",
+   "tags": [
+    "Max Visibility",
+    "Max FPS",
+    "Check rules"
+   ],
+   "what": [
+    "clears fog, grass and shadows",
+    "cuts lighting or textures for frames"
+   ],
+   "risk": [
+    "flattens all lighting",
+    "removes the sky"
+   ],
+   "cut": true
+  },
+  {
+   "n": 16,
+   "cmd": "r.VolumetricCloud 0 | r.Fog 0 | r.Nanite.MaxPixelsPerEdge 4 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.DynamicGlobalIlluminationMethod 2 | r.Lumen.DiffuseIndirect.Allow 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.Reflections.Water.Allow 0 | r.ShadowQuality 0",
+   "count": 9,
+   "seen": 16,
+   "last": "2026-06",
+   "tags": [
+    "Light"
+   ],
+   "what": [
+    "short and simple"
+   ],
+   "risk": [],
+   "cut": true
+  },
+  {
+   "n": 17,
+   "cmd": "r.VolumetricCloud 0 | Grass.SizeScale 0 | Grass.DensityScale 0 | r.Water.SingleLayer.Reflection 0 | r.VolumetricFog 0 | r.Fog 0 | r.ShadowQuality 5 | r.SkylightIntensityMultiplier 3 | r.BloomQuality 0 | r.LensFlareQuality 0",
+   "count": 10,
+   "seen": 7,
+   "last": "2025-02",
+   "tags": [
+    "Max Visibility"
+   ],
+   "what": [
+    "clears fog and grass"
+   ],
+   "risk": [],
+   "cut": false
+  },
+  {
+   "n": 18,
+   "cmd": "r.DynamicGlobalIlluminationMethod 2 | r.Nanite.MaxPixelsPerEdge 4 | r.Shadow.CSM.MaxCascades 0 | r.VolumetricCloud 0",
+   "count": 4,
+   "seen": 4,
+   "last": "2026-07",
+   "tags": [
+    "Light"
+   ],
+   "what": [
+    "short and simple"
+   ],
+   "risk": [],
+   "cut": false
+  },
+  {
+   "n": 19,
+   "cmd": "r.grass.DesityQualityLevel 0 | grass.sizeScale 0 | r.Nanite.MaxPixelsPerEdge 2 | r.Shadow.Virtual.Enable 0 | r.shadowquality 0 | r.Water.SingleLayer.OptimizedClear 0 | r.Lumen.Reflections.Allow 0 | r.EarlyZPass 0 | r.SkylightIntensityMultiplier 3 | r.Lumen.Reflections.Contrast 0 | wp.Runtime.HLOD.ForceDisable 1 | r.Color.Grading 0 | r.MotionBlur.Amount 0 | r.Fog 0 | r.DistanceFieldShadowing 1 | r.LightCulling.Quality 0 | sg.FoliageQuality 0 | r.Water.SingleLayer.Reflection 0 | r.LightShaftQuality 0 | sg.TextureQuality 0 | r.BloomQuality 0 | r.Water.SingleLayer 0 | wp.Runtime.HLOD 0 | r.VolumetricFog 0 | r.Shadow.CSM.MaxCascades 0 | r.PostProcessing.DisableMaterials 1 | r.Lumen.DiffuseIndirect.Allow 1 | r.ContactShadows 0 | r.ScreenPercentage 75 | r.Tonemapper.Sharpen 2 | r.VolumetricCloud 0 | sg.GlobalIlluminationQuality 1 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0",
+   "count": 33,
+   "seen": 11,
+   "last": "2026-11",
+   "tags": [
+    "Max Visibility",
+    "Max FPS",
+    "Check rules"
+   ],
+   "what": [
+    "clears fog, grass and shadows",
+    "renders at 75% resolution, so it looks blurry"
+   ],
+   "risk": [
+    "turns off screen effects",
+    "hides the water surface"
+   ],
+   "cut": true
+  },
+  {
+   "n": 20,
+   "cmd": "r.ScreenPercentage 50 | wp.Runtime.HLOD 0 | r.Shading.FurnaceTest 0 | r.Shading.FurnaceTest.SampleCount 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Water.SingleLayer.Reflection 0 | r.ShadowQuality 0 | r.ContactShadows 0 | r.depthoffieldquality 0 | r.Fog 0 | r.LightShafts 0 | r.bloomquality 0 | r.LightCulling.Quality 0 | r.SkyAtmosphere 0 | r.Lumen.Reflections.Allow 1 | r.Shadow.Virtual.Enable 0 | r.DistanceFieldShadowing 0 | r.Shadow.CSM.MaxCascades 0 | r.Nanite.MaxPixelsPerEdge 4 | grass.SizeScale 0 | r.MipMapLODBias 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.Tonemapper.Sharpen 2 | r.VT.EnableFeedback 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | r.Lumen.DiffuseIndirect.Allow 1 | r.Lumen.Reflections.Contrast 0 | r.MinRoughnessOverride 1 | fx.EnableNiagaraSpriteRendering 0 | r.AOOverwriteSceneColor 1 | r.dynamicglobalilluminationmethod 0 | rhi.EnableConsole120 Fps",
+   "count": 33,
+   "seen": 6,
+   "last": "2026-10",
+   "tags": [
+    "Max Visibility",
+    "Max FPS",
+    "Check rules"
+   ],
+   "what": [
+    "clears fog, grass and shadows",
+    "renders at 50% resolution, so it looks blurry"
+   ],
+   "risk": [
+    "hides some fire and smoke",
+    "flattens all lighting",
+    "removes the sky"
+   ],
+   "cut": true
+  },
+  {
+   "n": 21,
+   "cmd": "r.VolumetricFog 0 | r.VolumetricCloud 0 | Grass.SizeScale 0 | r.Water.SingleLayer.reflection 0",
+   "count": 4,
+   "seen": 7,
+   "last": "2026-08",
+   "tags": [
+    "Light"
+   ],
+   "what": [
+    "short and simple"
+   ],
+   "risk": [],
+   "cut": false
+  },
+  {
+   "n": 22,
+   "cmd": "Grass.sizescale 0 | r.ContactShadows 0 | r.DynamicGlobalIlluminationMethod 0 | r.Lumen.Reflections.Allow 0 | r.MaterialQualityLevel 0 | r.Nanite.MaxPixelsPerEdge 4 | r.Shadow.CSM.MaxCascades 0 | r.ShadowQuality 0 | r.VolumetricCloud 0 | r.Water.SingleLayer.Reflection 0 | r.volumetricfog 0",
+   "count": 11,
+   "seen": 15,
+   "last": "2026-07",
+   "tags": [
+    "Max Visibility",
+    "Max FPS"
+   ],
+   "what": [
+    "clears fog, grass and shadows",
+    "cuts lighting or textures for frames"
+   ],
+   "risk": [],
+   "cut": false
+  },
+  {
+   "n": 23,
+   "cmd": "r.VolumetricCloud 0 | r.shadowquality 0 | r.fog 0 | sg.FoliageQuality 0 | r.BloomQuality 0 | r.PostProcessing.DisableMaterials 1 | Gamma 3 | r.Water.SingleLayer.Reflection 0 | r.LightShaftQuality 0 | r.VolumetricFog 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 1 | r.Shadow.Virtual.Enable 0 | r.DistanceFieldShadowing 0 | r.Shadow.CSM.MaxCascades 0 | sg.TextureQuality 0 | wp.Runtime.HLOD 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | grass.sizeScale 0 | r.MipMapLODBias 0",
+   "count": 20,
+   "seen": 12,
+   "last": "2025-06",
+   "tags": [
+    "Max Visibility",
+    "Max FPS",
+    "Check rules"
+   ],
+   "what": [
+    "clears fog, grass and shadows",
+    "cuts lighting or textures for frames"
+   ],
+   "risk": [
+    "turns off screen effects"
+   ],
+   "cut": true
+  },
+  {
+   "n": 24,
+   "cmd": "r.LightShaftQuality 0 | r.shadowquality 1 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.BloomQuality 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Shadow.Virtual.Enable 1 | r.DistanceFieldShadowing 0 | r.Shadow.CSM.MaxCascades 0 | sg.FoliageQuality 0 | sg.TextureQuality 0 | r.PostProcessing.DisableMaterials 1 | Grass.densityscale 0 | r.Nanite.MaxPixelsPerEdge 1 | r.ContactShadows 0 | r.SkylightIntensityMultiplier 3 | grass.sizeScale 0 | r.ScreenPercentage 100 | r.Tonemapper.Sharpen 1 | sg.GlobalIlluminationQuality 2 | r.SkyAtmosphere 1 | gamma 3",
+   "count": 23,
+   "seen": 6,
+   "last": "2025-02",
+   "tags": [
+    "Max Visibility",
+    "Max FPS",
+    "Check rules"
+   ],
+   "what": [
+    "clears fog and grass",
+    "cuts lighting or textures for frames"
+   ],
+   "risk": [
+    "turns off screen effects"
+   ],
+   "cut": false
+  },
+  {
+   "n": 25,
+   "cmd": "r.Water.SingleLayer 1 | r.Water.SingleLayer.Reflection 0 | r.LightShaftQuality 0 | r.shadowquality 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Fog 0 | r.BloomQuality 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Shadow.Virtual.Enable 0 | r.DistanceFieldShadowing 0 | r.Shadow.CSM.MaxCascades 1 | sg.FoliageQuality 0 | sg.TextureQuality 0 | wp.Runtime.HLOD 1 | grass.sizescale 0 | r.SkyAtmosphere 1 | r.LightCulling.Quality 0 | r.LightShafts 0 | r.depthoffieldquality 0 | r.ContactShadows 0 | r.Shading.FurnaceTest 0 | r.Shading.FurnaceTest.SampleCount 0 | r.MipMapLODBias 0 | r.postprocessing.disablematerials 1 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | r.SkylightIntensityMultiplier 2 | sg.GlobalIlluminationQuality 2 | r.Tonemapper.Sharpen 1",
+   "count": 30,
+   "seen": 3,
+   "last": "2026-07",
+   "tags": [
+    "Max Visibility",
+    "Max FPS",
+    "Check rules"
+   ],
+   "what": [
+    "clears fog, grass and shadows",
+    "cuts lighting or textures for frames"
+   ],
+   "risk": [
+    "turns off screen effects",
+    "flattens all lighting"
+   ],
+   "cut": true
+  },
+  {
+   "n": 26,
+   "cmd": "grass.sizeScale 0 | r.volumetriccloud 0 | r.Water.SingleLayer.Reflection 0 | r.shadowquality 0 | r.shadow.virtual.enable 0 | r.dynamicglobalilluminationmethod 1 | r.contactshadows 0 | r.mipmaplodbias 0 | r.lumen.screenprobegather.radiancecache.proberesolution 16 | sg.texturequality 0 | r.vsync 0 | r.Nanite.MaxPixelsPerEdge 4 | r.VolumetricFog 0 | sg.FoliageQuality 0 | r.BloomQuality 0 | r.Tonemapper.Sharpen 3 | r.fog 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | sg.GlobalIlluminationQuality 0 | r.SkyAtmosphere 1 | r.AOOverwriteSceneColor 0 | r.VT.EnableFeedback 0 | FX.MaxCPUParticlesPerEmitter 0 | r.Shadow.MinResolution 1 | r.Shadow.RadiusThreshold 0.1 | r.ViewDistanceScale 1 | r.Tonemapper 0 | r.Quality 1 | r.Lumen.ScreenProbeGather.ScreenTraces 0 | fx.EnableNiagaraSpriteRendering 0 | r.PostProcessing.DisableMaterials 1 | r.MinRoughnessOverride 0 | grass.DisableDynamicShadows 1 | r.Lumen.AsyncCompute 0 | r.ScreenPercentage 100 | r.Water.SingleLayer.OptimizedClear 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 1 | r.EarlyZPass 0 | r.skylightintensitymultiplier 3 | r.Lumen.Reflections.Contrast -4 | gamma 2.9 | r.grass.DesityQualityLevel 0 | r.LightShaftQuality 0",
+   "count": 44,
+   "seen": 3,
+   "last": "2026-07",
+   "tags": [
+    "Max Visibility",
+    "Max FPS",
+    "Check rules"
+   ],
+   "what": [
+    "clears fog, grass and shadows",
+    "cuts lighting or textures for frames"
+   ],
+   "risk": [
+    "turns off screen effects",
+    "hides some fire and smoke"
+   ],
+   "cut": true
+  },
+  {
+   "n": 27,
+   "cmd": "grass.sizeScale 0 | r.volumetriccloud 0 | r.Water.SingleLayer.Reflection 0 | r.shadowquality 0 | r.Shadow.CSM.MaxCascades 0 | r.depthoffieldquality 0 | r.shadow.virtual.enable 0 | r.dynamicglobalilluminationmethod 0 | r.contactshadows 0 | r.DistanceFieldShadowing 1 | r.mipmaplodbias 1 | r.lumen.reflections.allow 0 | r.lumen.diffuseindirect.allow 0 | r.lumen.screenprobegather.radiancecache.proberesolution 16 | sg.texturequality 0 | r.vsync 0 | r.Nanite.MaxPixelsPerEdge 3 | r.VolumetricFog 0 | sg.FoliageQuality 0 | r.BloomQuality 0 | r.Shading.FurnaceTest 1 | r.Shading.FurnaceTest.SampleCount 0 | r.PostProcessing.DisableMaterials 1 | r.Tonemapper.Sharpen 3 | r.SkylightIntensityMultiplier 3",
+   "count": 25,
+   "seen": 9,
+   "last": "2026-04",
+   "tags": [
+    "Max Visibility",
+    "Max FPS",
+    "Check rules"
+   ],
+   "what": [
+    "clears fog, grass and shadows",
+    "cuts lighting or textures for frames"
+   ],
+   "risk": [
+    "turns off screen effects",
+    "flattens all lighting"
+   ],
+   "cut": true
+  },
+  {
+   "n": 28,
+   "cmd": "r.FidelityFX.FSR3.Enabled 0 | r.FidelityFX.FSR3.QualityMode 0 | r.FidelityFX.FI.Enabled 0 | r.VolumetricCloud 0 | r.VolumetricFog 0",
+   "count": 5,
+   "seen": 3,
+   "last": "2025-10",
+   "tags": [
+    "Light"
+   ],
+   "what": [
+    "short and simple"
+   ],
+   "risk": [],
+   "cut": false
+  },
+  {
+   "n": 29,
+   "cmd": "R.Volumetriccloud 0 | R.Volumetricfog 0 | Grass.densityScale 0 | Grass.SizeScale 0 | r.ContactShadows 0 | r.ShadowQuality 0",
+   "count": 6,
+   "seen": 7,
+   "last": "2026-12",
+   "tags": [
+    "Max Visibility",
+    "Light"
+   ],
+   "what": [
+    "clears fog, grass and shadows",
+    "short and simple"
+   ],
+   "risk": [],
+   "cut": false
+  },
+  {
+   "n": 30,
+   "cmd": "r.volumetricfog 0 | r.volumetricsky 0 | r.volumetriccloud 0 | r.shadowquality 0",
+   "count": 4,
+   "seen": 2,
+   "last": "2026-11",
+   "tags": [
+    "Light"
+   ],
+   "what": [
+    "short and simple"
+   ],
+   "risk": [],
+   "cut": false
+  },
+  {
+   "n": 31,
+   "cmd": "grass.sizeScale 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Water.SingleLayer.Reflection 0 | r.Shadow.Virtual.Enable 0 | r.ShadowQuality 0 | r.Shadow.CSM.MaxCascades 0 | r.DistanceFieldShadowing 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.DepthOfFieldQuality 0 | r.BloomQuality 0 | sg.TextureQuality 0 | sg.FoliageQuality 0 | r.Nanite.MaxPixelsPerEdge 4 | r.Tonemapper.Sharpen 1.5 | r.VSync 0 | gamma 3",
+   "count": 18,
+   "seen": 2,
+   "last": "2026-11",
+   "tags": [
+    "Max Visibility",
+    "Max FPS"
+   ],
+   "what": [
+    "clears fog, grass and shadows",
+    "cuts lighting or textures for frames"
+   ],
+   "risk": [],
+   "cut": true
+  },
+  {
+   "n": 32,
+   "cmd": "r.Nanite.MaxPixelsPerEdge 4 | r.DynamicGlobalIlluminationMethod 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.Shadow.Virtual.Enable 0 | r.grass.DensityQualityLevel 0 | grass.sizescale 0.15 | grass.densityScale 0 | r.Water.SingleLayer 0 | r.Water.SingleLayer.Reflection 0 | r.shadowquality 0 | r.LensFlareQuality 0 | r.Fog 0 | r.VolumetricFog 0 | r.VolumetricCloud 0",
+   "count": 14,
+   "seen": 2,
+   "last": "2026-07",
+   "tags": [
+    "Max Visibility",
+    "Max FPS",
+    "Check rules"
+   ],
+   "what": [
+    "clears fog, grass and shadows",
+    "cuts lighting or textures for frames"
+   ],
+   "risk": [
+    "hides the water surface"
+   ],
+   "cut": true
+  },
+  {
+   "n": 33,
+   "cmd": "sg.FoliageQuality 0 | sg.TextureQuality 0 | wp.Runtime.HLOD 0 | r.Shading.FurnaceTest 0 | r.Shading.FurnaceTest.SampleCount 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Water.SingleLayer.Reflection 0 | r.ShadowQuality 0 | r.ContactShadows 0 | r.depthoffieldquality 0 | r.Fog 0 | r.LightShafts 0 | r.LightCulling.Quality 0 | r.SkyAtmosphere 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Shadow.Virtual.Enable 0 | r.DistanceFieldShadowing 1 | r.Shadow.CSM.MaxCascades 0 | r.MipMapLODBias 1 | r.Nanite.MaxPixelsPerEdge 2 | r.SkylightIntensityMultiplier 4 | grass.SizeScale 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | sg.GlobalIlluminationQuality 1 | r.Tonemapper.Sharpen 2 | gamma 4 | r.viewtexturemapbias.offset 7 | r.materialqualitylevel 0",
+   "count": 30,
+   "seen": 8,
+   "last": "2025-02",
+   "tags": [
+    "Max Visibility",
+    "Max FPS",
+    "Check rules"
+   ],
+   "what": [
+    "clears fog, grass and shadows",
+    "cuts lighting or textures for frames"
+   ],
+   "risk": [
+    "flattens all lighting",
+    "removes the sky"
+   ],
+   "cut": true
+  },
+  {
+   "n": 34,
+   "cmd": "r.Lumen.DiffuseIndirect.Allow 1 | grass.SizeScale 0 | r.Water.SingleLayer.Reflection 0 | r.LightShaftQuality 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.bloomquality 0 | r.Lumen.Reflections.Allow 0 | r.Shadow.Virtual.Enable 0 | r.Shadow.CSM.MaxCascades 0 | sg.FoliageQuality 0 | sg.texturequality 0 | r.DistanceFieldShadowing 0 | r.Nanite.MaxPixelsPerEdge 2 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.PostProcessing.DisableMaterials 1 | r.ContactShadows 0 | r.depthoffieldquality 0 | r.fog 0 | r.lightshafts 0 | r.LightCulling.Quality 0 | r.shadowquality 0 | r.SkylightIntensityMultiplier 5 | r.Shading.FurnaceTest.SampleCount 0 | r.ScreenPercentage 50 | r.detailmode 0 | r.viewdistance 0 | r.foliage.WPODisableMultiplier 1 | r.foliage.AutoBoundsWPODisableMax 1 | r.Water.SingleLayer 0 | wp.Runtime.HLOD 0 | wp.Runtime.HLOD.ForceDisable 1 | r.Tonemapper.Sharpen 2 | r.color.grading 0 | r.AOOverwriteSceneColor 1 | r.VT.EnableFeedback 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | r.EyeAdaptation.BlackHistogramBucketInfluence 0 | r.Lumen.Reflections.Contrast -4 | r.LightMaxDrawDistanceScale -1 | r.Lumen.ScreenProbeGather.DirectLighting 1 | fx.MaxNiagaraGPUParticlesSpawnPerFrame 50 | r.Lumen.ScreenProbeGather.DiffuseIntegralMethod 2 | ark.convertgroundclutter 0 | gamma 3.5",
+   "count": 45,
+   "seen": 12,
+   "last": "2026-07",
+   "tags": [
+    "Max Visibility",
+    "Max FPS",
+    "Check rules"
+   ],
+   "what": [
+    "clears fog, grass and shadows",
+    "renders at 50% resolution, so it looks blurry"
+   ],
+   "risk": [
+    "turns off screen effects",
+    "hides the water surface"
+   ],
+   "cut": true
+  },
+  {
+   "n": 35,
+   "cmd": "sg.FoliageQuality 0 | r.Water.SingleLayer.Reflection 0 | r.LightShaftQuality 0 | r.SkyAtmosphere 0 | r.VolumetricCloud 0 | sg.TextureQuality 0 | r.BloomQuality 0 | r.shadowquality 0",
+   "count": 8,
+   "seen": 10,
+   "last": "2025-04",
+   "tags": [
+    "Max FPS",
+    "Light",
+    "Check rules"
+   ],
+   "what": [
+    "cuts lighting or textures for frames",
+    "short and simple"
+   ],
+   "risk": [
+    "removes the sky"
+   ],
+   "cut": false
+  },
+  {
+   "n": 36,
+   "cmd": "Grass.SizeScale 0 | Grass.DensityScale 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.ContactShadows 0 | r.SkylightIntensityMultiplier 3 | r.Nanite.MaxPixelsPerEdge 4 | r.Shadow.CSM.MaxCascades 0 | r.ShadowQuality 0 | r.Shadow.Virtual.Enable 0 | r.DistanceFieldShadowing 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.Water.SingleLayer.Reflection 0 | r.Lumen.Reflections.Allow 0 | r.Fog 0 | r.BloomQuality 0 | r.LensFlareQuality 0 | r.MaxAnisotropy 1 | r.ViewTextureMipBias.Offset 2 | r.LightFunctionQuality 0 | r.PostProcessing.DisableMaterials 1 | r.ark.UseFarMaterialOverrides 0 | ark.VolumeBoxOptimization 0 | ark.NoAsyncAssetLoading 1 | r.DynamicGlobalIlluminationMethod 0",
+   "count": 25,
+   "seen": 5,
+   "last": "2026-10",
+   "tags": [
+    "Max Visibility",
+    "Max FPS",
+    "Check rules"
+   ],
+   "what": [
+    "clears fog, grass and shadows",
+    "cuts lighting or textures for frames"
+   ],
+   "risk": [
+    "turns off screen effects"
+   ],
+   "cut": true
+  },
+  {
+   "n": 37,
+   "cmd": "r.Shadow.CSM.TransitionScale 0 | r.Shadow.DistanceScale 0.1 | r.Shadow.MaxResolution 0 | r.Shadow.MinResolution 0 | r.Shadow.RadiusThreshold 0.1 | r.ViewDistanceScale 5 | r.Tonemapper.Quality 0 | r.Tonemapper.Sharpen 2 | r.SkyAtmosphere 0 | r.Lumen.ScreenProbeGather.ScreenTraces 0 | r.AOverwriteSceneColor 1 | grass.sizeScale 0 | r.Lumen.Reflections.Contrast -4 | fx.EnableNiagaraSpriteRendering 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Fog 0 | grass.densityscale 0 | r.PostProcessing.DisableMaterials 1 | r.shadowquality 0 | r.DistanceFieldShadowing 0 | r.Shadow.Virtual.Enable 0 | r.MinRoughnessOverride 1 | r.LightShaftQuality 0 | r.Nanite.MaxPixelsPerEdge 4 | grass.DisableDynamicShadows 1 | r.BloomQuality 0 | r.ScreenPercentage 100 | r.LightCulling.Quality 0 | r.Water.SingleLayer 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.depthoffieldquality 0 | r.LightShafts 0 | r.MipMapLODBias 0 | r.VT.EnableFeedback 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | r.foliage.WPODisableMultiplier 1 | r.foliage.AutoBoundsWPODisableMax 1 | r.Shading.FurnaceTest.SampleCount 0 | t.MaxFPS 0 | r.Shadow.CSM.MaxCascades 0 | r.Lumen.Reflections.Allow 1 | r.Water.SingleLayer.Reflection 0 | r.dynamicglobalilluminationmethod 1 | r.LightMaxDrawDistanceScale -1 | r.ContactShadows 0 | r.EyeAdaptation.BlackHistogramBucketInfluence 0 | gamma 4 | r.Nanite.Tessellation 0 | r.VSync 0",
+   "count": 50,
+   "seen": 4,
+   "last": "2026-09",
+   "tags": [
+    "Max Visibility",
+    "Check rules"
+   ],
+   "what": [
+    "clears fog, grass and shadows"
+   ],
+   "risk": [
+    "turns off screen effects",
+    "hides the water surface",
+    "hides some fire and smoke",
+    "removes the sky"
+   ],
+   "cut": true
+  },
+  {
+   "n": 38,
+   "cmd": "r.fog 0 | r.volumetriccloud 0 | r.shadowquality 0 | r.Color.Grading 0 | gamma 5 | r.SkylightIntensityMultiplier 4 | r.Shadow.Virtual.Enable 0 | r.SkyAtmosphere 1 | sg.GlobalIlluminationQuality 0 | r.Tonemapper.Sharpen 5 | r.VolumetricFog 0 | r.Nanite.MaxPixelsPerEdge 4 | r.vsync 0 | sg.texturequality 0 | r.contactshadows 0 | r.dynamicglobalilluminationmethod 0 | r.Water.SingleLayer.Reflection 0 | grass.sizeScale 0 | wp.Runtime.HLOD 0 | r.Water.SingleLayer 0 | r.ScreenPercentage 50 | r.SSR.Quality 0 | r.DetailMode 0 | r.EyeAdaptationQuality 0 | r.RefractionQuality 0 | r.DepthOfFieldQuality 2 | r.Shadow.CSM.MaxCascades 0 | r.FidelityFX.FSR3.Enabled 1 | r.VT.PoolSizeScale 1",
+   "count": 29,
+   "seen": 2,
+   "last": "2026-08",
+   "tags": [
+    "Max Visibility",
+    "Max FPS",
+    "Check rules"
+   ],
+   "what": [
+    "clears fog, grass and shadows",
+    "renders at 50% resolution, so it looks blurry"
+   ],
+   "risk": [
+    "hides the water surface"
+   ],
+   "cut": true
+  },
+  {
+   "n": 39,
+   "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.BloomQuality 0 | r.LightShaftQuality 0 | grass.sizeScale 0 | R.ShadowQuality 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Water.SingleLayer.Reflection 0 | wp.Runtime.HLOD.ForceDisable 1 | Gamma 3 | r.Nanite.MaXPixelsPerEdge 5 | r.SkylightIntensityMultiplier 3 | r.Tonemapper.Sharpen 3 | grass.densityscale 0 | r.Lumen.Reflections.Allow 0 | r.Shadow.Virtual.Enable 0 | r.Shadow.CSM.MaxCascades 0 | sg.FoliageQuality 0 | sg.TextureQuality 0 | r.DistanceFieldShadowing 0 | r.dynamicglobalilluminationmethod 1 | r.vsync 0 | r.fog 0 | sg.GlobalIlluminationQuality 0 | r.VT.EnableFeedback 0 | r.NGX.DLSS.Enable 1",
+   "count": 26,
+   "seen": 2,
+   "last": "2026-07",
+   "tags": [
+    "Max Visibility",
+    "Max FPS"
+   ],
+   "what": [
+    "clears fog, grass and shadows",
+    "cuts lighting or textures for frames"
+   ],
+   "risk": [],
+   "cut": true
+  },
+  {
+   "n": 40,
+   "cmd": "r.Water.SingleLayer.Reflection 0 | r.LightShaftQuality 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.BloomQuality 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 1 | r.Shadow.Virtual.Enable 0 | r.Shadow.CSM.MaxCascades 0 | sg.FoliageQuality 0 | wp.Runtime.HLOD 0 | r.MipMapLODBias 0 | r.DistanceFieldShadowing 0 | r.Nanite.MaxPixelsPerEdge 4 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.PostProcessing.DisableMaterials 1 | r.ContactShadows 0 | r.depthoffieldquality 0 | r.fog 0 | r.lightshafts 0 | r.shadowquality 0 | r.DynamicGlobalIlluminationMethod 0 | r.SkylightIntensityMultiplier 5",
+   "count": 23,
+   "seen": 2,
+   "last": "2026-07",
+   "tags": [
+    "Max Visibility",
+    "Max FPS",
+    "Check rules"
+   ],
+   "what": [
+    "clears fog and shadows",
+    "cuts lighting or textures for frames"
+   ],
+   "risk": [
+    "turns off screen effects"
+   ],
+   "cut": true
+  },
+  {
+   "n": 41,
+   "cmd": "r.BloomQuality 0 | r.LightShaftQuality 0 | grass.sizeScale 0 | R.ShadowQuality 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Lumen.Reflections.Allow 0 | r.Water.SingleLayer.Reflection 0 | wp.Runtime.HLOD.ForceDisable 1 | r.Nanite.MaxPixelsPerEdge 1 | r.MipMapLODBias 0 | r.Tonemapper.Sharpen 2 | grass.densityscale 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Shadow.Virtual.Enable 0 | r.Shadow.CSM.MaxCascades 0 | sg.FoliageQuality 0 | sg.TextureQuality 0 | wp.Runtime.HLOD 0 | r.DistanceFieldShadowing 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.PostProcessing.DisableMaterials 1 | r.ContactShadows 0 | r.DepthOfFieldQuality 0 | r.LightCulling.Quality 0 | r.SkylightIntensityMultiplier 3 | r.Shading.FurnaceTest.SampleCount 0 | r.ScreenPercentage 100 | r.detailmode 0 | r.ViewDistance 0 | r.foliage.WPODisableMultiplier 1 | r.foliage.AutoBoundsWPODisableMax 1 | r.VSync 0 | r.fog 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | sg.GlobalIlluminationQuality 0 | r.SkyAtmosphere 1 | r.screenpercentage.mode 1 | r.Lumen.ScreenProbeGather.ScreenTraces 1 | r.Lumen.Reflections.Contrast 0 | r.MinRoughnessOverride 1 | r.Water.SingleLayer 1 | FX.MaxCPUParticlesPerEmitter 1 | fx.EnableNiagaraSpriteRendering 0 | r.Lumen.ScreenProbeGather.ShortRangeAO 0 | r.globalmindirectionallightangle 1",
+   "count": 46,
+   "seen": 4,
+   "last": "2026-09",
+   "tags": [
+    "Max Visibility",
+    "Max FPS",
+    "Check rules"
+   ],
+   "what": [
+    "clears fog, grass and shadows",
+    "cuts lighting or textures for frames"
+   ],
+   "risk": [
+    "turns off screen effects",
+    "hides some fire and smoke"
+   ],
+   "cut": true
+  },
+  {
+   "n": 42,
+   "cmd": "grass.sizeScale 0 | r.volumetriccloud 0 | r.Water.SingleLayer.Reflection 0 | r.shadowquality 0 | r.vsync 0 | r.VolumetricFog 0 | sg.FoliageQuality 0 | r.BloomQuality 0 | r.Tonemapper.Sharpen 2 | r.fog 0 | sg.GlobalIlluminationQuality 2 | r.Shadow.Virtual.Enable 0 | r.VT.EnableFeedback 0 | r.postprocessing.disablematerials 1 | r.Nanite.MaxPixelsPerEdge 2 | r.Water.SingleLayer 0 | r.LightShaftQuality 0 | grass.densityScale 0 | r.DistanceFieldShadowing 1 | r.Shadow.CSM.MaxCascades 0 | r.ContactShadows 0 | wp.Runtime.HLOD 0 | r.lumen.reflections.allow 0 | r.lumen.screenprobegather.radiancecache.proberesolution 16 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | r.SkyAtmosphere 0 | r.SkylightIntensityMultiplier 1 | r.ScreenPercentage 100 | r.detailmode 0 | fx.MaxNiagaraGPUParticlesSpawnPerFrame 50",
+   "count": 30,
+   "seen": 3,
+   "last": "2026-08",
+   "tags": [
+    "Max Visibility",
+    "Check rules"
+   ],
+   "what": [
+    "clears fog, grass and shadows"
+   ],
+   "risk": [
+    "turns off screen effects",
+    "hides the water surface",
+    "removes the sky"
+   ],
+   "cut": true
+  },
+  {
+   "n": 43,
+   "cmd": "grass.sizescale 0.5 | r.vsync 1 | R.volumetricfog 0 | R.volumetriccloud 0 | R.shadow.csm.maxcasades 1",
+   "count": 5,
+   "seen": 2,
+   "last": "2026-08",
+   "tags": [
+    "Light"
+   ],
+   "what": [
+    "short and simple"
+   ],
+   "risk": [],
+   "cut": false
+  },
+  {
+   "n": 44,
+   "cmd": "t.MaxFPS 0 | r.ScreenPercentage 50 | sg.TextureQuality 0 | sg.FoliageQuality 0 | sg.GlobalIlluminationQuality 0 | wp.Runtime.HLOD 0 | wp.Runtime.HLOD.ForceDisable 1 | r.MipMapLODBias 1 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Lumen.Reflections.Allow 0 | r.DynamicGlobalIlluminationMethod 0 | r.LightCulling.Quality 0 | r.SkylightIntensityMultiplier 3 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.SkyAtmosphere 1 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.fog 0 | R.ShadowQuality 0 | r.Shadow.Virtual.Enable 0 | r.Shadow.CSM.MaxCascades 0 | r.DistanceFieldShadowing 0 | r.ContactShadows 0 | r.Water.SingleLayer.Reflection 0 | r.PostProcessing.DisableMaterials 1 | r.AOOverwriteSceneColor 0 | r.depthoffieldquality 0 | r.BloomQuality 0 | r.LightShaftQuality 0 | r.lightshafts 0 | r.Tonemapper.Sharpen 2 | r.VT.EnableFeedback 0 | r.viewdistance 0 | r.detailmode 0 | grass.sizeScale 0 | grass.densityscale 0 | r.foliage.WPODisableMultiplier 1",
+   "count": 38,
+   "seen": 5,
+   "last": "2026-07",
+   "tags": [
+    "Max Visibility",
+    "Max FPS",
+    "Check rules"
+   ],
+   "what": [
+    "clears fog, grass and shadows",
+    "renders at 50% resolution, so it looks blurry"
+   ],
+   "risk": [
+    "turns off screen effects"
+   ],
+   "cut": true
+  },
+  {
+   "n": 45,
+   "cmd": "r.VolumetricCloud 0 | r.shadowquality 0 | r.VolumetricFog 0 | r.SkyAtmosphere 0 | r.DynamicGlobalIlluminationMethod 2 | sg.FoliageQuality 0 | r.Nanite.MaxPixelsPerEdge 4 | r.water.singlelayer 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 0 | r.BloomQuality 0 | r.Water.SingleLayer.Reflection 0 | sg.TextureQuality 0 | r.LightShaftQuality 0 | r.LightCulling.Quality 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Shadow.Virtual.Enable 0 | r.DistanceFieldShadowing 0 | r.Shadow.CSM.MaxCascades 0 | wp.Runtime.HLOD 0 | r.Shading.FurnaceTest 1 | r.Shading.FurnaceTest.SampleCount 0 | r.ContactShadows 0 | sg.GlobalIlluminationQuality 1 | r.SkylightIntensityMultiplier 3 | r.PostProcessing.DisableMaterials 1 | r.ScreenPercentage 100 | r.Tonemapper.Sharpen 2.5 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0",
+   "count": 29,
+   "seen": 2,
+   "last": "2026-06",
+   "tags": [
+    "Max Visibility",
+    "Max FPS",
+    "Check rules"
+   ],
+   "what": [
+    "clears fog and shadows",
+    "cuts lighting or textures for frames"
+   ],
+   "risk": [
+    "turns off screen effects",
+    "hides the water surface",
+    "flattens all lighting",
+    "removes the sky"
+   ],
+   "cut": true
+  },
+  {
+   "n": 46,
+   "cmd": "grass.sizeScale 0 | r.volumetriccloud 0 | r.Water.SingleLayer.Reflection 0 | r.shadowquality 0 | r.dynamicglobalilluminationmethod 0 | sg.texturequality 0 | r.vsync 0 | r.Nanite.MaxPixelsPerEdge 5 | r.VolumetricFog 0 | sg.FoliageQuality 0 | r.BloomQuality 0 | r.Tonemapper.Sharpen 3 | r.fog 0 | sg.GlobalIlluminationQuality 0 | r.Shadow.Virtual.Enable 0 | r.VT.EnableFeedback 0 | r.SkylightIntensityMultiplier 3 | r.AOOverwriteSceneColor 1 | r.SkyAtmosphere 0 | r.NGX.DLSS.Enable 1 | FX.MaxCPUParticlesPerEmitter 0",
+   "count": 21,
+   "seen": 4,
+   "last": "2025-04",
+   "tags": [
+    "Max Visibility",
+    "Max FPS",
+    "Check rules"
+   ],
+   "what": [
+    "clears fog, grass and shadows",
+    "cuts lighting or textures for frames"
+   ],
+   "risk": [
+    "removes the sky"
+   ],
+   "cut": true
+  },
+  {
+   "n": 47,
+   "cmd": "r.VolumetricCloud 0 | r.Fog 0 | r.VolumetricFog 0 | r.bloomquality 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.DynamicGlobalIlluminationMethod 2 | r.Lumen.DiffuseIndirect.Allow 0 | r.ShadowQuality 0 | r.ContactShadows 0 | R.lumen.reflections.allow 0 | r.Water.SingleLayer.Reflection 0 | R.shadow.csm.maxcascades 0 | R.nanite.maxpixelsperedge 4 | Grass.densityscale .5 | Grass.sizescale .5 | r.ScreenPercentage 75 | r.R.materialqualitylevel 0",
+   "count": 17,
+   "seen": 4,
+   "last": "2025-02",
+   "tags": [
+    "Max FPS"
+   ],
+   "what": [
+    "renders at 75% resolution, so it looks blurry"
+   ],
+   "risk": [],
+   "cut": false
+  },
+  {
+   "n": 48,
+   "cmd": "r.nanite.maxpixelsperedge 2 | r.shadow.virtual.enable 0 | r.volumetriccloud.viewraysamplemaxpercount 64 | r.volumettricrendertarget.mode 3 | r.volumetriccloud 0 | r.volumetricfog 0",
+   "count": 6,
+   "seen": 3,
+   "last": "2025-06",
+   "tags": [
+    "Light"
+   ],
+   "what": [
+    "short and simple"
+   ],
+   "risk": [],
+   "cut": true
+  },
+  {
+   "n": 49,
+   "cmd": "r.Nanite.MaxPixelsPerEdge 2 | r.DistanceFieldShadowing 1 | r.Shadow.Virtual.Enable 0 | r.Shadow.CSM.MaxCascades 0 | r.ContactShadows 0 | r.SkylightIntensityMultiplier 3 | r.VolumetricCloud 0 | grass.sizeScale 0 | wp.Runtime.HLOD 0 | r.ScreenPercentage 100 | r.Tonemapper.Sharpen 2 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.ShadowQuality 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0",
+   "count": 15,
+   "seen": 4,
+   "last": "2026-02",
+   "tags": [
+    "Max Visibility"
+   ],
+   "what": [
+    "clears grass and shadows"
+   ],
+   "risk": [],
+   "cut": false
+  },
+  {
+   "n": 50,
+   "cmd": "r.ScreenPercentage 100 | sg.FoliageQuality 0 | sg.TextureQuality 1 | wp.Runtime.HLOD 0 | r.Shading.FurnaceTest 0 | r.Shading.FurnaceTest.SampleCount 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Water.SingleLayer.Reflection 0 | r.ShadowQuality 0 | r.ContactShadows 0 | r.depthoffieldquality 0 | r.Fog 0 | r.LightShafts 0 | r.bloomquality 0 | r.LightCulling.Quality 0 | r.SkyAtmosphere 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 1 | r.Shadow.Virtual.Enable 0 | r.DistanceFieldShadowing 0 | r.Shadow.CSM.MaxCascades 0 | r.Nanite.MaxPixelsPerEdge 4 | grass.SizeScale 0 | r.dynamicglobalilluminationmethod 1 | r.MipMapLODBias 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.Tonemapper.Sharpen 2 | gamma 2.5 | r.VT.EnableFeedback 0 | FX.MaxCPUParticlesPerEmitter 0 | r.AOOverwriteSceneColor 1 | r.VSync 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | fx.enableniagaraspriterendering 0 | r.Shadow.MinResolution 2 | r.Shadow.RadiusThreshold 0.1 | r.ViewDistanceScale 1 | r.Tonemapper.Quality 0 | r.Lumen.ScreenProbeGather.ScreenTraces 0 | r.AOverwriteSceneColor 1 | r.Lumen.Reflections.Contrast 0 | r.PostProcessing.DisableMaterials 1 | r.MinRoughnessOverride 1 | grass.DisableDynamicShadows 1 | r.ExposureOffset 1 | r.NGX.DLSS.Enable 1",
+   "count": 47,
+   "seen": 3,
+   "last": "2026-01",
+   "tags": [
+    "Max Visibility",
+    "Check rules"
+   ],
+   "what": [
+    "clears fog, grass and shadows"
+   ],
+   "risk": [
+    "turns off screen effects",
+    "hides some fire and smoke",
+    "flattens all lighting",
+    "removes the sky"
+   ],
+   "cut": true
+  },
+  {
+   "n": 51,
+   "cmd": "grass.sizeScale 0 | r.fog 0 | grass.densityScale 0 | r.ShadowQuality 0 | r.Water.SingleLayer.Reflection 0 | r.DynamicGlobalIlluminationMethod 0 | r.VolumetricCloud 0",
+   "count": 7,
+   "seen": 3,
+   "last": "2026-02",
+   "tags": [
+    "Max Visibility",
+    "Max FPS",
+    "Light"
+   ],
+   "what": [
+    "clears fog, grass and shadows",
+    "cuts lighting or textures for frames",
+    "short and simple"
+   ],
+   "risk": [],
+   "cut": false
+  },
+  {
+   "n": 52,
+   "cmd": "ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | fx.MaxNiagaraGPUParticlesSpawnPerFrame 0 | gamma 2.5 | grass.sizescale 0 | r.AOOverwriteSceneColor 1 | r.detailmode 0 | r.EarlyZPass 0 | r.Fog 0 | r.globalmindirectionallightangle 200 | r.grass.DesityQualityLevel 0 | r.LightShaftQuality 0 | r.Lumen.DiffuseIndirect.Allow 1 | r.Lumen.Reflections.Allow 0 | r.Lumen.Reflections.Contrast 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.Nanite.MaxPixelsPerEdge 4 | r.postprocessing.disablematerials 1 | r.ScreenPercentage 100 | r.Shadow.Virtual.Enable 0 | r.shadowquality 0 | r.SkyAtmosphere 1 | r.skylightintensitymultiplier 3 | r.Tonemapper.Sharpen 3 | r.volumetriccloud 0 | r.volumetricfog 0 | r.VT.EnableFeedback 0 | r.water.singlelayer 0 | r.Water.SingleLayer.OptimizedClear 0 | r.Water.SingleLayer.Reflection 0 | sg.FoliageQuality 0 | sg.TextureQuality 0",
+   "count": 31,
+   "seen": 6,
+   "last": "2025-07",
+   "tags": [
+    "Max Visibility",
+    "Max FPS",
+    "Check rules"
+   ],
+   "what": [
+    "clears fog, grass and shadows",
+    "cuts lighting or textures for frames"
+   ],
+   "risk": [
+    "turns off screen effects",
+    "hides the water surface"
+   ],
+   "cut": true
+  },
+  {
+   "n": 53,
+   "cmd": "r.fog 0 | r.volumetricfog 0 | r.volumetriccloud 0 | r.shadowquality 0 | r.shadow.virtual.enable 0 | r.nanite.maxpixelsperedge 4 | ark.convertgroundclutter 0 | r.dynamicglobalilluminationmethod 0 | r.lumen.diffuseindirect.allow 0 | r.lightshaftquality 0",
+   "count": 10,
+   "seen": 3,
+   "last": "2025-02",
+   "tags": [
+    "Max FPS"
+   ],
+   "what": [
+    "cuts lighting or textures for frames"
+   ],
+   "risk": [],
+   "cut": false
+  },
+  {
+   "n": 54,
+   "cmd": "r.VolumetricCloud 0 | r.Water.SingleLayer.reflection 0 | r.VolumetricFog 0 | r.shadowquality 0",
+   "count": 4,
+   "seen": 8,
+   "last": "2025-06",
+   "tags": [
+    "Light"
+   ],
+   "what": [
+    "short and simple"
+   ],
+   "risk": [],
+   "cut": true
+  },
+  {
+   "n": 55,
+   "cmd": "r.foliage.WPODisableMultiplier 1 | r.foliage.AutoBoundsWPODisableMax 1 | r.DepthOfFieldQuality 0 | r.VolumetricCloud 0 | r.Water.SingleLayer.Reflection 0 | r.LightShaftQuality 0 | r.ShadowQuality 0 | r.VolumetricFog 0 | r.BloomQuality 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Shadow.Virtual.Enable 0 | r.DistanceFieldShadowing 0 | r.Shadow.CSM.MaxCascades 0 | sg.FoliageQuality 0 | sg.TextureQuality 0 | wp.Runtime.HLOD 0 | r.Nanite.MaxPixelsPerEdge 4 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.DynamicGlobalIlluminationMethod 2 | r.SkyAtmosphere 0 | r.SkylightIntensityMultiplier 3 | r.PostProcessing.DisableMaterials 1 | r.ContactShadows 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | r.LightCulling.Quality 0 | r.grass.DensityQualityLevel 0 | FX.MaxCPUParticlesPerEmitter 2 | r.water.singlelayer 0 | r.materialqualitylevel 0 | grass.sizeScale 0 | gamma 3.5",
+   "count": 32,
+   "seen": 4,
+   "last": "2025-07",
+   "tags": [
+    "Max Visibility",
+    "Max FPS",
+    "Check rules"
+   ],
+   "what": [
+    "clears fog, grass and shadows",
+    "cuts lighting or textures for frames"
+   ],
+   "risk": [
+    "turns off screen effects",
+    "hides the water surface",
+    "removes the sky"
+   ],
+   "cut": true
+  },
+  {
+   "n": 56,
+   "cmd": "r.VolumetricFog 0 | r.ScreenPercentage 60 | r.VolumetricCloud 0 | r.SkylightIntensityMultiplier 2 | r.Tonemapper.Sharpen 2 | r.Nanite.MaxPixelsPerEdge 1 | grass.sizescale 0 | r.shadowQuality 0",
+   "count": 8,
+   "seen": 3,
+   "last": "2025-12",
+   "tags": [
+    "Max Visibility",
+    "Max FPS",
+    "Light"
+   ],
+   "what": [
+    "clears fog, grass and shadows",
+    "renders at 60% resolution, so it looks blurry",
+    "short and simple"
+   ],
+   "risk": [],
+   "cut": false
+  },
+  {
+   "n": 57,
+   "cmd": "grass.sizeScale 0 | r.VolumetricCloud 0 | r.Water.SingleLayer.Reflection 0 | r.shadowquality 0 | r.Shadow.Virtual.Enable 0 | r.DynamicGlobalIlluminationMethod 2 | r.ContactShadows 0 | r.mipmaplodbias 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | sg.TextureQuality 0 | r.vsync 0 | r.Nanite.MaxPixelsPerEdge 3 | r.VolumetricFog 0 | sg.FoliageQuality 0 | r.BloomQuality 0 | r.Tonemapper.Sharpen 2 | r.fog 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | sg.GlobalIlluminationQuality 1 | r.SkyAtmosphere 0 | r.AOOverwriteSceneColor 0 | r.VT.EnableFeedback 0 | r.LightCulling.Quality 0 | r.LightShaftQuality 0 | r.Water.SingleLayer 0 | wp.Runtime.HLOD 0 | r.SkylightIntensityMultiplier 3 | r.Shadow.CSM.MaxCascades 0 | r.DistanceFieldShadowing 0 | r.PostProcessing.DisableMaterials 1 | gamma 4 | r.Lumen.DiffuseIndirect.Allow 0",
+   "count": 32,
+   "seen": 3,
+   "last": "2025-06",
+   "tags": [
+    "Max Visibility",
+    "Max FPS",
+    "Check rules"
+   ],
+   "what": [
+    "clears fog, grass and shadows",
+    "cuts lighting or textures for frames"
+   ],
+   "risk": [
+    "turns off screen effects",
+    "hides the water surface",
+    "removes the sky"
+   ],
+   "cut": true
+  },
+  {
+   "n": 58,
+   "cmd": "grass.sizescale 0 | R.volumetricfog 0 | R.fog 0 | R.shadow.virtual.enable 0 | R.shadowquality 0 | R.water.singlelayer.reflection 0 | R.dynaminglobalilluminationmethod 0 | R.volumetriccloud 0 | Wp.runtime.hlod.forcedisable 1",
+   "count": 9,
+   "seen": 3,
+   "last": "2025-02",
+   "tags": [
+    "Max Visibility",
+    "Light"
+   ],
+   "what": [
+    "clears fog, grass and shadows",
+    "short and simple"
+   ],
+   "risk": [],
+   "cut": false
+  },
+  {
+   "n": 59,
+   "cmd": "r.volumetricfog 0 | r.volumetriccloud 0 | r.nanite.maxpixelsperedge 3 | r.dynamicglobalilluminationmethod 2 | r.lumen.reflections.allow 0",
+   "count": 5,
+   "seen": 4,
+   "last": "2025-06",
+   "tags": [
+    "Light"
+   ],
+   "what": [
+    "short and simple"
+   ],
+   "risk": [],
+   "cut": false
+  },
+  {
+   "n": 60,
+   "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.FidelityFX.FSR3.Enabled 0 | r.FidelityFX.FSR3.QualityMode 0 | r.FidelityFX.FI.Enabled 0 | r.AntialiasingMethod 4 | grass.sizescale 0 | r.Lumen.DiffuseIndirectAllow 0",
+   "count": 8,
+   "seen": 3,
+   "last": "2025-11",
+   "tags": [
+    "Light"
+   ],
+   "what": [
+    "short and simple"
+   ],
+   "risk": [],
+   "cut": false
+  },
+  {
+   "n": 61,
+   "cmd": "Grass.SizeScale 0 | r.VolumetricCloud 0 | r.Water.SingleLayer.Reflection 0 | r.ShadowQuality 1 | r.Shadow.Virtual.Enable 1 | r.DynamicGlobalIlluminationMethod 0 | sg.texturequality 0 | r.vsync 0 | r.Nanite.MaxPixelsPerEdge 1 | r.VolumetricFog 0 | sg.FoliageQuality 0 | r.BloomQuality 0 | r.Tonemapper.Sharpen 3 | r.Fog 0 | sg.GlobalIlluminationQuality 0 | r.VT.EnableFeedback 0 | r.ScreenPercentage 100 | r.SkylightIntensityMultiplier 2 | r.NGX.DLSS.Enable 1 | Grass.DensityScale 0 | r.ContactShadows 1 | r.Shadow.CSM.MaxCascades 1 | r.DistanceFieldShadowing 1 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.Lumen.DiffuseIndirect.Allow 0 | r.Lumen.Reflections.Allow 0 | r.LensFlareQuality 0 | r.MaxAnisotropy 1 | r.ViewTextureMipBias.Offset 2 | r.LightFunctionQuality 0 | r.SkyLightingQuality 1",
+   "count": 31,
+   "seen": 3,
+   "last": "2025-10",
+   "tags": [
+    "Max Visibility",
+    "Max FPS"
+   ],
+   "what": [
+    "clears fog and grass",
+    "cuts lighting or textures for frames"
+   ],
+   "risk": [],
+   "cut": true
+  },
+  {
+   "n": 62,
+   "cmd": "r.VolumetricFog 0 | r.Fog 0 | r.VolumetricCloud 0 | r.ShadowQuality 0 | r.Lumen.Reflections.Allow 0 | grass.sizescale 0.1",
+   "count": 6,
+   "seen": 3,
+   "last": "2025-08",
+   "tags": [
+    "Light"
+   ],
+   "what": [
+    "short and simple"
+   ],
+   "risk": [],
+   "cut": true
+  }
+ ],
+ "archive": {
+  "2026": [
+   {
+    "cmd": "r.ScreenPercentage 50 | r.vsync 0 | t.MaxFPS 0 | r.Tonemapper.Sharpen 3 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Fog 0 | r.SkyAtmosphere 0 | r.ShadowQuality 0 | r.Shadow.Virtual.Enable 0 | r.Shadow.CSM.MaxCascades 0 | r.ContactShadows 0 | r.DistanceFieldShadowing 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Lumen.Reflections.Contrast -4 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.DynamicGlobalIlluminationMethod 0 | sg.GlobalIlluminationQuality 0 | r.Water.SingleLayer.Reflection 0 | r.SSR.Quality 0 | r.SkylightIntensityMultiplier 1 | r.LightShaftQuality 1 | r.LightCulling.Quality 1 | grass.SizeScale 0 | grass.DensityScale 0 | sg.FoliageQuality 0 | r.foliage.WPODisableMultiplier 1 | r.BloomQuality 0 | r.DepthOfFieldQuality 0 | r.MotionBlur.Amount 0 | r.EyeAdaptationQuality 0 | r.PostProcessing.DisableMaterials 1 | r.Color.Grading 0 | r.LensFlareQuality 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | FX.MaxCPUParticlesPerEmitter 0 | fx.MaxNiagaraGPUParticlesSpawnPerFrame 0 | fx.EnableNiagaraSpriteRendering 0 | sg.EffectsQuality 0 | sg.TextureQuality 0 | r.MipMapLODBias 1 | r.Nanite.MaxPixelsPerEdge 2 | wp.Runtime.HLOD 0 | r.DetailMode 0 | r.MaxAnisotropy 0 | r.FidelityFX.FSR3.Enabled 1 | r.FidelityFX.FSR3.UseNativeDX12 1 | r.NGX.DLSS.Enable 1 | r.VT.EnableFeedback 0 | r.AOOverwriteSceneColor 1 | r.Water.SingleLayer 0 | r.Shading.FurnaceTest 1 | r.Shading.FurnaceTest.SampleCount 0 | r.GlobalMinDirectionalLightAngle 200 | r.RefractionQuality 0 | r.TemporalAA 0 | Gamma 0.8",
+    "last": "2026-12",
+    "risk": [
+     "turns off screen effects",
+     "hides the water surface",
+     "hides some fire and smoke",
+     "flattens all lighting",
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricFog 0 | r.VolumetricCloud 0 | grass.ScaleSize 1 | r.Nanite.MaxPixelPerEdge 4 | r.vsync 1 | T.MaxFPS 60 | r.Shadow.CSM.MaxCascades 0 | r.Lumen.DiffuseIndirect.Allow 0 | grass.sizeScale 1 | grass.densityScale 2",
+    "last": "2026-12",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.Lumen.ScreenProbeGather.RadianceCache 0 | r.Lumen.ScreenProbeGather.DownsampleFactor 8 | r.Lumen.ScreenProbeGather.ShortRangeAO.FoliageOcclusionStrength 0.5 | r.VolumetricCloud 0 | r.Nanite.MaxPixelsPerEdge 2",
+    "last": "2026-11",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.Fog 0 | r.VolumetricFog 0 | r.VolumetricCloud 0 | grass.SizeScale .5 | gamma 2.5 | r.ShadowQuality 0 | r.Lumen.DiffuseIndirect.Allow 0",
+    "last": "2026-11",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Fog 0 | r.Tonemapper.Sharpen 1.5 | grass.SizeScale 0.5 | grass.DensityScale 0.5 | r.ScreenPercentage 100 | r.Shadow.Virtual.Enable 1 | r.ShadowQuality 3 | r.Lumen.DiffuseIndirect.Allow 1 | r.Lumen.Reflections.Allow 1 | r.Water.SingleLayer.Reflection 1 | r.SkyAtmosphere 1 | r.BloomQuality 2 | r.DepthOfFieldQuality 0 | r.LensFlareQuality 0 | r.EyeAdaptationQuality 2 | gamma 4",
+    "last": "2026-11",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Fog 0 | r.SkyAtmosphere 1 | r.ScreenPercentage 100 | r.BloomQuality 1 | r.Shadow.Virtual.Enable 0 | r.Shadow.CSM.MaxCascades 1 | r.DistanceFieldShadowing 1 | r.ContactShadows 0 | wp.Runtime.HLOD 0 | grass.DensityScale 0 | grass.SizeScale 0 | r.Nanite.MaxPixelsPerEdge 2 | r.Tonemapper.Sharpen 2 | r.shadowquality 0 | gamma 3",
+    "last": "2026-11",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.BloomQuality 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.ShadowQuality 0 | r.Fog 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.screenpercentage 100 | grass.sizescale 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | fx.EnableNiagaraSpriteRendering 0 | fx.MaxNiagaraCPUParticlesPerEmitter 0 | fx.MaxNiagaraGPUParticlesSpawnPerFrame 0 | FX.MaxCPUParticlesPerEmitter 0 | FX.MaxGPUParticlesSpawnedPerFrame 0 | FX.AllowGPUParticles 0 | wp.Runtime.HLOD.ForceDisable 1 | wp.Runtime.HLOD 0 | r.EyeAdaptationQuality 0",
+    "last": "2026-11",
+    "risk": [
+     "hides some fire and smoke"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.ScreenPercentage 50 | r.vsync 0 | t.MaxFPS 0 | r.Tonemapper.Sharpen 3 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Fog 0 | r.SkyAtmosphere 0 | r.ShadowQuality 0 | r.Shadow.Virtual.Enable 0 | r.Shadow.CSM.MaxCascades 0 | r.ContactShadows 0 | r.DistanceFieldShadowing 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Lumen.Reflections.Contrast 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 128 | r.DynamicGlobalIlluminationMethod 0 | sg.GlobalIlluminationQuality 0 | r.Water.SingleLayer.Reflection 0 | r.SSR.Quality 0 | r.SkylightIntensityMultiplier 1 | r.LightShaftQuality 0 | r.LightCulling.Quality 0 | grass.SizeScale 0 | grass.DensityScale 0 | sg.FoliageQuality 0 | r.foliage.WPODisableMultiplier 1 | r.BloomQuality 0 | r.DepthOfFieldQuality 0 | r.MotionBlur.Amount 0 | r.EyeAdaptationQuality 0 | r.PostProcessing.DisableMaterials 1 | r.Color.Grading 1 | r.LensFlareQuality 2 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | FX.MaxCPUParticlesPerEmitter 0 | fx.MaxNiagaraGPUParticlesSpawnPerFrame 0 | fx.EnableNiagaraSpriteRendering 0 | sg.EffectsQuality 0 | sg.TextureQuality 0 | r.MipMapLODBias 1 | r.Nanite.MaxPixelsPerEdge 1 | wp.Runtime.HLOD 1 | r.DetailMode 0 | r.MaxAnisotropy 8 | r.FidelityFX.FSR3.Enabled 0 | r.FidelityFX.FSR3.UseNativeDX12 0 | r.NGX.DLSS.Enable 0 | r.VT.EnableFeedback 0 | r.AOOverwriteSceneColor 0 | r.Water.SingleLayer 1 | r.Shading.FurnaceTest 0 | r.Shading.FurnaceTest.SampleCount 1 | r.GlobalMinDirectionalLightAngle 0 | r.RefractionQuality 2 | r.TemporalAA 1 | Gamma 3",
+    "last": "2026-10",
+    "risk": [
+     "turns off screen effects",
+     "hides some fire and smoke",
+     "flattens all lighting",
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "gamma 3 | grass.sizeScale 0 | r.water.singlelayer 0 | r.Water.SingleLayer.Reflection 0 | r.fog 0 | r.VolumetricFog 0 | r.BloomQuality 0 | r.SkylightIntensityMultiplier 1 | r.Nanite.MaxPixelsPerEdge 3 | r.ReflectionMethod 0 | r.dynamicglobalilluminationmethod 0 | r.EyeAdaptationQuality 0 | r.Tonemapper.Sharpen 3 | r.Tonemapper.Contrast 3 | sg.GlobalIlluminationQuality 0 | r.VolumetricCloud 0 | r.shadowquality 0 | r.Color.Grading 0",
+    "last": "2026-10",
+    "risk": [
+     "hides the water surface"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "grass.sizeScale 0 | r.Nanite.MaxPixelsPerEdge 4 | r.shadowquality 0 | r.Lumen.Reflections.Allow 0 | r.Color.Grading 0 | r.MotionBlur.Amount 0 | r.Fog 0 | sg.FoliageQuality 0 | r.Water.SingleLayer.Reflection 0 | r.LightShaftQuality 0 | sg.TextureQuality 0 | r.BloomQuality 0 | r.VolumetricFog 0 | r.Lumen.DiffuseIndirect.Allow 1 | r.ScreenPercentage 60 | r.Tonemapper.Sharpen 2 | r.VolumetricCloud 0 | sg.GlobalIlluminationQuality 1",
+    "last": "2026-10",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricFog 0 | r.Lumen.Reflections.Allow 0 | r.DynamicGlobalIlluminationMethod 0 | r.LightFunctionQuality 0 | r.ShadowQuality 0 | grass.SizeScale 0.5",
+    "last": "2026-10",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricFog 0 | sg.FoliageQuality 0 | r.BloomQuality 0 | r.Tonemapper.Sharpen 2 | r.fog 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | sg.GlobalIlluminationQuality 0 | r.shadow.virtual.enable 0 | r.SkyAtmosphere 1 | r.AOOverwriteSceneColor 0 | r.VT.EnableFeedback 0 | fx.enableniagaraspriterendering 1 | r.ScreenPercentage 100 | gamma 3 | r.Shadow.CSM.MaxCascades 0 | r.contactshadows 0 | r.SkylightIntensityMultiplier 3 | r.NGX.DLSS.Enable 1 | grass.sizeScale 0 | r.volumetriccloud 0 | r.Water.SingleLayer.Reflection 0 | r.shadowquality 0 | r.mipmaplodbias 0 | r.lumen.screenprobegather.radiancecache.proberesolution 16",
+    "last": "2026-09",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.grass.DensityQualityLevel 0 | grass.sizeScale 0 | r.LightShaftQuality 0 | r.Nanite.MaxPixelsPerEdge 3 | r.shadowquality 0 | r.volumetricfog 0 | r.Water.SingleLayer.OptimizedClear 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 1 | r.skylightintensitymultiplier 5 | r.postprocessing.disablematerials 1 | r.Lumen.Reflections.Contrast 0 | wp.Runtime.HLOD.ForceDisable 1 | r.Tonemapper.Sharpen 3 | r.Water.SingleLayer 0 | gamma 3 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | r.LightCulling.Quality 0 | r.ScreenPercentage 100 | r.Water.SingleLayer.Reflection 0 | r.dynamicglobalilluminationmethod 1 | r.contactshadows 0 | r.mipmaplodbias 0 | r.lumen.screenprobegather.radiancecache.proberesolution 16 | sg.texturequality 0 | r.vsync 0 | sg.FoliageQuality 0 | r.BloomQuality 0 | r.fog 0 | sg.GlobalIlluminationQuality 0 | r.Shadow.Virtual.Enable 0 | r.SkyAtmosphere 1 | r.AOOverwriteSceneColor 0 | r.VT.EnableFeedback 0 | fx.enableniagaraspriterendering 1 | r.volumetriccloud 0 | r.MinRoughnessOverride 1 | r.LODDistanceFactor 1 | r.Streaming.MipBias 1 | r.ShadowDistance 500 | r.DepthOfFieldQuality 0 | r.MotionBlurQuality 0 | fx.MaxNiagaraGPUParticlesSpawnPerFrame 0",
+    "last": "2026-09",
+    "risk": [
+     "turns off screen effects",
+     "hides the water surface"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Nanite.MaxPixelsPerEdge 2 | r.dynamicglobalilluminationmethod 0",
+    "last": "2026-09",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.fog 0 | r.VolumetricFog 0 | r.VolumetricCloud 0 | r.ShadowQuality 0 | r.Shadow.Virtual.Enable 0 | r.ContactShadows 0 | r.DynamicGlobalIlluminationMethod 0 | r.Lumen.Reflections.Allow 0 | r.LightShafts 0 | r.BloomQuality 0 | r.MotionBlurQuality 0 | r.LensFlareQuality 0 | r.Water.SingleLayer.Reflection 0 | r.Water.SingleLayer.SSR 0 | fx.Niagara.GlobalBudgetScale 0.5 | grass.sizeScale 0.25 | r.OneFrameThreadLag 1 | t.MaxFPS 60 | r.Color.Granding 0 | r.FidelityFX.FI.Enabled 0",
+    "last": "2026-08",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.DynamicGlobalIlluminationMethod 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Nanite.MaxPixelsPerEdge 6 | r.DistanceFieldShadowing 0 | r.Shadow.Virtual.Enable 0 | r.Shadow.CSM.MaxCascades 1 | r.Shadow.MaxCSMResolution 512 | r.ContactShadows 0 | r.AmbientOcclusionLevels 0 | r.MaterialQualityLevel 2 | r.Water.SingleLayer.Reflection 0 | r.ScreenPercentage 100 | r.AntiAliasingMethod 0 | grass.sizeScale 0.35 | r.ViewDistanceScale 0.6 | r.MaxAnisotropy 8 | r.SSR.Quality 0 | r.SSGI.Quality 0 | r.MotionBlurQuality 0 | r.DepthOfFieldQuality 0 | r.BloomQuality 1 | r.LensFlareQuality 0 | r.EyeAdaptationQuality 0 | r.SceneColorFringeQuality 0 | r.HZBOcclusion 2 | r.Tonemapper.GrainQuantization 0",
+    "last": "2026-08",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.Lumen.DiffuseIndirect.Allow 0 | r.SkyAtmosphere 1 | r.Lumen.ScreenProbeGather.ScreenTraces 0 | r.AOOverwriteSceneColor 0 | grass.sizeScale 0 | r.SkylightIntensityMultiplier 3 | r.Lumen.Reflections.Contrast 0 | fx.EnableNiagaraSpriteRendering 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.fog 0 | grass.densityscale 0 | r.PostProcessing.DisableMaterials 1 | r.shadowquality 0 | r.DistanceFieldShadowing 0 | r.Shadow.Virtual.Enable 0 | r.MinRoughnessOverride 1 | r.lightshaftquality 0 | grass.DisableDynamicShadows 1 | r.BloomQuality 0 | r.ScreenPercentage 100 | r.ToneMapper.Sharpen 3 | r.LightCulling.Quality 0 | r.Water.SingleLayer 0 | wp.Runtime.HLOD 1 | sg.TextureQuality 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 64 | r.depthoffieldquality 0 | r.LightShafts 0 | r.Lumen.Reflections.Allow 0 | r.MipMapLODBias 0 | gamma 2.8 | r.Water.SingleLayer.Reflection 0 | r.dynamicglobalilluminationmethod 0 | r.contactshadows 0 | r.vsync 0 | sg.FoliageQuality 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | sg.GlobalIlluminationQuality 0 | r.VT.EnableFeedback 0 | FX.MaxCPUParticlesPerEmitter 1 | r.shadow.csm.maxcascades 0 | r.FidelityFX.FI.Enabled 0 | r.DefaultFeature.AmbientOcclusion 0 | r.DefaultFeature.MotionBlur 0 | r.DefaultFeature.Bloom 0 | r.DefaultFeature.LensFlare 0 | r.DefaultFeature.FilmGrain 0 | r.PostProcessAAQuality 0 | r.SSR.Quality 0 | r.Tonemapper.Quality 0 | r.DistanceFieldResolutionScale 0.5 | r.ParticleLODBias 2 | r.SkyAtmosphere.Quality 0 | r.DistanceFieldAmbientOcclusion 0 | r.HZBOcclusion 0 | r.TranslucencyLightingVolume 0 | r.PostProcessQuality 0",
+    "last": "2026-08",
+    "risk": [
+     "turns off screen effects",
+     "hides the water surface",
+     "hides some fire and smoke"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.fog 0 | r.volumetricfog 0 | r.volumetriccloud 0 | gamma 4",
+    "last": "2026-08",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.fog 0 | r.ShadowQuality 0 | r.Shadow.Virtual.Enable 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | grass.densityScale 0 | grass.sizeScale 0 | r.Nanite.MaxPixelsPerEdge 4 | r.PostProcessing.DisableMaterials 1 | r.MinRoughnessOverride 1 | r.BloomQuality 0 | r.ToneMapper.Sharpen 3 | r.Water.SingleLayer.Reflection 0",
+    "last": "2026-08",
+    "risk": [
+     "turns off screen effects"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.Nanite.MaxPixelsPerEdge 4 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.Lumen.DiffuseIndirect.Allow 0 | r.Lumen.Reflections.Allow 0 | r.DynamicGlobalIlluminationMethod 2 | r.ShadowQuality 0 | r.DistanceFieldShadowing 0 | r.VolumetricFog 0 | r.VolumetricCloud 0 | grass.densityScale 0",
+    "last": "2026-08",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "t.MaxFPS 0 | r.ScreenPercentage 75 | sg.FoliageQuality 0 | sg.GlobalIlluminationQuality 1 | wp.Runtime.HLOD 0 | wp.Runtime.HLOD.ForceDisable 1 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | r.Lumen.Reflections.Allow 0 | r.LightCulling.Quality 1 | r.SkyAtmosphere 1 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.fog 1 | R.ShadowQuality 3 | r.Shadow.Virtual.Enable 0 | r.Shadow.CSM.MaxCascades 3 | r.Shadow.MaxResolution 2048 | r.Shadow.MinResolution 512 | r.Shadow.RadiusThreshold 0.04 | r.DistanceFieldShadowing 1 | r.ContactShadows 0 | r.Water.SingleLayer.Reflection 0 | r.depthoffieldquality 0 | r.BloomQuality 1 | r.LightShaftQuality 0 | r.lightshafts 0 | r.Tonemapper.Sharpen 0.8 | r.viewdistance 0 | r.detailmode 0 | grass.sizeScale 0 | grass.densityscale 0 | r.foliage.WPODisableMultiplier 1",
+    "last": "2026-07",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Fog 0 | r.SkyAtmosphere 0 | r.SkylightIntensityMultiplier 3 | r.ShadowQuality 0 | r.Shadow.Virtual.Enable 0 | r.ContactShadows 0 | r.DistanceFieldShadowing 0 | r.Lumen.HardwareRayTracing 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | grass.densityscale 0 | sg.FoliageQuality 0 | r.Water.SingleLayer 0 | r.Water.SingleLayer.Reflection 0 | r.UnderwaterPostProcessQuality 0 | r.Water.SingleLayer.VSMFiltering 0 | r.Water.SingleLayer.OptimizedClear 0 | r.Nanite.MaxPixelsPerEdge 4 | r.PostProcessingQuality 0 | r.BloomQuality 0 | r.LightShafts 0 | r.LensFlareQuality 0 | r.Tonemapper.Sharpen 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | gamma 3 | r.GeometryCollection.EnableSimulation 0 | wp.Runtime.HLOD 0",
+    "last": "2026-07",
+    "risk": [
+     "hides the water surface",
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.ShadowQuality 0 | r.ContactShadows 0 | r.DistanceFieldShadowing 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Water.SingleLayer.Reflection 0 | r.Water.SingleLayer.SSR 0 | r.AntiAliasingMethod 0 | r.MotionBlurQuality 0 | r.DepthOfFieldQuality 0 | r.BloomQuality 0 | r.LensFlareQuality 0 | r.AmbientOcclusionLevels 0 | r.ScreenPercentage 100 | r.VSync 0 | t.MaxFPS 0",
+    "last": "2026-07",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.fog 0 | r.volumetricfog 0 | r.volumetriccloud 0 | R.dynamicglobalilluminationmethod 2",
+    "last": "2026-07",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.Lumen.Reflections.Allow 0 | r.DynamicGlobalIlluminationMethod 0 | r.VolumetricCloud 0 | r.volumetricfog 0",
+    "last": "2026-07",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.Lumen.DiffuseIndirect.Allow 1 | r.SkyAtmosphere 0 | r.Lumen.ScreenProbeGather.ScreenTraces 0 | r.AOverwriteSceneColor 1 | grass.sizeScale 0 | r.SkylightIntensityMultiplier 3 | r.Lumen.Reflections.Contrast 0 | fx.EnableNiagaraSpriteRendering 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.fog 0 | grass.densityscale 0 | r.PostProcessing.DisableMaterials 1 | r.shadowquality 0 | r.DistanceFieldShadowing 0",
+    "last": "2026-07",
+    "risk": [
+     "turns off screen effects",
+     "hides some fire and smoke",
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.EyeAdaptationQuality 1 | r.Nanite.MaxPixelsPerEdge 4 | r.DynamicGlobalIlluminationMethod 2 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.Shadow.Virtual.Enable 0 | r.Shaodw.CSM.MaxCascades 0",
+    "last": "2026-07",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.Water.SingleLayer.Reflection 0 | r.Nanite.MaxPixelsPerEdge 4 | r.DynamicGlobalIlluminationMethod 0 | r.volumetriccloud 0 | r.volumetricfog 0 | r.ShadowQuality 0 | grass.sizescale 0 | r.ContactShadows 0 | r.LensFlareQuality 0 | r.Fog 0",
+    "last": "2026-07",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "grass.CullDistanceScale 2 | r.Shadow.DistanceScale 0 | grass.sizeScale 1.5 | grass.DensityScale 1 | r.VolumetricCloud.StepSizeOnZeroConservativeDensity 10",
+    "last": "2026-06",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricFog 0 | r.VolumetricCloud 0 | r.LightFunctionQuality 0 | r.GlobalIllumination 0",
+    "last": "2026-06",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.Water.SingleLayer.Reflection 0 | r.ShadowQuality 0 | r.Shadow.Virtual.Enable 0 | r.Shadow.CSM.MaxCascades 0 | r.DistanceFieldShadowing 0 | r.BloomQuality 0 | r.LightShaftQuality 0 | r.ContactShadows 0 | r.Nanite.MaxPixelsPerEdge 4 | r.Streaming.FullyLoadUsedTextures 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Fog 0 | grass.DensityScale 0 | grass.SizeScale 0 | Ark.ConvertGroundClutter 0 | r.Lumen.Reflections.Enable 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.DynamicGlobalIlluminationMethod 0 | r.VSync 0 | r.TextureStreaming 0.5 | r.FidelityFX.FI.Enabled 0 | sg.ResolutionQuality 70 | sg.AntiAliasingQuality 0 | sg.ShadowQuality 0 | sg.FoliageQuality 1 | sg.EffectsQuality 0 | sg.ReflectionQuality 0 | sg.TextureQuality 0 | r.GTSyncType 0 | t.MaxFPS 120 | r.ScreenPercentage 35 | r.Tonemapper.Sharpen 0 | sg.ShadingQuality 0 | sg.ViewDistanceQuality 0 | r.SSR.Temporal 0 | r.ReflectionEnvironment 0 | r.TonemapperQuality 0 | r.SceneColorFringeQuality 0 | r.PostProcessing.DisableMaterials 1 | r.DefaultFeature.AntiAliasing 0",
+    "last": "2026-04",
+    "risk": [
+     "turns off screen effects"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.Shadow.CSM.TransitionScale 0 | r.Shadow.DistanceScale 0.1 | r.Shadow.MaxResolution 2 | r.Shadow.MinResolution 2 | r.Shadow.RadiusThreshold 0.1 | r.ViewDistanceScale 1 | r.Tonemapper.Quality 0 | r.Tonemapper.Sharpen 2 | r.SkyAtmosphere 1 | r.Lumen.ScreenProbeGather.ScreenTraces 0 | r.AOOverwriteSceneColor 1 | grass.SizeScale 0 | r.Lumen.Reflections.Contrast 0 | fx.EnableNiagaraSpriteRendering 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.fog 0 | grass.densityscale 0 | r.PostProcessing.DisableMaterials 1 | r.shadowquality 0 | r.DistanceFieldShadowing 0 | r.Shadow.Virtual.Enable 0 | r.MinRoughnessOverride 1 | r.lightshaftsquality 0 | r.Nanite.MaxPixelsPerEdge 4 | grass.DisableDynamicShadows 1 | r.BloomQuality 0 | r.ScreenPercentage 60 | r.LightCulling.Quality 0 | r.LightShaftQuality 0 | r.Water.SingleLayer 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.depthoffieldquality 0 | r.LightShafts 0 | r.MipMapLODBias 0 | r.VT.EnableFeedback 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | wp.Runtime.HLOD.ForceDisable 1 | foliage.WPODisableMultiplier 1 | r.Shading.FurnaceTest.SampleCount 0 | t.MaxFPS 0 | r.Shadow.CSM.MaxCascades 0 | r.Lumen.Reflections.Allow 1 | gamma 2.8 | r.fidelityfx.fsr3.enabled 0 | r.fidelityfx.fsr3.qualitymode 0 | r.fidelityfx.fi.enabled 0",
+    "last": "2026-03",
+    "risk": [
+     "turns off screen effects",
+     "hides the water surface",
+     "hides some fire and smoke"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.volumetricfog 0 | grass.sizescale 0 | r.shadowquality 0 | r.volumetriccloud 0 | r.bloomquality 0 | ark.convertgroundclutter 0 | gamma 3",
+    "last": "2026-03",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.volumetricfog 0 | r.volumetriccloud 0 | Grass.sizescale 0 | r.shadowquality 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Shadow.Virtual.Enable 0 | r.fog 0 | r.ContactShadows 0",
+    "last": "2026-02",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.fog 0 | r.volumetriccloud 0 | gamma 3 | r.dfshadowquality 0",
+    "last": "2026-02",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.fog 0 | r.volumetricfog 0 | r.volumetriccloud 0 | grass.sizescale 0 | r.bloomquality 0 | grass.densityscale 0 | r.contactshadows 0 | r.dynamicglobalilluminationmethod 0 | r.skylightintensitymultiplier 5 | r.nanite.maxpixelsperedge 2 | r.shadow.csm.maxcascades 0 | r.shadow.virtual.enable 0 | r.distancefieldshadowing 0 | r.shadowquality 0 | r.lumendiffuseindirect.allow 0 | r.lumen.screenprobegather.radiancecache.proberesolution 16 | r.water.singlelayer.reflection 0 | r.lumen.reflections.allow 0 | r.lensflarequality 0 | r.maxanisotropy 1 | r.veiwtexturemipbias.offset 3 | r.lightfunctionquality 0 | r.skylightquality 1 | fx.niagaraspriterendering 0 | ark.maxactivedestroyedmeshgeocollectioncount 0 | r.vtenablefeedback 0 | r.vsync 0 | r.tonemapper.sharpen 1 | t.maxfps 0 | r.depthoffieldquality 0 | r.lightculling.quality 0 | r.detailmode 0 | r.aooverwritescenecolor 0 | r.vt.enablefeedback 0",
+    "last": "2026-02",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.ViewDistanceScale 10 | r.Shadow.DistanceScale 2 | r.Nanite.MaxPixelsPerEdge 1 | wp.Runtime.HLOD 1 | grass.SizeScale 0.4 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.fog 0 | r.Water.SingleLayer 0 | r.Water.SingleLayer.Reflection 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.dynamicglobalilluminationmethod 0 | r.DistanceFieldAO 1 | r.AOOverwriteSceneColor 0 | r.shadowquality 0 | r.Shadow.Virtual.Enable 0 | r.DistanceFieldShadowing 0 | r.ScreenPercentage 100 | r.MipMapLODBias 0 | r.BloomQuality 0 | r.depthoffieldquality 0 | r.ToneMapper.Sharpen 1.5 | gamma 2.5 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | FX.MaxCPUParticlesPerEmitter 1",
+    "last": "2026-02",
+    "risk": [
+     "hides the water surface"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.ShadowQuality 0 | R.Shadow.Virtual.Enable 0 | r.VolumetricCloud 0 | r.VolumetricFog 0",
+    "last": "2026-02",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.fog 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | grass.densityScale 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0",
+    "last": "2026-01",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "t.MaxFPS 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.BloomQuality 0 | r.FidelityFX.FSR3.QualityMode 0 | r.FidelityFX.FSR3.Enabled 0 | r.LightShaftQuality 0 | grass.sizeScale 0 | r.shadowquality 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Lumen.Reflections.Allow 0 | r.Water.SingleLayer.Reflection 0 | wp.Runtime.HLOD.ForceDisable 1 | Gamma 4 | r.MipMapLODBias 0 | grass.densityscale 0 | r.Shadow.Virtual.Enable 0 | r.Shadow.CSM.MaxCascades 0 | sg.FoliageQuality 0 | sg.texturequality 0 | wp.Runtime.HLOD 0 | r.lumen.screenprobegather.radiancecache.proberesolution 16 | r.PostProcessing.DisableMaterials 1 | r.contactshadows 0 | r.depthoffieldquality 0 | r.Fog 0 | r.LightCulling.Quality 0 | r.SkylightIntensityMultiplier 2 | r.Shading.FurnaceTest.SampleCount 0 | r.ScreenPercentage 100 | r.detailmode 0 | r.vsync 0 | r.Tonemapper.Sharpen 3 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | sg.GlobalIlluminationQuality 0 | r.SkyAtmosphere 1 | r.AOOverwriteSceneColor 1 | r.VT.EnableFeedback 0 | r.ReflectionMethod 1 | r.SkyLight.RealTimeReflectionCapture 0 | r.EyeAdaptation.BlackHistogramBucketInfluence 0 | r.Color.Grading 0 | fx.MaxNiagaraGPUParticlesSpawnPerFrame 50 | r.MinRoughnessOverride 1",
+    "last": "2026-01",
+    "risk": [
+     "turns off screen effects"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.Tonemapper.Sharpen 2 | r.Shadow.Virtual.Enable 0 | r.Shadow.CSM.MaxCascades 0 | r.ContactShadows 0 | r.ShadowQuality 0 | r.DistanceFieldShadowing 0 | r.VolumetricCloud 0 | grass.sizeScale 0 | r.VolumetricFog 0 | r.Fog 0 | r.MotionBlur.Amount 0 | r.Color.Grading 0 | r.SkylightIntensityMultiplier 3 | r.LightShaftQuality 0 | r.BloomQuality 0 | sg.FoliageQuality 0 | r.Lumen.DiffuseIndirect.Allow 1",
+    "last": "2026-01",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.Nanite.MaxPixelsPerEdge 2 | r.MaterialQualityLevel 0 | r.DynamicGlobalIlluminationMethod 0 | r.volumetricfog 0 | r.Shadow.CSM.MaxCascades 0 | r.Water.SingleLayer.Reflection 0 | r.Lumen.AsyncCompute 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 8 | r.Lumen.Reflections.Allow 0 | r.ReflectionMethod 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Shadow.Virtual.Enable 0 | r.Lumen.ScreenProbeGather.DiffuseIntegralMethod 0 | r.ContactShadows 0 | r.LightShaftQuality 0 | r.BloomQuality 0 | r.ShadowQuality 0 | grass.densityScale 0 | r.Fog 0 | r.LightShaftDownSampleFactor 1 | r.VolumetricCloud 0",
+    "last": "2026-01",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricFog 0 | r.Nanite.MaxPixelsPerEdge 2 | r.Shadow.CSM.MaxCascades 0 | r.ContactShadows 0 | r.SkylightIntensityMultiplier 3 | r.VolumetricCloud 0 | wp.Runtime.HLOD 0 | r.shadowquality 0 | r.Water.SingleLayer.Reflection 0 | r.LightShaftQuality 0 | r.BloomQuality 0 | r.Lumen.Reflections.Allow 0 | r.DistanceFieldShadowing 0 | r.fog 0",
+    "last": "2026-01",
+    "risk": [],
+    "cut": true
+   }
+  ],
+  "2025": [
+   {
+    "cmd": "grass.sizesScale 0 | r.fog 0 | r.volumetriccloud 0 | r.shadow.virtual.enable 0",
+    "last": "2025-12",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.BloomQuality 0 | r.ContactShadows 0 | r.depthoffieldquality 0 | r.DistanceFieldShadowing 0 | r.DynamicGlobalIlluminationMethod 1 | r.lumen.diffuseindirect.allow 1 | r.lumen.reflections.allow 0 | r.lumen.screenprobegather.mipmaplodbias 1 | r.Nanite.MaxPixelsPerEdge 4 | r.PostProcessing.DisableMaterials 1 | r.radiancecache.proberesolution 16 | r.Shading.FurnaceTest 1 | r.Shading.FurnaceTest.SampleCount 0 | r.shadow.csm.maxcascades 0 | r.Shadow.Virtual.Enable 0 | r.shadowquality 0 | r.SkylightIntensityMultiplier 10 | r.Tonemapper.Sharpen 3 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.vsync 0 | r.Water.SingleLayer.Reflection 0 | sg.FoliageQuality 0 | sg.texturequality 0 | r.SkyAtmosphere 1 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | r.Fog 0 | sg.ReflectionQuality 0 | grass.densityscale 0 | grass.sizescale 0 | wp.Runtime.HLOD.ForceDisable 1 | r.Shadow.Nanite 0 | r.Lumen.ScreenProbeGather.ShortRangeAO 0 | r.AOOverwriteSceneColor 0 | r.detailmode 0 | r.ScreenPercentage 100 | r.VT.EnableFeedback 0 | r.globalmindirectionallightangle 200",
+    "last": "2025-12",
+    "risk": [
+     "turns off screen effects",
+     "flattens all lighting"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "grass.sizeScale 0 | r.volumetriccloud 0 | r.Water.SingleLayer.Reflection 0 | r.ShadowQuality 0 | r.Shadow.Virtual.Enable 0 | r.dynamicglobalilluminationmethod 0 | r.ContactShadows 0 | r.vsync 0 | r.VolumetricFog 0 | sg.FoliageQuality 0 | r.BloomQuality 0 | r.fog 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | sg.GlobalIlluminationQuality 1 | r.SkyAtmosphere 1 | r.AOOverwriteSceneColor 1 | r.VT.EnableFeedback 0 | r.SkylightIntensityMultiplier 3 | r.ScreenPercentage 100 | r.Shadow.CSM.MaxCascades 0 | r.DistanceFieldShadowing 0 | fx.enableniagaraspriterendering 0 | gamma 3",
+    "last": "2025-12",
+    "risk": [
+     "hides some fire and smoke"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.ScreenPercentage 100 | r.VT.EnableFeedback 0 | sg.GlobalIlluminationQuality 0 | r.BloomQuality 0 | sg.FoliageQuality 0 | r.Nanite.MaxPixelsPerEdge 5 | r.vsync 0 | sg.texturequality 0 | r.fog 0 | r.VolumetricFog 0 | r.shadow.virtual.enable 0 | r.shadowquality 0 | r.Water.SingleLayer.Reflection 0 | r.Tonemapper.Sharpen 1.3 | grass.sizeScale 0.5",
+    "last": "2025-12",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "grass.densityScale 0 | grass.sizeScale 0 | r.foliage.AutoBoundsWPODisableMax 0 | r.foliage.WPODisableMultiplier 0 | sg.FoliageQuality 0 | r.shadowquality 0 | r.DistanceFieldShadowing 0 | r.ContactShadows 0 | r.HFShadowQuality 0 | r.shadow.virtual.enable 0 | r.Shadow.CSM.MaxCascades 0 | sg.GlobalIlluminationQuality 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.Lumen.ScreenProbeGather.ScreenTraces 0 | r.SkyLight.RealTimeReflectionCapture 0 | r.SkyLightingQuality 1 | r.volumetriccloud 0 | r.volumetricfog 0 | r.fog 0 | r.water.singlelayer.reflection 0 | sg.TextureQuality 0 | r.MaxAnisotropy 1 | r.Nanite.MaxPixelsPerEdge 3 | r.MotionBlur.Amount 0 | r.depthoffieldquality 0 | r.bloomquality 0 | r.Color.Grading 0 | r.LightShafts 0 | r.VT.EnableFeedback 0 | r.Tonemapper.Sharpen 4 | gamma 3 | r.LightShaftQuality 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.LightCulling.Quality 0 | r.AOOverwriteSceneColor 0 | r.SkyAtmosphere 1 | r.MipMapLODBias -3 | r.SkylightIntensityMultiplier 2",
+    "last": "2025-12",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "grass.densityScale 1 | grass.sizeScale 1 | r.foliage.AutoBoundsWPODisableMax 1 | r.foliage.WPODisableMultiplier 1 | sg.FoliageQuality 3 | r.shadowquality 3 | r.DistanceFieldShadowing 1 | r.ContactShadows 1 | r.HFShadowQuality 1 | r.shadow.virtual.enable 1 | r.Shadow.CSM.MaxCascades 3 | sg.GlobalIlluminationQuality 3 | r.Lumen.Reflections.Allow 1 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 32 | r.Lumen.ScreenProbeGather.ScreenTraces 1 | r.SkyAtmosphere 1 | r.SkyLight.RealTimeReflectionCapture 1 | r.SkyLightingQuality 3 | r.volumetriccloud 1 | r.volumetricfog 1 | r.fog 1 | r.water.singlelayer.reflection 1 | sg.TextureQuality 3 | r.MaxAnisotropy 8 | r.Nanite.MaxPixelsPerEdge 3 | r.MotionBlur.Amount 1 | r.depthoffieldquality 2 | r.bloomquality 3 | r.Color.Grading 1 | r.LightShafts 1 | r.VT.EnableFeedback 1 | r.Tonemapper.Sharpen 1 | gamma 2.5 | r.LightShaftQuality 1 | r.Lumen.DiffuseIndirect.Allow 1 | r.LightCulling.Quality 1 | r.AOOverwriteSceneColor 1 | r.MipMapLODBias -10 | r.SkylightIntensityMultiplier 1",
+    "last": "2025-11",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "Grass.sizescale 0 | r.volumetriccloud 0 | r.Fog 0 | grass.densityscale 0 | r.Shadowquality 0 | sg.texturequality 0",
+    "last": "2025-11",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.volumetricfog 0 | r.volumetricCloud 0 | grass.sizeScale 0 | gamma 3",
+    "last": "2025-11",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.Shadow.CSM.TransitionScale 0 | r.Shadow.DistanceScale 0.1 | r.Shadow.MaxResolution 2 | r.Shadow.MinResolution 2 | r.Shadow.RadiusThreshold 0.1 | r.ViewDistanceScale 1 | r.Tonemapper.Quality 0 | r.ToneMapper.Sharpen 2 | r.Lumen.DiffuseIndirect.Allow 1 | r.SkyAtmosphere 0 | r.Lumen.ScreenProbeGather.ScreenTraces 0 | r.AOverwriteSceneColor 1 | Grass.sizescale 0 | r.SkylightIntensityMultiplier 3 | r.Lumen.Reflections.Contrast 0 | fx.EnableNiagaraSpriteRendering 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.fog 0 | grass.densityscale 0 | r.PostProcessing.DisableMaterials 1 | r.shadowquality 0 | r.DistanceFieldShadowing 0 | r.Shadow.Virtual.Enable 0 | r.MinRoughnessOverride 1 | r.LightShaftQuality 0 | r.Nanite.MaxPixelsPerEdge 0 | grass.DisableDynamicShadows 1 | r.BloomQuality 0 | r.ScreenPercentage 100 | r.LightCulling.Quality 0 | r.Water.SingleLayer 0 | sg.TextureQuality 1 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.depthoffieldquality 0 | r.LightShafts 0 | r.Lumen.Reflections.Allow 0 | r.MipMapLODBias 0 | gamma 2.8 | r.Water.SingleLayer.Reflection 0 | r.Shadow.CSM.MaxCascades 1 | sg.FoliageQuality 0 | wp.Runtime.HLOD 1 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0",
+    "last": "2025-11",
+    "risk": [
+     "turns off screen effects",
+     "hides the water surface",
+     "hides some fire and smoke",
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Fog 0 | r.SkylightIntensityMultiplier 1 | r.vsync 0 | r.Tonemapper.Sharpen 1 | Gamma 2.5 | r.DynamicGlobalIlluminationMethod 1 | r.BloomQuality 0 | r.LensFlareQuality 0 | r.MaxAnisotropy 1 | r.ViewTextureMipBias.Offset 1 | r.LightFunctionQuality 1 | r.SkyLightingQuality 1",
+    "last": "2025-11",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.volumetriccloud 0 | r.nanite.maxpixelsperedge 4 | r.volumetricfog 0 | r.Water.SingleLayer 0 | r.LightShaftQuality 0 | r.DistanceFieldShadowing 0 | r.SkylightIntensityMultiplier 3 | r.Shadow.CSM.MaxCascades 0 | r.ContactShadows 0 | wp.runtime.HLOD 0 | gamma 3 | r.Tonemapper.Sharpen 3 | r.ScreenPercentage 85 | r.lumen.reflections.allow 1 | r.nanite.vsmmeshshaderrasterization 0 | r.bloomquality -2 | r.water.singlelayer.reflection 0 | r.dynamicglobalilluminationmethod 2 | r.lumen.screenprobegather.radiancecache.proberesolution 16 | grass.sizescale 0",
+    "last": "2025-11",
+    "risk": [
+     "hides the water surface"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.water.singleLayer.Reflection 3 | r.volumetricfog 0 | r.volumetriccloud 0 | r.lumen.reflections.maxroughnessToTrace 0 | r.Nanite.MaxPixelsPerEdge 4",
+    "last": "2025-10",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "grass.sizeScale 0 | r.volumetriccloud 0 | r.Water.SingleLayer.Reflection 0 | r.shadowquality 0 | sg.texturequality 0 | r.vsync 0 | r.Nanite.MaxPixelsPerEdge 5 | r.VolumetricFog 0 | sg.FoliageQuality 0 | r.BloomQuality 0 | r.Tonemapper.Sharpen 3 | r.fog 0 | sg.GlobalIlluminationQual 0 | r.Shadow.Virtual.Enable 0 | r.VT.EnableFeedback 0 | r.SkylightIntensityMultiplier 3 | r.AOOverwriteSceneColor 0 | r.NGX.DLSS.Enable 1 | r.fidelityfx.fsr3.enabled 0 | r.fidelityfx.fsr3.qualitymode 0 | r.fidelityfx.fi.enabled 0",
+    "last": "2025-10",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Fog 0 | r.BloomQuality 0 | r.LensFlareQuality 0",
+    "last": "2025-10",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "gamma 4 | grass.sizeScale 0 | r.tonemapper.sharpen 5 | r.VolumetricCloud 0 | r.Water.SingleLayer.Reflection 0 | r.ShadowQuality 0 | r.Shadow.CSM.MaxCascades 0 | r.depthoffieldquality 0 | r.Shadow.Virtual.Enable 0 | r.ContactShadows 0 | r.DistanceFieldShadowing 0 | r.MipMapLODBias 0 | sg.texturequality 0 | r.vsync 0 | r.Nanite.MaxPixelsPerEdge 3 | r.VolumetricFog 0 | sg.FoliageQuality 0 | r.BloomQuality 0 | r.Shading.FurnaceTest 1 | r.Shading.FurnaceTest.SampleCount 0 | r.PostProcessing.DisableMaterials 1 | r.SkylightIntensityMultiplier 3 | r.Fog 0 | r.lumen.reflections.allow 0 | r.MotionBlur.Amount 0 | r.Color.Grading 0 | r.LightShaftQuality 0 | r.Lumen.DiffuseIndirect.Allow 10 | r.fidelityfx.fsr3.enabled 0 | r.fidelityfx.fsr3.qualitymode 0 | r.fidelityfx.fi.enabled 0",
+    "last": "2025-10",
+    "risk": [
+     "turns off screen effects",
+     "flattens all lighting"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.Water.SingleLayer.Reflection 0 | r.Fog 0 | r.LightCulling.Quality 0 | r.Lumen.Reflections.Allow 1 | r.Lumen.Diffuselndirect.Allow 1 | r.DistanceFieldShadowing 1 | r.SkylightIntensityMultiplier 1 | sg.GloballlluminationQuality 1 | r.Nanite.MaxPixelsPerEdge 2 | r.Tonemapper.Sharpen 2 | r.SkyLight.RealTimeReflectionCapture 0 | r.Lumen.Reflections.Contrast -4 | r.LightMaxDrawDistanceScale -1 | r.Lumen.ScreenProbeGather.DirectLightingr.Color.Grading 0",
+    "last": "2025-10",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.ScreenPercentage 100 | r.fidelityfx.fsr3.enabled 0 | r.fidelityfx.fsr3.qualitymode 0 | r.fidelityfx.fi.enabled 0 | sg.ResolutionQuality 100 | sg.ViewDistanceQuality 0 | sg.AntiAliasingQuality 0 | sg.ShadowQuality 0 | sg.GlobalIlluminationQuality 0 | sg.ReflectionQuality 0 | sg.PostProcessQuality 0 | sg.TextureQuality 0 | sg.EffectsQuality 0 | sg.FoliageQuality 0 | sg.ShadingQuality 0 | sg.LandscapeQuality 0 | gamma 3 | wp.Runtime.HLOD 0 | fx.EnableNiagaraSpriteRendering 0 | grass.sizeScale 0 | r.fog 0 | r.VolumetricFog 0 | r.VolumetricCloud 0 | r.LightFunctionQuality 0 | r.LightCulling.Quality 0 | r.LightShaftQuality 0 | r.BloomQuality 0 | r.Tonemapper.Quality 0 | r.DepthOfFieldQuality 0 | r.SceneColorFringeQuality 0 | r.MinRoughnessOverride 1 | r.FastBlurThreshold 0 | r.SkyLightingQuality 1 | r.SkyAtmosphere 1 | r.PostProcessing.DisableMaterials 1 | r.AOOverwriteSceneColor 0 | r.shadow.virtual.enable 0 | r.ShadowQuality 0 | r.Shadow.CSM.MaxCascades 0 | r.Shadow.CSM.TransitionScale 0 | r.Shadow.DistanceScale 0 | r.Shadow.MaxResolution 0 | r.Shadow.MinResolution 0 | r.Shadow.RadiusThreshold 0 | r.Shadow.FadeResolution 0 | r.Shadow.TexelsPerPixel 0 | r.contactshadows 0 | r.DistanceFieldShadowing 0 | grass.DisableDynamicShadows 1 | r.ReflectionEnvironment 0 | r.ReflectionMethod 0 | r.AmbientOcclusionLevels 0 | r.RefractionQuality 0 | r.Water.SingleLayer.Reflection 0 | r.EyeAdaptationQuality 0 | r.EyeAdaptation.LensAttenuation 0.78 | r.DefaultFeature.AutoExposure False | r.Nanite.MaxPixelsPerEdge 0 | r.HZBOcclusion 0 | r.AllowOcclusionQueries 1 | r.EarlyZPass 0 | r.MaxAnisotropy 0 | r.ClearSceneMethod 1 | r.DefaultFeature.AmbientOcclusion False | r.DefaultFeature.Bloom False | r.DefaultFeature.LensFlareb False | r.DefaultFeature.MotionBlur False | r.CompileShadersForDevelopment 0 | r.CustomDepth 0 | r.TemporalAACurrentFrameWeight 0 | r.Tonemapper.Sharpen 2 | r.vsync 0",
+    "last": "2025-09",
+    "risk": [
+     "turns off screen effects",
+     "hides some fire and smoke"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.DynamicGlobalIlluminationMethod 0 | r.volumetriccloud 0 | r.shadowquality 0 | r.water.singlayerreflection 0 | r.materialqualitylevel 0 | r.fog 0 | r.volumetricfog 0 | r.screenpercentage 75",
+    "last": "2025-09",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.ShadowQuality 0 | r.BloomQuality 0 | r.ContactShadows 0 | r.LightShaftQuality 0 | r.Shadow.Virtual.Enable 0 | r.DistanceFieldShadowing 0 | r.Shadow.CSM.MaxCascades 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Water.SingleLayer.Reflection 0 | r.Lumen.Reflections.Allow 0 | r.MipMapLODBias 1 | r.DynamicGlobalIlluminationMethod 0 | r.Lumen.HardwareRayTracing 0 | r.FidelityFX.FSR3.ReactiveMaskReflectionScale 0 | r.RayTracing.Reflections.DirectLighting 0 | r.SkylightIntensityMultiplier 1 | r.LensFlareQuality 0 | r.LightFunctionQuality 0 | sg.FoliageQuality 0 | r.SkyLightingQuality 1 | r.Tonemapper.Sharpen 3 | r.Nanite.MaxPixelsPerEdge 4 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.VT.EnableFeedback 0 | r.Fog 0 | grass.sizeScale 0 | grass.densityScale 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0",
+    "last": "2025-09",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.fog 0 | r.volumetriccloud 0 | grass.sizescale 0 | r.shadowquality 0 | r.Lumen.Reflections.Allow 0 | r.Nanite.MaxPixelsPerEdge 4 | SG.FoliageQuality 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Water.SingleLayer.Reflection 0 | r.DynamicGlobalIlluminationMethod 2 | r.fidelityfx.fsr3.enabled 1",
+    "last": "2025-09",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.ContactShadows 0 | r.Lumen.Reflections.Allow 0 | r.Shadow.CSM.MaxCascades 0 | r.VolumetricCloud 0 | r.Water.SingleLayer.Reflection 0 | r.volumetricfog 0 | grass.sizescale .2 | r.fog 0",
+    "last": "2025-08",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "gamma 3 | grass.sizeScale 0 | grass.densityScale 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.ShadowQuality 0 | r.Water.SingleLayer 0 | sg.FoliageQuality 0 | r.Shadow.Virtual.Enable 0 | r.DistanceFieldShadowing 0 | r.Shadow.CSM.MaxCascades 0 | r.MaterialQualityLevel 1 | r.Water.SingleLayer.Reflection 0 | r.DynamicGlobalIlluminationMethod 0 | r.Contactshadows 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | sg.TextureQuality 0 | r.vsync 0 | r.SkyAtmosphere 0 | r.LightShaftQuality 0 | r.BloomQuality 0",
+    "last": "2025-08",
+    "risk": [
+     "hides the water surface",
+     "removes the sky"
+    ],
+    "cut": false
+   },
+   {
+    "cmd": "r.volumetriccloud 0 | r.dynamicglobalilluminationmethod 0 | grass.sizescale 0 | r.shadowquality 0",
+    "last": "2025-08",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "R.volumetricfog 0 | R.volumetriccloud 0 | R.fog 0 | R.Water.SingleLayer.Reflection 0",
+    "last": "2025-08",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "t.MaxFPS 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.ShadowQuality 0 | grass.sizeScale 0 | r.Water.SingleLayer.Reflection 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Lumen.Reflections.Allow 0 | wp.Runtime.HLOD.ForceDisable 1 | r.Nanite.MaxPixelsPerEdge 3 | r.MipMapLODBias 0 | r.SkylightIntensityMultiplier 5 | r.Tonemapper.Sharpen 3 | r.LightShaftQuality 0 | r.BloomQuality 0 | r.Shadow.Virtual.Enable 0 | r.Shadow.CSM.MaxCascades 0 | sg.FoliageQuality 0 | sg.TextureQuality 0 | r.DistanceFieldShadowing 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.PostProcessing.DisableMaterials 1 | r.ContactShadows 0 | r.DepthOfFieldQuality 0 | r.Fog 0 | r.LightCulling.Quality 0 | r.DynamicGlobalIlluminationMethod 0 | r.Shading.FurnaceTest.SampleCount 0 | r.DetailMode 0 | r.foliage.WPODisableMultiplier 1 | r.EyeAdaptationQuality 2 | r.SkyAtmosphere 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | r.grass.DensityQualityLevel 0 | FX.MaxCPUParticlesPerEmitter 50 | r.AOOverwriteSceneColor 0 | sg.GlobalIlluminationQuality 0 | Gamma 2.70 | r.VT.EnableFeedback 0 | r.GlobalMinDirectionalLightAngle 200 | r.VSync 0 | r.AntiAliasingMethod 2 | r.LensFlareQuality 0 | ark.VertexCountScaling 0 | grass.DisableDynamicShadows 1 | r.MinRoughnessOverride 1 | r.Lumen.Reflections.Contrast 0 | r.Shadow.RadiusThreshold 0.1 | r.SSR.MaxRoughness 0.9 | r.MotionBlurQuality 0 | r.SceneColorFringe.Max 0 | r.SceneColorFringeQuality 0 | r.ViewDistanceScale 7 | r.Shadow.DistanceScale 0.1 | r.FidelityFX.FSR3.Enabled 0 | r.FidelityFX.FSR3.QualityMode 0 | r.FidelityFX.FI.Enabled 0",
+    "last": "2025-07",
+    "risk": [
+     "turns off screen effects",
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "R.shadowquality 0 | R.volumetriccloud 0 | R.volumetricfog 0 | R.volumetricgrass 0",
+    "last": "2025-07",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.Fog 0 | grass.densityScale 0 | grass.sizeScale 0.5 | r.Nanite.MaxPixelsPerEdge 4 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 8 | r.DynamicGlobalIlluminationMethod 2 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Water.SingleLayer.Reflection 0 | r.ShadowQuality 0 | r.Shadow.CSM.MaxCascades 0 | r.Shadow.Virtual.Enable 0 | r.DistanceFieldShadowing 0 | r.ContactShadows 0 | r.MaterialQualityLevel 0 | r.AntiAliasingMethod 0 | sg.FoliageQuality 0",
+    "last": "2025-07",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.volumetricFog 0 | r.fog 0 | r.volumetricCloud 0 | r.grasssizescale 0",
+    "last": "2025-07",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.Shadow.MinResolution 2 | r.Shadow.RadiusThreshold 0.1 | r.ViewDistanceScale 1 | r.Tonemapper.Quality 0 | r.Tonemapper.Sharpen 2 | r.SkyAtmosphere 1 | r.Lumen.ScreenProbeGather.ScreenTraces 0 | r.AOverwriteSceneColor 1 | grass.sizeScale 0 | r.Lumen.Reflections.Contrast 0 | fx.EnableNiagaraSpriteRendering 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.fog 0 | grass.densityscale 0 | r.PostProcessing.DisableMaterials 1 | r.shadowquality 0 | r.DistanceFieldShadowing 0 | r.shadow.virtual.enable 0 | r.MinRoughnessOverride 1 | r.LightShaftQuality 0 | r.Nanite.MaxPixelsPerEdge 4 | grass.DisableDynamicShadows 1 | r.BloomQuality 0 | r.ScreenPercentage 60 | r.lightculling.quality 0 | r.Water.SingleLayer 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.depthoffieldquality 0 | r.LightShafts 0 | r.MipMapLODBias 0 | r.VT.EnableFeedback 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | wp.Runtime.HLOD.ForceDisable 1 | r.foliage.WPODisableMultiplier 1 | r.foliage.AutoBoundsWPODisableMax 1 | r.Shading.FurnaceTest.SampleCount 0 | t.MaxFPS 0 | r.Shadow.CSM.MaxCascades 0 | r.Lumen.Reflections.Allow 0 | gamma 2.8 | r.vsync 0 | r.DynamicGlobalIlluminationMethod 0 | r.skylightIntensityMultiplier 1 | r.ContactShadows 0 | r.lensflarequality 0 | r.detailmode 0 | r.materialqualitylevel 0",
+    "last": "2025-07",
+    "risk": [
+     "turns off screen effects",
+     "hides the water surface",
+     "hides some fire and smoke"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.ShadowQuality 0 | r.VolumetricFog 0 | r.bloomquality 0",
+    "last": "2025-07",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "R.volumetricfog 0 | grass.sizeScale 0 | r.dynamicglobalilluminationmethod 2 | R.nanite.maxpixelsperedge 4 | R.Water.SingleLayer.Reflector 0 | R.volumetriccloud 0",
+    "last": "2025-07",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.Nanite.MaxPixelsPerEdge 4 | r.DistanceFieldShadowing 1 | r.Shadow.Virtual.Enable 0 | r.Shadow.CSM.MaxCascades 0 | r.ContactShadows 1 | r.SkylightIntensityMultiplier 3 | r.VolumetricCloud 0 | grass.sizeScale 0 | wp.Runtime.HLOD 0 | r.ScreenPercentage 100 | r.Tonemapper.Sharpen 2 | r.VolumetricFog 0 | sg.GlobalIlluminationQuality 1 | grass.densityScale 0 | r.Water.SingleLayer 0 | r.DynamicGlobalIlluminationMethod 2 | r.ShadowQuality 0 | r.Water.SingleLayer.Reflection 0 | r.postprocessing.disablematerials 1 | r.Shading.FurnaceTest 1 | r.Shading.FurnaceTest.SampleCount 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | gamma 3",
+    "last": "2025-07",
+    "risk": [
+     "turns off screen effects",
+     "hides the water surface",
+     "flattens all lighting"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.fog 0 | r.volumetricfog 0 | r.volumetriccloud 0 | r.dynamicglobalilluminationmethod 0",
+    "last": "2025-07",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.AtmosphericFog 0 | r.DynamicGlobalIlluminationMethod 0 | r.Lumen.Reflections.Allow 0 | r.ScreenPercentage 65 | r.ShadowQuality 3 | r.ShadowDistanceField 0 | r.ContactShadows 0 | r.DepthOfFieldQuality 0 | r.Shadow.CSM.MaxCascades 2 | Grass.ScaleSize 0.5 | Grass.DensityScale 0.5 | Grass.CullDistance 1 | r.Water.SingleLayer.Reflection 0 | r.MaterialQualityLevel 0 | r.Nanite.MaxPixelsPerEdge 4",
+    "last": "2025-07",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "grass.sizeScale 0 | r.dynamicglobalilluminationmethod 0 | r.mipmaplodbias 1 | r.vsync 0 | r.volumetriccloud 0 | r.VolumetricFog 0 | r.Fog 0",
+    "last": "2025-07",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "grass.densityScale 0 | r.VolumetricCloud 0 | r.fog 0 | r.Nanite.MaxPixelsPerEdge 4 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.dynamicglobalilluminationmethod 0 | r.Water.SingleLayer.Reflection 0 | r.volumetricfog 0 | grass.sizescale 0 | r.SkyAtmosphere 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | sg.FoliageQuality 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.SkylightIntensityMultiplier 4 | sg.AntiAliasingQuality 0 | wp.Runtime.HLOD 0 | FX.MaxCPUParticlesPerEmitter 0 | r.mipmaplodbias 0 | r.VT.EnableFeedback 0 | r.BloomQuality 0 | r.MinRoughnessOverride 1 | r.SSR.Quality 0 | r.shadowquality 0 | r.shadow.virtual.enable 0 | r.contactshadows 0",
+    "last": "2025-07",
+    "risk": [
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.fog 0 | r.volumetriccloud 0 | r.dynamicglobalilluminationmethod 0 | r.grasssizescale 0",
+    "last": "2025-06",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "grass.sizeScale 0.0 | r.VolumectricCloud 0 | r.volumetricFog 0 | r.VolumetricCloud 0",
+    "last": "2025-06",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.Lumen.Diffuselndirect.Allow 1 | r.SkyAtmosphere 1 | r.SkylightintensityMultiplier 3 | r.fog 0 | grass.densityscale 0 | r.PostProcessing.DisableMaterials 1 | r.MinRoughnessOverride 1 | r.Nanite.MaxPixelsPerEdge 3 | grass.DisableDynamicShadows 1 | r.BloomQuality 0 | r.ScreenPercentage 100 | r.LightShaftQuality 0 | r.Water.SingleLayer 0 | wp.Runtime.HLOD 0 | sg.TextureQuality 1 | r.depthoffieldquality 0 | r.LightShafts 0 | gamma 2.8 | grass.sizeScale 0 | r.volumetriccloud 0 | r.dynamicglobalilluminationmethod 0 | r.contactshadows 0 | r.mipmaplodbias 0 | r.vsync 0 | r.VolumetricFog 0 | sg.FoliageQuality 0 | r.AOOverwriteSceneColor 0 | FX.MaxCPUParticlesPerEmitter 1",
+    "last": "2025-06",
+    "risk": [
+     "turns off screen effects",
+     "hides the water surface"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.DynamicGlobalIluminationMethod 0 | r.Shadow.CSM.MaxCascades 0 | r.Nanite.MaxPixelsPerEdge 4 | grass.densityScale 0 | grass.sizeScale 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.ShadowQuality 0 | r.Water.SingleLayer 0 | Gamma 3.5",
+    "last": "2025-06",
+    "risk": [
+     "hides the water surface"
+    ],
+    "cut": false
+   },
+   {
+    "cmd": "r.FidelityFX.FI.Enabled 1 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.fog 0 | r.BloomQuality 0 | grass.sizescale .5",
+    "last": "2025-06",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "Grass.SizeScale 0 | Grass.DensityScale 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.ContactShadows 0 | r.DynamicGlobalIlluminationMethod 0 | r.SkylightIntensityMultiplier 2 | r.Nanite.MaxPixelsPerEdge 1 | r.Shadow.CSM.MaxCascades 1 | r.ShadowQuality 0 | r.Shadow.Virtual.Enable 1 | r.DistanceFieldShadowing 1 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.Water.SingleLayer.Reflection 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Lumen.Reflections.Allow 0 | r.Fog 0 | r.BloomQuality 0 | r.LensFlareQuality 0 | r.MaxAnisotropy 1 | r.ViewTextureMipBias.Offset 2 | r.LightFunctionQuality 0 | r.SkyLightingQuality 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0",
+    "last": "2025-06",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "grass.sizescale 0 | r.shadowquailty 0 | r.Volumetriccloud 0 | r.Volumetricfog 0",
+    "last": "2025-06",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricFog 0 | r.VolumetricCloud 0 | r.Fog 0 | r.FogDensity 0 | sg.FoliageQuality 0 | sg.EffectsQuality 1 | sg.TextureQuality 0 | sg.ViewDistanceQuality 2 | r.Water.Enable 0 | r.Water.SingleLayer.Reflection 0 | grass.SizeScale 0 | grass.DensityScale 0 | r.ShadowQuality 0 | r.Shadow.Virtual.Enable 0 | r.Shadow.CSM.MaxCascades 0 | r.Shadow.DistanceScale 0.25 | r.DistanceFieldShadowing 0 | r.LightCulling.Quality 0 | r.LightFunctionQuality 0 | r.LightMaxDrawDistanceScale 0 | r.DepthOfFieldQuality 0 | r.MotionBlurQuality 0 | r.BloomQuality 0 | r.SSR.Quality 0 | r.SSR.Temporal 0 | r.SSR.HalfResSceneColor 1 | r.ReflectionEnvironment 0 | r.EyeAdaptationQuality 0 | r.SceneColorFringeQuality 0 | r.LensFlareQuality 0 | r.Tonemapper.Quality 0 | r.Color.Mid 0 | r.AmbientOcclusionLevels 0 | r.AmbientOcclusionRadiusScale 0 | r.AmbientOcclusionStaticFraction 0 | r.PostProcessAAQuality 0 | r.TemporalAA.Upsampling 0 | r.MaterialQualityLevel 2 | r.ViewDistanceScale 0.5 | r.LODDistanceFactor 1.0 | r.Nanite.MaxPixelsPerEdge 1 | r.Nanite.TrianglesPerCluster 64 | r.TranslucencyLightingVolumeDim 4 | r.TranslucencyVolumeBlur 0 | r.SkylightIntensityMultiplier 5 | gamma 4.5 | r.Tonemapper.Sharpen 3 | r.DynamicGlobalIlluminationMethod 2 | r.ParallelRendering 1 | r.HZBOcclusion 1 | r.AllowOcclusionQueries 1 | r.Streaming.LimitPoolSizeToVRAM 1 | r.Streaming.DefragDynamicBounds 1 | r.RenderTargetPoolMin 0",
+    "last": "2025-06",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricFog 0 | grass.sizeScale 0 | r.Lumen.DiffuseIndirect.Allow 1 | r.Water.SingleLayer.Reflection 0 | wp.Runtime.HLOD.ForceDisable 1 | Gamma 4 | r.Nanite.MaXPixelsPerEdge 5 | r.MipMapLODBias 1 | r.SkylightIntensityMultiplier 6 | r.Tonemapper.Sharpen 2 | grass.densityscale 0 | r.Shadow.CSM.MaxCascades 0 | r.PostProcessing.DisableMaterials 1 | r.ContactShadows 0 | r.Lightshafts 0 | r.DynamicGlobalIlluminationMethod 0 | r.ScreenPercentage 50 | r.SkyAtmosphere 1 | r.Fidelity.FX.FI.Enabled 0 | r.NGX.DLSS.Enable 0 | FX.MaxCPUParticlesPerEmitter 0 | r.globalmindirectionallightangle 200 | r.VT.EnableFeedback 0 | r.foliage.WPODisableMultiplier 1 | r.foliage.AutoBoundsWPODisableMax 1 | r.Water.SingleLayer 0 | r.SubsurfaceScattering 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | fx.EnableNiagaraSpriteRendering 1 | r.AOOverwriteSceneColor 1 | r.Water.SingleLayer.DistanceFieldShadow 0",
+    "last": "2025-06",
+    "risk": [
+     "turns off screen effects",
+     "hides the water surface"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "grass.sizeScale 0 | r.VolumetricCloud 0 | r.Water.SingleLayer.Reflection 0 | r.shadowquality 0 | r.Shadow.Virtual.Enable 0 | r.dynamicglobalilluminationmethod 0 | r.contactshadows 0 | r.mipmaplodbias 0 | r.lumen.screenprobegather.radiancecache.proberesolution 16 | sg.texturequality 0 | r.vsync 0 | r.Nanite.MaxPixelsPerEdge 3 | r.VolumetricFog 0 | sg.FoliageQuality 0 | r.BloomQuality 0 | r.Tonemapper.Sharpen 5 | r.fog 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | r.SkyAtmosphere 1 | r.AOOverwriteSceneColor 0 | r.VT.EnableFeedback 0 | FX.MaxCPUParticlesPerEmitter 0 | fx.MaxNiagaraGPUParticlesSpawnPerFrame 0 | gamma 4 | wp.runtime.hlod 0 | r.skylightintensitymultiplier 2 | r.Water.SingleLayer 1 | r.shadow.csm.maxcascades 0 | r.Shading.FurnaceTest.SampleCount 0 | r.postprocessing.disablematerials 1 | grass.densityScale 0 | r.Lumen.DiffuseIndirect.Allow 0",
+    "last": "2025-06",
+    "risk": [
+     "turns off screen effects"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.DynamicGlobalIlluminationMethod 3 | r.volumetricfog 0 | r.ShadowQuality 0 | sg.FoliageQuality 0 | r.VolumetricCloud 0",
+    "last": "2025-06",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "grass.densityScale 0.5 | r.VolumetricFog .5 | gamma 3.1 | r.VolumetricCloud .7 | r.bloomquality .2 | r.Nanite.MaxPixelsPerEdge .5 | r.Water.SingleLayer.Reflection 1.2",
+    "last": "2025-06",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.Water.SingleLayer 0 | r.PostProcessing.DisableMaterials 1 | r.Nanite.MaxPixelsPerEdge 4 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.DynamicGlobalIlluminationMethod 2 | r.VolumetricCloud 0 | r.ShadowQuality 0 | r.Water.SingleLayer.Reflection 0 | gamma 3 | sg.FoliageQuality 0 | r.Fog 0 | R.VolumetricFog 0",
+    "last": "2025-06",
+    "risk": [
+     "turns off screen effects",
+     "hides the water surface"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.volumetriccloud 0 | r.volumetricfog 0 | r.shadow.virtual.enable 0 | r.dynamicglobalilluminationmethod 0 | r.mipmaplodbias 0 | r.Nanite.MaxPixelsPerEdge 3 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | r.AOOverwriteSceneColor 0 | r.VT.EnableFeedback 0 | r.LightCulling.Quality 0 | sg.TextureQuality 0 | wp.Runtime.HLOD 0 | r.SkylightIntensityMultiplier 2 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.Lumen.DiffuseIndirect.Allow 0",
+    "last": "2025-06",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.MipMapLODBias 1 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | r.Water.SingleLayer.Reflection 0",
+    "last": "2025-06",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Fog 0 | r.Water.SingleLayer.Reflection 0 | r.Shadow.Virtual.Enable 0 | Grass.SizeScale 0.5 | r.BloomQuality 0 | sg.GlobalIlluminationQuality 0 | r.Nanite.MaxPixelsPerEdge 4",
+    "last": "2025-06",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "gamma 3 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.fog 0 | r.BloomQuality 0 | r.LightShaftQuality 0 | grass.sizeScale 0 | R.ShadowQuality 0 | r.Tonemapper.Sharpen 3 | r.SkylightIntensityMultiplier 5 | r.AOOverwriteSceneColor 0 | r.SkyAtmosphere 1 | r.Shadow.Virtual.Enable 0 | sg.GlobalIlluminationQuality 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | r.vsync 0 | r.contactshadows 0 | r.mipmaplodbias 0 | r.lumen.screenprobegather.radiancecache.proberesolution 16 | r.foliage.AutoBoundsWPODisableMax 1 | r.foliage.WPODisableMultiplier 1 | r.detailmode 0 | r.Shading.FurnaceTest.SampleCount 0 | r.lightshafts 0 | r.LightCulling.Quality 0 | r.depthoffieldquality 0 | r.Nanite.MaxPixelsPerEdge 4",
+    "last": "2025-06",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | fx.EnableNiagaraSpriteRendering 0 | r.ContactShadows 0 | r.DynamicGlobalIlluminationMethod 0 | grass.sizeScale 0",
+    "last": "2025-06",
+    "risk": [
+     "hides some fire and smoke"
+    ],
+    "cut": false
+   },
+   {
+    "cmd": "grass.sizescale 0 | r.ShadowQuality 0 | r.fog 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffusIndirect.Allow 0 | r.Water.SinglerLayer.Reflection 0 | r.VolumetricCloud 0",
+    "last": "2025-06",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "Grass.SizeScale 1 | Grass.DensityScale 1 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.ContactShadows 0 | r.DynamicGlobalIlluminationMethod 2 | r.SkylightIntensityMultiplier 3 | r.Nanite.MaxPixelsPerEdge 2 | r.Shadow.CSM.MaxCascades 0 | r.ShadowQuality 0 | r.Shadow.Virtual.Enable 0 | r.DistanceFieldShadowing 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.Water.SingleLayer.Reflection 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Lumen.Reflections.Allow 0 | r.Fog 0 | r.BloomQuality 0 | r.LensFlareQuality 0 | r.MaxAnisotropy 1 | r.ViewTextureMipBias.Offset 3 | r.LightFunctionQuality 0 | r.SkyLightingQuality 1",
+    "last": "2025-06",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "Grass.SizeScale 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.ContactShadows 0 | r.Nanite.MaxPixelsPerEdge 4 | r.Shadow.CSM.MaxCascades 0 | r.ShadowQuality 0 | r.Shadow.Virtual.Enable 0 | r.DistanceFieldShadowing 0 | r.Water.SingleLayer.Reflection 0 | r.Lumen.Reflections.Allow 0 | r.Fog 0",
+    "last": "2025-06",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.Water.SingleLayer.Reflection 0 | r.shadowquality 0 | r.Lumen.Reflections.Allow 0 | grass.densityscale 0 | grass.sizeScale 0 | r.VolumetricFog 0 | r.SkylightIntensityMultiplier 1 | r.Shadow.Virtual.Enable 0 | r.screenpercentage.mode 1 | r.Tonemapper.Sharpen 2 | r.Lumen.DiffuseIndirect.Allow 1 | r.Lumen.ScreenProbeGather.ScreenTraces 1 | r.Lumen.Reflections.Contrast 0 | r.MinRoughnessOverride 1 | r.BloomQuality 0 | r.LightShaftQuality 0 | r.screenpercentage 100 | r.fog 0 | gamma 3",
+    "last": "2025-06",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.fog 0 | r.volumetricfog 0 | r.volumetriccloud 0 | grass.sizescale .5 | r.water.singlelayer.reflection 1 | r.shadowquality 1 | r.shadow.virtual.enable 1 | r.nanite.maxpixelsperedge 2 | ark.convertgroundclutter 0 | r.dynamicglocalilluminationmethod 0 | gamma 2 | r.lumen.diffuseindirect.allow 0 | r.lightshaftquality 0",
+    "last": "2025-06",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.AtmosphericFog 0 | r.SkyAtmosphere 0 | r.Nanite.MaxPixelsPerEdge 4 | r.DistanceFieldShadowing 0 | r.Water.SingleLayer.Reflection 0 | r.MipMapLODBias -2 | r.ScreenPercentage 65 | r.DepthOfFieldQuality 0 | sg.TextureQuality 0",
+    "last": "2025-06",
+    "risk": [
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "grass.sizeScale 0 | r.volumetriccloud 0 | r.Water.SingleLayer.Reflection 0 | r.shadowquality 3 | r.dynamicglobalilluminationmethod 0 | r.contactshadows 0 | r.lumen.screenprobegather.radiancecache.proberesolution 16 | r.vsync 0 | r.Nanite.MaxPixelsPerEdge 3 | r.VolumetricFog 0 | r.BloomQuality 0 | r.Tonemapper.Sharpen 3 | r.fog 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | sg.GlobalIlluminationQuality 0 | r.Shadow.Virtual.Enable 0 | r.VT.EnableFeedback 1",
+    "last": "2025-06",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.volumetricFog 0 | r.fog 0 | r.Water.SingleLayer.Reflection 0 | Grass.sizescale 0.5",
+    "last": "2025-06",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.Lumen.AsyncCompute 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 8 | r.DynamicGlobalIlluminationMethod 3 | r.Lumen.Reflections.Allow 0 | r.ReflectionMethod 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Lumen.ScreenProbeGather.DiffuseIntegralMethod 1 | r.Shadow.Virtual.Enable 1 | r.Shadow.CSM.MaxCascades 1 | r.AntiAliasingMethod 2 | r.Nanite.MaxPixelsPerEdge 2 | r.lightshaftquality 0 | r.LightShaftDownSampleFactor 1 | r.BloomQuality 0 | r.shadowquality 0 | r.contactshadows 0 | r.fog 0",
+    "last": "2025-05",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.EyeAdaptationQuality 1 | r.LensFlareQuality 0",
+    "last": "2025-05",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "Grass.sizescale 0 | r.DynamicGlobalIlluminationMethod 2 | r.Nanite.MaxPixelsPerEdge 4 | r.volumetriccloud 0 | r.volumetricfog 0 | r.Water.SingleLayer.Reflection 0 | fx.enableniagaraspriterendering 0 | Gamma 4 | r.fog 0 | r.ReflectionMethod 0 | r.shadowquality 0",
+    "last": "2025-05",
+    "risk": [
+     "hides some fire and smoke"
+    ],
+    "cut": false
+   },
+   {
+    "cmd": "grass.sizeScale 0 | r.Shadow.Virtual.Enable 0 | r.VolumetricFog 0 | r.BloomQuality 0 | r.fog 0 | r.shadowquality 0 | r.Water.SingleLayer.Reflection 0 | r.volumetriccloud 0 | r.LightShaftQuality 0",
+    "last": "2025-05",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.volumetriccloud 0 | r.volumetricfog 0 | r.fog 0 | r.cloud 0",
+    "last": "2025-05",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.Fog 0 | r.Nanite.MaxPixelsPerEdge 4 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.DynamicGlobalIlluminationMethod 1 | r.VolumetricCloud.ViewRaySampleMaxCount 64 | r.VolumetricRenderTarget.Mode 3 | r.DepthOfFieldQuality 0 | r.VolumetricCloud.StepSizeOnZeroConservativeDensity 4",
+    "last": "2025-04",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.Fog 0 | r.shadowQuality 0 | r.Shadow.Virtual.Enable 0 | r.Nanite.MaxPixelsPerEdge 4 | r.LightShaftQuality 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | fx.MaxNiagaraGPUParticlesSpawnPerFrame 0 | r.Lumen.Reflections.Allow 0 | r.Water.SingleLayer 0 | grass.densityscale 0 | grass.sizescale 0 | r.Shadow.CSM.MaxCascades 0 | r.DistanceFieldShadowing 0 | r.ContactShadows 0 | wp.Runtime.HLOD 0",
+    "last": "2025-04",
+    "risk": [
+     "hides the water surface"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "gamma 2.2 | r.VolumetricCloud 1 | r.VolumetricFog 1 | r.fog 1 | r.BloomQuality 1 | r.LightShaftQuality 1 | grass.sizeScale 1.0 | R.ShadowQuality 3 | r.Tonemapper.Sharpen 0 | r.SkylightIntensityMultiplier 1.0 | r.AOOverwriteSceneColor 0 | r.SkyAtmosphere 1 | r.Shadow.Virtual.Enable 1 | sg.GlobalIlluminationQuality 3 | ark.MaxActiveDestroyedMeshGeoCollectionCount 100 | r.vsync 1 | r.contactshadows 1 | r.mipmaplodbias 0 | r.lumen.screenprobegather.radiancecache.proberesolution 128 | r.foliage.AutoBoundsWPODisableMax 1 | r.foliage.WPODisableMultiplier 1.0 | r.detailmode 2 | r.Shading.FurnaceTest.SampleCount 1 | r.lightshafts 1 | r.LightCulling.Quality 1 | r.depthoffieldquality 1 | r.Nanite.MaxPixelsPerEdge 1.0",
+    "last": "2025-04",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "grass.sizeScale 0 | r.volumetriccloud 0 | r.dynamicglobalilluminationmethod 0 | sg.texturequality 0 | r.vsync 0 | r.VolumetricFog 0 | sg.FoliageQuality 0 | r.BloomQuality 0 | r.fog 0 | sg.GlobalIlluminationQuality 0 | r.SkylightIntensityMultiplier 3 | r.NGX.DLSS.Enable 1",
+    "last": "2025-04",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.ContactShadows 0 | r.DynamicGlobalIlluminationMethod 0 | r.Nanite.MaxPixelsPerEdge 0 | r.Shadow.CSM.MaxCascades 1 | r.ShadowQuality 1 | r.VolumetricCloud 0 | r.volumetricfog 0 | r.Water.SingleLayer.Reflection 0 | r.FidelityFX.FSR3.Enabled 1",
+    "last": "2025-03",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.fog 0 | r.volumetricfog 0 | grass.sizescale 0 | r.nanite.maxpixelsperedge 4 | ark.convertgroundclutter 0 | r.Shadow.CSM.MaxCascades 0 | r.volumetricCloud 0 | r.VSync 1",
+    "last": "2025-03",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "grass.sizescale .4 | r.tonemapper.sharpen 1.5 | r.volumetricfog 0 | r.screenpercentage 75 | r.dynamicglobalilluminationmethod 0 | r.volumetriccloud 0",
+    "last": "2025-03",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "grass.densityScale 0 | grass.sizeScale 0 | r.SkyAtmosphere 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.ShadowQuality 0 | r.MaterialQualityLevel 3 | r.lightshaftquality 0 | r.BloomQuality 0 | r.Water.SingleLayer.Reflection 0",
+    "last": "2025-03",
+    "risk": [
+     "removes the sky"
+    ],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.fog 0 | r.dynamicglobalilluminationmethod 0 | grass.densityscale 0 | r.ShadowQuality 0 | grass.sizeScale 0 | sg.FoliageQuality 0 | r.SkylightIntensityMultiplier 10 | r.Water.SingleLayer 0 | r.screenpercentage 2 | r.mipmaplodbias 15 | FX.MaxCPUParticlesPerEmitter 0 | r.Tonemapper.Sharpen 3 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | r.Nanite.MaxPixelsPerEdge 5 | sg.GlobalIlluminationQuality 0 | r.SkyAtmosphere 0 | r.Shadow.Virtual.Enable 0",
+    "last": "2025-03",
+    "risk": [
+     "hides the water surface",
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.SkyAtmosphere 1 | r.VolumetricCloud 0 | r.AmbientOcclusionLevels 0 | r.BloomQuality 0 | r.DepthOfFieldQuality 0 | r.DetailMode 0 | r.EarlyZPass 0 | r.HZBOcclusion 0 | r.LensFlareQuality 0 | r.LightFunctionQuality 0 | r.LightShaftQuality 0 | r.MaxAnisotropy 0 | r.MotionBlurQuality 0 | r.OneFrameThreadLag 1 | r.Shadow.DistanceScale 0.1 | r.Shadow.MaxResolution 1 | r.Shadow.RadiusThreshold 0.1 | r.SkylightIntensityMultiplier 1 | r.Shadow.CSM.MaxCascades 0 | r.VolumetricFog 0 | r.Nanite.MaxPixelsPerEdge 1 | r.PostProcessing.DisableMaterials 1 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | r.Lumen.Visualize.RayTracingGroups 0 | r.SceneColorFringeQuality 0 | r.Tonemapper.GrainQuantization 0 | p.Chaos.PerformGeometryReduction 1 | p.Chaos.Solver.Joint.TransferCollisionsLimit 0 | sg.GlobalIlluminationQuality 1 | r.SSR.MaxRoughness 0.1 | ark.useserverlist 0 | r.shadow.virtual.enable 0 | r.DynamicGlobalIlluminationMethod 2 | r.VT.EnableFeedback 0 | r.Tonemapper.Sharpen 3 | r.lumen.screenprobegather.radiancecache.proberesolution 16",
+    "last": "2025-03",
+    "risk": [
+     "turns off screen effects"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Water.SingleLayer 0 | sg.FoliageQuality 0 | r.VolumetricFog 0 | r.MaterialQualityLevel 2 | r.VolumetricCloud 0 | r.ShadowQuality 0",
+    "last": "2025-03",
+    "risk": [
+     "hides the water surface"
+    ],
+    "cut": false
+   },
+   {
+    "cmd": "r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Water.SingleLayer 0 | sg.FoliageQuality 0 | r.VolumetricFog 0 | r.MaterialQualityLevel 2 | r.VolumetricCloud 0 | r.ShadowQuality 0 | r.BloomQuality 0 | r.LightShaftQuality 0 | r.Nanite.MaxPixelsPerEdge 6 | r.ContactShadows 0 | grass.densityscale 0",
+    "last": "2025-03",
+    "risk": [
+     "hides the water surface"
+    ],
+    "cut": false
+   },
+   {
+    "cmd": "r.fog 0 | r.VolumetricCloud 0 | r.BloomQuality 0 | r.lightshafts 0 | grass.sizescale 0.0 | sg.groundclutterquality 0 | sg.FoliageQuality 0 | grass.densityscale 0 | r.Volumetricfog 0 | r.nanite.maxpixelsperedge 4 | r.lumen.screenprobegather.radiancecache.proberesolution 16 | r.DynamicGlobalIlluminationMethod 2 | r.ShadowQuality 0 | r.ContactShadows 0 | r.Shadow.CSM.MaxCascades 0 | r.DistanceFieldShadowing 0 | r.Shadow.Virtual.Enable 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.MaterialQualityLevel 1 | r.Lumen.Reflections.Allow 0 | wp.Runtime.HLOD 0 | r.SkylightIntensityMultiplier 4 | gamma 4 | r.SkyAtmosphere 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | sg.AntiAliasingQuality 0 | FX.MaxCPUParticlesPerEmitter 0 | r.mipmaplodbias 0 | r.VT.EnableFeedback 0 | r.MinRoughnessOverride 1 | r.SSR.Quality 0 | sg.texturequality 0 | r.vsync 0 | r.Tonemapper.Sharpen 3 | sg.GlobalIlluminationQuality 0 | r.NGX.DLSS.Enable 1",
+    "last": "2025-03",
+    "risk": [
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "grass.sizeScale 0.75 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.FidelityFX.FSR3.Enabled 1 | r.Streaming.FullyLoadUsedTextures 1",
+    "last": "2025-03",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.Tonemapper.Sharpen 1 | r.VolumetricCloud 0 | r.SkyAtmosphere 1 | r.Fog 0 | r.shadowQuality 0 | r.Shadow.Virtual.Enable 0 | grass.sizescale 0 | r.SkylightIntensityMultiplier 10 | r.Nanite.MaxPixelsPerEdge 4 | r.Water.SingleLayer.Reflection 0 | r.LightShaftQuality 0 | r.ScreenPercentage 100 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | r.detailmode 0 | fx.MaxNiagaraGPUParticlesSpawnPerFrame 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.VT.EnableFeedback 0 | r.globalmindirectionallightangle 200 | gamma 4",
+    "last": "2025-03",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.Lumen.Diffuseindirect.Allow 0 | r.materialquality 3 | r.volumetrifog 0 | r.volumetriccloud 0 | R.Water.SingleLayer 0 | grass.densityScale 0 | r.SkyAtmosphere 0 | r.bloomquality 0 | r.fog 0 | r.Shadow.MinResolution 2 | r.Shadow.RadiusThreshold 0.1 | r.ShadowQuality 0",
+    "last": "2025-03",
+    "risk": [
+     "hides the water surface",
+     "removes the sky"
+    ],
+    "cut": false
+   },
+   {
+    "cmd": "r.Water.SingleLayer.Reflection 1 | r.LightShaftQuality 0 | r.shadowquality 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.BloomQuality 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Shadow.Virtual.Enable 0 | sg.FoliageQuality 0 | sg.TextureQuality 0 | r.SkyAtmosphere 0 | sg.GlobalIlluminationQuality 1 | Grass.sizescale 0 | Gamma 3 | r.vsync 0",
+    "last": "2025-03",
+    "risk": [
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.DistanceFieldShadowing 0 | r.Nanite.MaxPixelsPerEdge 4 | r.ContactShadows 0 | ark.VertexCountScaling 1 | r.Lumen.Reflections.Allow 0 | r.Shadow.CSM.MaxCascades 0 | r.Water.SingleLayer.Reflection 0",
+    "last": "2025-02",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.MaterialQualityLevel 1 | r.VolumetricCloud 0 | r.ShadowQuality 0 | r.VolumetricFog 0 | r.SkyAtmosphere 1 | r.Water.SingleLayer.Reflection 0 | r.Water.SingleLayer 0 | r.grass.DensityQualityLevel 0 | wp.Runtime.HLOD 0 | r.PostProcessing.DisableMaterials 1 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | r.fog 0 | r.AOQuality 0 | sg.PostProcessQuality 0 | sg.EffectsQuality 0 | r.ReflectionEnvironment 0 | r.ReflectionEnvironmentLightmapMixing 0 | grass.sizescale 0 | sg.globalilluminationquality 2",
+    "last": "2025-02",
+    "risk": [
+     "turns off screen effects",
+     "hides the water surface"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "grass.sizeScale 0 | r.VolumetricCloud 0 | r.Water.SingleLayer.Reflection 0 | r.shadowquality 0 | r.Shadow.Virtual.Enable 0 | r.contactshadows 0 | r.mipmaplodbias 0 | r.lumen.screenprobegather.radiancecache.proberesolution 16 | sg.texturequality 0 | r.vsync 0 | r.Nanite.MaxPixelsPerEdge 3 | r.VolumetricFog 0 | sg.FoliageQuality 0 | r.BloomQuality 0 | r.Tonemapper.Sharpen 2 | r.fog 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | sg.GlobalIlluminationQuality 0 | r.SkyAtmosphere 0 | r.AOOverwriteSceneColor 0 | r.VT.EnableFeedback 0 | FX.MaxCPUParticlesPerEmitter 0 | r.Tonemapper.Quality 0 | r.Lumen.DiffuseIndirect.Allow 1 | r.Lumen.ScreenProbeGather.ScreenTraces 0 | r.AOverwriteSceneColor 1 | r.SkylightIntensityMultiplier 3 | r.Lumen.Reflections.Contrast 0 | fx.EnableNiagaraSpriteRendering 0 | grass.densityscale 0 | r.PostProcessing.DisableMaterials 1 | r.DistanceFieldShadowing 0",
+    "last": "2025-02",
+    "risk": [
+     "turns off screen effects",
+     "hides some fire and smoke",
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.Water.SingleLayer.Reflection 0 | r.shadowquality 0 | r.Lumen.Reflections.Allow 0 | r.Water.SingleLayer 0 | r.SkyAtmosphere 0 | gamma 4 | grass.SizeScale 0 | r.VolumetricFog 0 | sg.GlobalIlluminationQuality 1 | r.SkylightIntensityMultiplier 3 | r.Shadow.Virtual.Enable 0 | r.Shadow.CSM.MaxCascades 0 | r.DistanceFieldShadowing 1 | r.ContactShadows 0 | wp.Runtime.HLOD 0 | r.Nanite.MaxPixelsPerEdge 1 | r.Tonemapper.Sharpen 2 | r.Lumen.DiffuseIndirect.Allow 1",
+    "last": "2025-02",
+    "risk": [
+     "hides the water surface",
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.Water.SingleLayer.Reflection 0 | r.LightShaftQuality 0 | r.shadowquality 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.BloomQuality 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 1 | r.Shadow.Virtual.Enable 0 | r.DistanceFieldShadowing 0 | r.Shadow.CSM.MaxCascades 0 | sg.FoliageQuality 0 | sg.TextureQuality 0 | sg.GlobalIlluminationQuality 1",
+    "last": "2025-02",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.ShadowQuality 0 | r.VolumetricFog 0 | r.VolumetricCloud 0 | r.Fog 0 | r.Water.SingleLayer.Reflection 0 | r.MipMapLodBias 0 | r.BloomQuality 0 | r.VT.EnableFeedback 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Nanite.MaxPixelsPerEdge 4 | r.Shadow.CSM.MaxCascades 0 | r.ContactShadows 0 | r.DistanceFieldAO 0 | r.DistanceFieldShadowing 0 | r.MotionBlur.Amount 0 | r.DepthOfFieldQuality 0 | r.ReflectionMethod 0 | r.LightShaftQuality 0 | r.LightCulling.Quality 0 | r.foliage.WPODisableMultiplier 1 | r.foliage.AutoBoundsWPODisableMax 1 | r.PostProcessing.DisableMaterials 1 | r.Shading.FurnaceTest.SampleCount 0 | r.DetailMode 0 | sg.FoliageQuality 0 | sg.GlobalIlluminationQuality 1 | grass.sizeScale 0 | grass.densityScale 0 | r.FidelityFX.FSR3.QualityMode 3 | FX.MaxCPUParticlesPerEmitter 0 | fx.MaxNiagaraGPUParticlesSpawnPerFrame 0 | fx.MaxNiagaraCPUParticlesPerEmitter 0",
+    "last": "2025-02",
+    "risk": [
+     "turns off screen effects"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "grass.sizeScale 1 | r.volumetriccloud 1 | r.Water.SingleLayer.Reflection 1 | r.shadowquality 0 | r.dynamicglobalilluminationmethod 1 | sg.texturequality 1 | r.vsync 1 | r.Nanite.MaxPixelsPerEdge 5 | r.VolumetricFog 0 | sg.FoliageQuality 0 | r.BloomQuality 0 | r.Tonemapper.Sharpen 3 | r.fog 0 | sg.GlobalIlluminationQuality 1 | r.Shadow.Virtual.Enable 1 | r.VT.EnableFeedback 1 | r.SkylightIntensityMultiplier 3 | r.AOOverwriteSceneColor 1 | r.SkyAtmosphere 1 | r.NGX.DLSS.Enable 1",
+    "last": "2025-01",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.volumetricfog 0 | r.volumetriccloud 0 | r.shadowquality 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | r.PostProcessing.DisableMaterials 1 | r.Water.SingleLayer.Reflection 0 | grass.densityscale 0 | r.Fog 0 | r.Lumen.DiffuseIndirect.Allow 0 | grass.sizescale 0 | gamma 3 | r.Tonemapper.Sharpen 2 | sg.GlobalIlluminationQuality 1 | r.MipMapLODBias 0 | r.SkyAtmosphere 1 | r.SkylightIntensityMultiplier 3",
+    "last": "2025-01",
+    "risk": [
+     "turns off screen effects"
+    ],
+    "cut": false
+   },
+   {
+    "cmd": "r.Lumen.DiffuseIndirect.Allow 3 | r.DistanceFieldShadowing 1 | r.ContactShadows 0 | r.Fog 0 | r.SkyLightingQuality 1 | r.shadow 0 | r.VolumetricCloud 0 | gamma 3 | r.Nanite.MaxPixelsPerEdge 3 | r.Water.SingleLayer.Reflection 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16",
+    "last": "2025-01",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "grass.sizeScale 0 | grass.densityScale 0 | r.VolumetricCloud 0 | r.volumetricfog 0 | r.skylightintensitymultiplier 1 | r.Shadow.Virtual.Enable 0 | r.Water.SingleLayer.Reflection 0",
+    "last": "2025-01",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.shadowquality 0 | r.VolumetricCloud 0 | r.volumetricfog 0 | r.Water.SingleLayer.Reflection 0 | gamma 2 | r.Nanite.MaxPixelsPerEdge 2 | r.Tonemapper.Sharpen 2 | wp.runtime.hlod 0 | grass.SizeScale 0",
+    "last": "2025-01",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "wp.Runtime.HLOD 0 | r.shadowquality 0 | r.VolumetricCloud 0 | r.fog 0 | r.SkylightIntensityMultiplier 3 | r.Water.SingleLayer.Reflection 0 | r.Shadow.CSM.MaxCascades 0 | r.PostProcessing.DisableMaterials 1 | r.Lumen.DiffuseIndirect.Allow 1 | gamma 3.5 | r.Shadow.Virtual.Enable 0 | r.DistanceFieldShadowing 1 | sg.TextureQuality 0 | r.LightShaftQuality 0 | r.BloomQuality 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | r.VolumetricFog 0 | sg.GlobalIlluminationQuality 1 | r.ContactShadows 0 | grass.SizeScale 0 | r.Nanite.MaxPixelsPerEdge 2 | r.Tonemapper.Sharpen 2",
+    "last": "2025-01",
+    "risk": [
+     "turns off screen effects"
+    ],
+    "cut": true
+   }
+  ],
+  "2024": [
+   {
+    "cmd": "r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Water.SingleLayer.Reflection 0 | r.Shadow.Virtual.Enable 1 | r.DistanceFieldShadowing 1 | r.VolumetricCloud 0 | r.VolumetricFog 0",
+    "last": "2024-12",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.vsync 0 | sg.texturequality 0 | r.Tonemapper.Sharpen 1 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | t.MaxFPS 0 | wp.Runtime.HLOD.ForceDisable 1 | wp.Runtime.HLOD 0 | r.PostProcessing.DisableMaterials 1 | r.depthoffieldquality 0 | r.LightCulling.Quality 0 | r.Shading.FurnaceTest.SampleCount 0 | r.ScreenPercentage 50 | r.detailmode 0 | r.viewdistance 2 | r.foliage.WPODisableMultiplier 1 | r.foliage.AutoBoundsWPODisableMax 1 | r.AOOverwriteSceneColor 0 | r.VT.EnableFeedback 0 | Grass.SizeScale 0 | Grass.DensityScale 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.ContactShadows 1 | r.DynamicGlobalIlluminationMethod 0 | r.SkylightIntensityMultiplier 2 | r.Nanite.MaxPixelsPerEdge 1 | r.Shadow.CSM.MaxCascades 1 | r.ShadowQuality 1 | r.Shadow.Virtual.Enable 1 | r.DistanceFieldShadowing 1 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.Water.SingleLayer.Reflection 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Lumen.Reflections.Allow 0 | r.Fog 0 | r.BloomQuality 0 | r.LensFlareQuality 0 | r.MaxAnisotropy 1 | r.ViewTextureMipBias.Offset 2 | r.LightFunctionQuality 0 | r.SkyLightingQuality 1",
+    "last": "2024-12",
+    "risk": [
+     "turns off screen effects"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.DynamicGlobalIlluminationMethod 0 | r.Lumen.Reflections.Allow 0 | r.Nanite.MaxPixelsPerEdge 2 | r.ContactShadows 1 | r.Shadow.CSM.MaxCascades 0 | r.Water.SingleLayer.Reflection 1 | r.MaterialQualityLevel 0 | r.VolumetricCloud 0",
+    "last": "2024-12",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.Water.SingleLayer.Reflection 0 | r.ShadowQuality 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.diffuseindirect.allow 0 | r.Water.SingleLayer 0 | wp.Runtime.HLOD 0 | r.BloomQuality 0 | gamma 4 | sg.foliageQuality 1 | r.fog 0 | sg.TextureQuality 0 | r.LightShaftQuality 0 | r.DynamicGlobalIlluminationMethod 2 | r.Nanite.MaxPixelsPerEdge 2 | r.DistanceFieldShadowing 1 | r.Shadow.CSM.MaxCascades 0 | r.ContactShadows 0 | r.SkylightIntensityMultiplier 3 | grass.sizescale 0 | r.Tonemapper.Sharpen 2 | r.ScreenPercentage 100 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0",
+    "last": "2024-12",
+    "risk": [
+     "hides the water surface"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "wp.runtime.hlod.forcedisable 1 | wp.runtime.hlod 0 | t.maxfps 0 | sg.texturequality 1 | sg.globalilluminationquality 1 | sg.FoliageQuality 0 | r.Water.SingleLayer.Reflection 0 | r.water.singlelayer 0 | r.vsync 0 | r.VolumetricFog 0 | r.VolumetricCloud 0 | r.viewdistance 0 | r.Tonemapper.Sharpen 3 | r.SkylightIntensityMultiplier 2 | r.skyatmosphere 1 | r.shadowquality 0 | r.shadow.virtual.enable 0 | r.Shadow.CSM.MaxCascades 0 | r.Shading.FurnaceTest.SampleCount 0 | r.Shading.FurnaceTest 1 | r.ScreenPercentage 100 | r.PostProcessing.DisableMaterials 1 | r.nanite.maxpixelsperedge 5 | r.mipmaplodbias 1 | r.lightshafts 0 | r.lightshaftquality 0 | r.lightculling.quality 0",
+    "last": "2024-12",
+    "risk": [
+     "turns off screen effects",
+     "hides the water surface",
+     "flattens all lighting"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.ContactShadows 0 | r.Nanite.MaxPixelsPerEdge 4 | r.DynamiticGlobalIlluminationMethod 2 | Grass.densityscale 0",
+    "last": "2024-12",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "wp.runtime.hlod.forcedisable 1 | wp.runtime.hlod 0 | t.maxfps 0 | sg.texturequality 1 | sg.globalilluminationquality 1 | sg.FoliageQuality 0 | r.Water.SingleLayer.Reflection 0 | r.water.singlelayer 0 | r.vsync 0 | r.VolumetricFog 0 | r.VolumetricCloud 0 | r.viewdistance 0 | r.Tonemapper.Sharpen 3 | r.SkylightIntensityMultiplier 2 | r.skyatmosphere 1 | r.shadowquality 0 | r.shadow.virtual.enable 0 | r.Shadow.CSM.MaxCascades 0 | r.Shading.FurnaceTest.SampleCount 0 | r.Shading.FurnaceTest 1 | r.ScreenPercentage 100 | r.PostProcessing.DisableMaterials 1 | r.nanite.maxpixelsperedge 5 | r.mipmaplodbias 1 | r.lumen.screenprobegather.radiancecache.proberesolution 16 | r.lumen.reflections.allow 1 | r.lumen.diffuseindirect.allow 1 | r.lightshafts 0 | r.lightshaftquality 0 | r.lightculling.quality 0 | r.foliage.wpodisablemultiplier 1 | r.foliage.autoboundswpodisablemax 1 | r.Fog 0 | r.dynamicglobalilluminationmethod 0 | r.DistanceFieldShadowing 1 | r.detailmode 1 | r.depthoffieldquality 0 | r.ContactShadows 0 | r.BloomQuality 0 | r.AOOverwriteSceneColor 0 | grass.SizeScale 0 | grass.densityscale 0 | gamma 4 | Ark.MaxActiveDestroyedMeshGeoCollectionCount 0",
+    "last": "2024-12",
+    "risk": [
+     "turns off screen effects",
+     "hides the water surface",
+     "flattens all lighting"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.Nanite.MaxPixelsPerEdge 4 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.DynamicGlobalIlluminationMethod 2 | r.VolumetricCloud 0 | r.ShadowQuality 0 | r.SkyAtmosphere 0 | r.Water.SingleLayer 0 | r.Water.SingleLayer.Reflection 0 | r.MaterialQualityLevel 0",
+    "last": "2024-12",
+    "risk": [
+     "hides the water surface",
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.Nanite.MaxPixelsPerEdge 4 | r.Tonemapper.Sharpen 2 | r.Fog 0 | r.VolumetricCloud 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16",
+    "last": "2024-12",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.volumetriccloud 0 | r.skylightintensitymultiplier 10 | r.shadowquality 0 | r.skyatmosphere 0 | r.water.singlelayer.reflection 0 | grass.sizescale 0 | r.volumetricvog 0",
+    "last": "2024-12",
+    "risk": [
+     "removes the sky"
+    ],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.SkyAtmosphere 0 | r.Water.SingleLayer 0 | r.ShadowQuality 0 | r.DynamicGlobalIlluminationMethod 0 | r.Lumen.Reflections.Allow 0 | r.Nanite.MaxPixelsPerEdge 4 | r.ContactShadows 0 | r.volumetricfog 0 | r.Water.SingleLayer.Reflection 0 | sg.FoliageQuality 0",
+    "last": "2024-12",
+    "risk": [
+     "hides the water surface",
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.shadowquality 0 | r.ContactShadows 0 | sg.FoliageQuality 0 | r.LightCulling.Quality 0 | r.Water.SingleLayer.Reflection 0 | r.LightShaftQuality 0 | r.VolumetricCloud 0 | r.BloomQuality 0 | r.VolumetricFog 0 | r.Nanite.MaxPixelsPerEdge 1 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.DynamicGlobalilluminationMethod 2 | grass.CullDistanceScale -1 | r.distancefieldshadowing 1 | r.SkylightIntensityMultiplier 3 | r.globalilluminationquality 1 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | r.Lumen.Reflections.Allow 0 | r.Shadow.CSM.MaxCascades 0 | r.fog 0 | r.shadow.virtual.enable 0 | sg.TextureQuality 0 | r.MipMapLODBias 0 | r.Tonemapper.Sharpen 3 | r.SkyAtmosphere 0 | r.AOOverwriteSceneColor 1 | r.VT.EnableFeedback 0",
+    "last": "2024-12",
+    "risk": [
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.Fog 0 | grass.sizescale 0.5 | r.Shadow.Virtual.Enable 0",
+    "last": "2024-11",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "R.fog 0 | R.dynamicglobalilluminationmethod 2 | r.AOOverwriteSceneColor 1 | grass.sizeScale 0 | r.contractshadows 0 | r.volumetricCloud 0 | r.LightShaftQuality 0 | r.Shadow.Virtual.Enable 0 | Gamma 5 | R.Shadow.CSM.MAXCascades 0 | r.lumen.diffuserindirect.allow 0 | r.DistanceFieldShadowing 0",
+    "last": "2024-11",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.SkyAtmosphere 0 | r.Nanite.ProgrammableRaster 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Water.SingleLayer.Reflection 0 | r.ShadowQuality 0 | sg.FoliageQuality 0 | sg.TextureQuality 0 | r.Fog 0 | r.SkylightIntensityMultiplier 2 | r.DetailMode 0 | r.EarlyZPass 0 | r.MotionBlurQuality 0 | r.ReflectionEnvironment 0 | r.Shadow.DistanceScale 0.1 | r.ViewDistanceScale 1 | r.Lumen.DiffuseIndirect.Allow 0 | grass.sizeScale 0 | fx.EnableNiagaraSpriteRendering 0 | r.Lumen.Reflections.Contrast 0 | grass.densityscale 0 | r.Shadow.Virtual.Enable 0 | r.lightshaftquality 0 | r.Nanite.MaxPixelsPerEdge 0 | grass.DisableDynamicShadows 1 | r.BloomQuality 0 | r.ScreenPercentage 50 | r.Water.SingleLayer 0 | r.depthoffieldquality 0 | r.MipMapLODBias 0 | gamma 2.8",
+    "last": "2024-11",
+    "risk": [
+     "hides the water surface",
+     "hides some fire and smoke",
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.DynamicGlobalIlluminationMethod 2 | r.Lumen.DiffuseIndirect.Allow 0 | r.VolumetricCloud 0 | r.Fog 0 | r.VolumetricFog 0 | r.bloomquality 0 | r.Lumen.Reflections.Allow 0 | r.Water.SingleLayer.Reflection 0 | grass.DensityScale 0.5 | grass.SizeScale 0.5",
+    "last": "2024-11",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.Water.SingleLayer.Reflection 1 | r.shadowquality 0 | r.Lumen.Reflections.Allow 1 | r.Lumen.DiffuseIndirect.Allow 1 | r.Water.SingleLayer 0 | r.SkyAtmosphere 0",
+    "last": "2024-11",
+    "risk": [
+     "hides the water surface",
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.fog 0 | r.SkylightIntensityMultiplier 3 | grass.densityscale 0 | r.ShadowQuality 0",
+    "last": "2024-11",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.Water.SingleLayer.Reflection 0 | r.LightShaftQuality 0 | r.ShadowQuality 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.BloomQuality 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Shadow.Virtual.Enable 0 | r.DistanceFieldShadowing 0 | r.Shadow.CSM.MaxCascades 0 | sg.FoliageQuality 0 | sg.TextureQuality 0 | wp.Runtime.HLOD 0 | r.fog 0 | r.MaterialQualityLevel 1 | r.DynamicGlobalIlluminationMethod 2 | r.Nanite.MaxPixelsPerEdge 4 | r.DepthOfFieldQuality 0 | grass.densityScale 0 | grass.sizescale 0",
+    "last": "2024-11",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | sg.GlobalIlluminationQuality 1 | r.SkylightIntensityMultiplier 3 | r.Shadow.Virtual.Enable 0 | r.Shadow.CSM.MaxCascades 0 | r.DistanceFieldShadowing 0 | r.ContactShadows 0 | wp.Runtime.HLOD 0 | grass.densityscale 0 | r.Nanite.MaxPixelsPerEdge 1 | r.PostProcessing.DisableMaterials 1 | r.ShadowQuality 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 0 | r.Water.SingleLayer.Reflection 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Lumen.Reflections.Allow 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | r.Water.SingleLayer.DinstanceFieldShadow 0 | r.Water.SingleLayer.OptimizedClear 1 | grass.CullDistanceScale 0.001 | fx.EnableNiagaraSpriteRendering 0",
+    "last": "2024-11",
+    "risk": [
+     "turns off screen effects",
+     "hides some fire and smoke"
+    ],
+    "cut": false
+   },
+   {
+    "cmd": "r.Water.SingleLayer.Reflection 1 | r.LightShaftQuality 0 | r.shadowquality 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.BloomQuality 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Shadow.Virtual.Enable 0 | sg.FoliageQuality 0 | sg.TextureQuality 0 | r.SkyAtmosphere 0 | sg.GlobalIlluminationQuality 2 | r.SkylightIntensityMultiplier 1 | r.Shadow.CSM.MaxCascades 0 | r.DistanceFieldShadowing 1 | r.ContactShadows 1 | wp.Runtime.HLOD 0 | r.Nanite.MaxPixelsPerEdge 1 | grass.densityscale 0 | r.PostProcessing.DisableMaterials 1 | grass.SizeScale 0 | r.Tonemapper.Sharpen 2 | Ark.MaxActiveDestroyedMeshGeoCollectionCount 0",
+    "last": "2024-10",
+    "risk": [
+     "turns off screen effects",
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.Vsync 1 | grass.densityScale 0 | grass.sizeScale 0 | r.fog 0 | r.VolumetricFog 0 | r.VolumetricCloud 0 | r.ShadowQuality 0 | r.ContactShadows 0 | ark.convertgroundclutter 0 | r.MaxAnisotropy 1 | r.LensFlareQuality 0 | r.LightFunctionQuality 0 | r.SkyLightingQuality 1 | r.ScreenPercentage 50 | r.Lumen.DiffuseIndirectAllow 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.Shadow.Virtual.Enable 0 | r.Shadow.CSM.MaxCascades 0 | r.Water.SingleLayer.Reflection 0 | r.DistanceFieldShadowing 0 | r.MipMapLODBias 0 | r.DynamicGlobalIluminationMethod 0 | r.Nanite.MaxPixelsPerEdge 2 | r.SkylightIntensityMultiplier 2 | sg.GlobalIlluminationQuality 2 | sg.ResolutionQuality 80 | sg.AntiAliasingQuality 1 | sg.ShadowQuality 0 | sg.ShadingQuality 0 | sg.PostProcessQuality 1 | sg.FoliageQuality 0 | sg.EffectsQuality 1 | sg.ReflectionQuality 0 | sg.TextureQuality 2 | r.DynamicRes.MinScreenPercentage 50 | r.DynamicRes.MaxScreenPercentage 50 | r.FidelityFX.FSR3.Enabled 0 | r.FidelityFX.FSR3.QualityMode 0 | r.FidelityFX.FI.Enabled 0",
+    "last": "2024-10",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.BloomQuality 0 | r.Fog 0 | r.VolumetricFog 0 | r.VolumetricCloud 0 | Grass.SizeScale 0 | Grass.DensityScale 0",
+    "last": "2024-10",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "grass.sizeScale 0 | r.volumetriccloud 0 | r.Water.SingleLayer.Reflection 0 | r.shadowquality 0 | r.contactshadows 0 | r.VolumetricFog 0 | sg.FoliageQuality 0 | r.BloomQuality 0 | r.fog 0 | r.Shadow.Virtual.Enable 0 | sg.effectsquality 0 | sg.reflectionquality 0 | R.dynamicglobalilluminationmethod 2 | r.LensFlareQuality 0 | r.Nanite.MaxPixelsPerEdge 2 | r.Shadow.CSM.MaxCascades 0 | r.DistanceFieldShadowing 0 | r.depthoffeildquality 0",
+    "last": "2024-10",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "grass.densityScale 0.5 | grass.CullDistanceScale 1 | r.Shadow.DistanceScale 0 | r.VolumetricCloud 0 | r.Shadow.Virtual.Enable 1 | r.Shadow.Virtual.SMRT.RayCountDirectional 16 | r.Shadow.Virtual.ResolutionLodBiasDirectional 0 | r.Lumen.ScreenProbeGather.DownsampleFactor 8 | r.Lumen.ScreenProbeGather.Temporal.DistanceThreshold 0.05 | r.Lumen.ScreenProbeGather.ScreenTraces.HZBTraversal 1 | r.Lumen.Reflections.ScreenTraces 0 | r.Lumen.Reflections.SmoothBias 1 | r.ScreenPercentage 50 | r.Lumen.ScreenProbeGather.MaxRayIntensity 1 | r.Nanite.MaxPixelsPerEdge 1",
+    "last": "2024-10",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | grass.densityscale 0 | grass.sizescale 0 | r.bloomquality 0 | r.ContactShadows 0 | r.DynamicGlobalIlluminationMethod 2 | r.DistanceFieldShadowing 1 | r.depthoffieldquality 0 | r.fog 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.Lumen.DiffuseIndirect.Allow 1 | r.LightCulling.Quality 0 | r.LightShafts 0 | r.MaterialQualityLevel 1 | r.MipMapLODBias 1 | r.Nanite.MaxPixelsPerEdge 4 | r.PostProcessing.DisableMaterials 1 | r.Shading.FurnaceTest.SampleCount 0 | r.ShadowQuality 0 | r.Shadow.CSM.MaxCascades 0 | r.Shadow.Virtual.Enable 0 | r.Screenpercentage 100 | r.SceneColorFringe.Max 0 | r.SceneColorFringeQuality 0 | r.Shading.FurnaceTest 1 | r.SkyAtmosphere 0 | r.SkylightIntensityMultiplier 3 | r.Tonemapper.Sharpen 2 | r.VolumetricCloud 0 | r.volumetricfog 0 | r.Water.SingleLayer.Reflection 0 | sg.FoliageQuality 0 | wp.Runtime.HLOD 0",
+    "last": "2024-10",
+    "risk": [
+     "turns off screen effects",
+     "flattens all lighting",
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.Tonemapper.Sharpen 2 | r.VolumetricCloud 0 | r.Fog 0 | r.shadowQuality 0 | r.Shadow.Virtual.Enable 0 | grass.sizescale 0 | r.DynamicGlobalIlluminationMethod 2 | r.SkylightIntensityMultiplier 10 | r.Nanite.MaxPixelsPerEdge 4 | r.Water.SingleLayer.Reflection 0 | r.LightShaftQuality 0 | r.ScreenPercentage 100 | r.SkyAtmosphere 1 | r.AOOverwriteSceneColor 0 | r.VT.EnableFeedback 0 | FX.MaxCPUParticlesPerEmitter 0",
+    "last": "2024-10",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.DynamicGlobalIlluminationMethod 0 | r.Lumen.Reflections.Allow 0 | r.Nanite.MaxPixelsPerEdge 4 | r.BloomQuality 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Water.SingleLayer.Reflection 0 | r.ContactShadows 0 | r.ShadowQuality 1 | sg.FoliageQuality 0 | Grass.sizescale 0",
+    "last": "2024-09",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.Water.SingleLayer.Reflection 0 | r.EyeAdaptationQuality 1 | r.grass.DensityQualityLevel 0 | r.VolumetricFog 0 | r.ShadowQuality 0 | r.Nanite.MaxPixelsPerEdge 4 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.ContactShadows 0",
+    "last": "2024-09",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "grass.sizescale 0 | r.volumetriccloud 0 | r.fog 0 | fx.EnableNiagaraSpriteRendering 0",
+    "last": "2024-09",
+    "risk": [
+     "hides some fire and smoke"
+    ],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.Nanite.MaxPixelsPerEdge 4 | sg.GlobalIlluminationQuality 2 | sg.ResolutionQuality 80 | sg.AntiAliasingQuality 1 | sg.ShadowQuality 2 | sg.ShadingQuality 1 | sg.PostProcessQuality 1 | sg.FoliageQuality 1 | sg.EffectsQuality 1 | sg.ReflectionQuality 1 | sg.TextureQuality 2 | r.Vsync 1 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.ScreenPercentage 50 | r.DynamicRes.MinScreenPercentage 50 | r.DynamicRes.MaxScreenPercentage 50",
+    "last": "2024-09",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.ContactShadows 0 | r.MaterialQualityLevel 1 | r.DynamicGlobalIlluminationMethod 2 | r.Nanite.MaxPixelsPerEdge 1 | r.Shadow.CSM.MaxCascades 0 | r.ShadowQuality 0 | r.Shadow.Virtual.Enable 0 | r.PostProcessing.DisableMaterials 1 | r.VolumetricCloud 0 | r.SkylightIntensityMultiplier 3 | sg.GlobalIlluminationQuality 1 | r.volumetricfog 0 | r.Water.SingleLayer.Reflection 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.DistanceFieldShadowing 1 | wp.Runtime.HLOD 0",
+    "last": "2024-09",
+    "risk": [
+     "turns off screen effects"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.shadowquality 0 | Grass.sizeScale 0 | grass.densityScale 1 | r.VolumetricCloud 0 | r.SkyAtmosphere 0 | r.Water.SingleLayer.Reflection 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.volumetricFog 0 | r.Shadow.CSM.MaxCascades 0 | r.SkylightIntensityMultiplier 3 | r.Nanite.MaxPixelsPerEdge 2 | r.ViewDistanceScale 3 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0",
+    "last": "2024-09",
+    "risk": [
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricFog 0 | r.VolumetricCloud 0 | r.Lumen.Reflections.Allow 0 | sg.FoliageQuality 0 | r.Water.SingleLayer 0 | r.Water.SingleLayer.Reflection 0 | grass.densityScale 0 | grass.sizeScale 0",
+    "last": "2024-09",
+    "risk": [
+     "hides the water surface"
+    ],
+    "cut": false
+   },
+   {
+    "cmd": "Grass.SizeScale 0 | Grass.DensityScale 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.ContactShadows 0 | r.DynamicGlobalIlluminationMethod 2 | r.SkylightIntensityMultiplier 3 | r.Nanite.MaxPixelsPerEdge 2 | r.Shadow.CSM.MaxCascades 0 | r.ShadowQuality 0 | r.Shadow.Virtual.Enable 0 | r.DistanceFieldShadowing 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.Water.SingleLayer.Reflection 0",
+    "last": "2024-09",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.DynamicGlobalIlluminationMethod 0 | r.Lumen.Reflections.Allow 0 | r.Nanite.MaxPixelsPerEdge 4 | r.ContactShadows 1 | r.Shadow.CSM.MaxCascades 0 | r.Water.SingleLayer.Reflection 0 | r.MaterialQualityLevel 0 | r.Shadow.Virtual.Enable 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.VolumetricRenderTarget.Mode 3 | r.VolumetricCloud.ViewRaySampleMaxCount 256 | r.VolumetricCloud.StepSizeOnZeroConservativeDensity 2 | r.VolumetricCloud 0 | r.VolumetricFog 0",
+    "last": "2024-09",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | sg.GlobalIlluminationQuality 1 | r.SkylightIntensityMultiplier 3 | r.Shadow.Virtual.Enable 0 | r.Shadow.CSM.MaxCascades 0 | r.DistanceFieldShadowing 0 | r.ContactShadows 0 | wp.Runtime.HLOD 0 | grass.SizeScale 0 | r.Nanite.MaxPixelsPerEdge 2 | r.Tonemapper.Sharpen 2 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | r.skyatmosphere 0 | r.ShadowQuality 0 | sg.FoliageQuality 0 | r.Water.SingleLayer.Reflection 0 | grass.densityscale 0 | r.PostProcessing.DisableMaterials 0 | Gamma 3.333",
+    "last": "2024-09",
+    "risk": [
+     "turns off screen effects",
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricRenderTarget.mode 3 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Fog 0",
+    "last": "2024-09",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.Water.SingleLayer 0 | r.Water.SingleLayer.Reflection 0 | r.MaterialQualityLevel 0 | grass.sizeScale 0 | grass.densityScale 0 | ark.VertexCountScaling 1",
+    "last": "2024-09",
+    "risk": [
+     "hides the water surface"
+    ],
+    "cut": false
+   },
+   {
+    "cmd": "R.lumen.hardwareraytracing 0 | R.contactshadows 0 | R.lumen.reflections.allow 0 | R.volumetricfog 0 | R.shadow.csm.maxcascades 0",
+    "last": "2024-09",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.Water.SingleLayer.Reflection 0 | r.EyeAdaptationQuality 1 | r.grass.DensityQualityLevel 0 | r.VolumetricFog 0 | r.ShadowQuality 0 | r.Nanite.MaxPixelsPerEdge 4 | r.DynamicGlobalIlluminationMethod 1 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.ContactShadows 0 | wp.Runtime.HLOD 0 | grass.densityScale 0 | grass.sizeScale 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0",
+    "last": "2024-09",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "R.ScreenPercentage 75 | R.VolumetricCloud 0 | R.VolumetricFog 0 | R.Water.SingleLayer.Reflection 0 | Grass.SizeScale .5 | R.DynamicGlobalIlluminationMethod 0 | R.Nanite.MaxPixelsPerEdge 4",
+    "last": "2024-09",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.ShadowQuality 0 | r.bloomquality 0 | r.lightshafts 0 | r.Lumen.Reflections.Allow 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | sg.FoliageQuality 0 | r.Water.SingleLayer 1 | r.PostProcessing.DisableMaterials 1 | r.Nanite.MaxPixelsPerEdge 4 | r.MaterialQualityLevel 0 | r.DynamicGlobalIlluminationMethod 0 | r.MipMapLODBias 1 | r.EyeAdaptationQuality 0",
+    "last": "2024-09",
+    "risk": [
+     "turns off screen effects"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "ark.maxactivedestroyedmeshgeocollectioncount 0 | r.SSR.MaxRoughness 0.9 | r.DetailMode 2 | r.ScreenPercentage 100 | FX.MaxCPUParticlesPerEmitter 2 | sg.GlobalIlluminationQuality 1 | r.Lumen.Reflections.Allow 1 | r.Lumen.DiffuseIndirect.Allow 0 | r.Skylightintensitymultiplier 9 | r.Shadow.Virtual.Enable 0 | r.Shadow.CSM.MaxCascades 0 | r.DistanceFieldShadowing 1 | r.ContactShadows 0 | r.Shadow.DistanceScale 0.1 | r.ViewDistanceScale 7 | r.SceneColorFringe.Max 0 | r.SceneColorFringeQuality 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Water.SingleLayer.Reflection 0 | r.ShadowQuality 0 | r.Nanite.MaxPixelsPerEdge 4 | r.PostProcessing.DisableMaterials 1 | grass.densityscale 0 | wp.Runtime.HLOD.ForceDisable 1 | r.fog 0 | gamma 4 | wp.Runtime.HLOD 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.DynamicGlobalIlluminationMethod 2 | r.Water.SingleLayer 0 | r.FidelityFX.FSR3.Enabled 1",
+    "last": "2024-09",
+    "risk": [
+     "turns off screen effects",
+     "hides the water surface"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.fog 1 | r.volumetricfog 1 | r.volumetriccloud 0 | grass.sizescale 0 | r.water.singlelayer.reflection 0 | r.shadowquality 1 | r.shadow.virtual.enable 1 | r.nanite.maxpixelsperedge 4 | ark.convertgroundclutter 0 | r.dynamicglocalilluminationmethod 0 | gamma 2 | r.lumen.diffuseindirect.allow 1 | r.lightshaftquality 0",
+    "last": "2024-09",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.fog 0 | r.ShadowQuality 0 | grass.densityScale 0 | r.ContactShadows 0 | r.DynamicGlobalIlluminationMethod 0 | r.Lumens.Reflections.Allow 0 | r.Shadow.CSM.MaxCasCades 0",
+    "last": "2024-09",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.Nanite.MaxPixelsPerEdge 4 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.DynamicGlobalIlluminationMethod 2 | r.VolumetricCloud 0 | r.ShadowQuality 0",
+    "last": "2024-09",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricFog 0 | r.Shadow.CSM.MaxCascades 0 | r.ContactShadows 0 | r.SkylightIntensityMultiplier 3 | r.VolumetricCloud 0 | r.ShadowQuality 0 | r.depthoffieldquality 0 | r.fog 0 | r.lightshafts 0 | r.BloomQuality 0 | r.LightCulling.Quality 0 | r.skyatmosphere 0 | sg.TextureQuality 0 | r.ScreenPercentage 100 | r.Tonemapper.Sharpen 2 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | wp.Runtime.HLOD.ForceDisable 1 | r.ViewDistanceScale 1 | grass.sizescale 0 | gamma 4",
+    "last": "2024-08",
+    "risk": [
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.Fog 0 | r.ShadowQuality 0 | grass.densityScale 0 | wp.Runtime.HLOD 0 | R.Water.SingleLayer 0",
+    "last": "2024-08",
+    "risk": [
+     "hides the water surface"
+    ],
+    "cut": false
+   },
+   {
+    "cmd": "r.DynamicGlobalIlluminationMethod 0 | r.BloomQuality 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Water.SingleLayer.Reflection 0 | r.ContactShadows 0 | r.ShadowQuality 0",
+    "last": "2024-08",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "grass.sizeScale 0 | r.Water.SingleLayer.Reflection 0 | r.shadowquality 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | r.ScreenPercentage 100 | r.Tonemapper.Sharpen 2 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0",
+    "last": "2024-08",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.Water.SingleLayer.Reflection 1 | r.LightShaftQuality 0 | r.shadowquality 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.BloomQuality 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Shadow.Virtual.Enable 0 | sg.FoliageQuality 0",
+    "last": "2024-07",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "R.volumetriccloud 0 | r.water.singlelayer.reflection 0 | r.dynamicglobalilluminationmethod 0 | Grass.sizescale 0",
+    "last": "2024-07",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | sg.GlobalIlluminationQuality 1 | r.SkylightIntensityMultiplier 3",
+    "last": "2024-07",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | grass.sizeScale 0.8 | grass.densityScale 1 | r.Shadow.Virtual.Enable 1",
+    "last": "2024-07",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "sg.FoliageQuality 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Water.SingleLayer.Reflection 0 | r.ShadowQuality 0 | r.ContactShadows 0 | r.Fog 0 | r.Lumen.Reflections.Allow 1 | r.Nanite.MaXPixelsPerEdge 4 | grass.SizeScale 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.DynamicGlobalIlluminationMethod 2 | r.Shadow.CSM.MaxCascades 0 | r.Shading.FurnaceTest.SampleCount 0 | gamma 3.3",
+    "last": "2024-07",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.volumetriccloud 0 | r.volumetricfog 0 | r.BloomQuality 0 | grass.densityscale 0 | Gamma 4 | r.MaterialQualityLevel 0",
+    "last": "2024-07",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "grass.densityScale 0 | r.VolumetricCloud 0 | r.Fog 0 | r.Nanite.MaxPixelsPerEdge 4 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.DynamicGlobalIlluminationMethod 2 | r.Water.SingleLayer.Reflection 0 | r.ShadowQuality 0",
+    "last": "2024-07",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Lumen.AsyncCompute 0 | r.Nanite.MaxPixelsPerEdge 2 | r.Shadow.Virtual.Enable 0 | r.ScreenPercentage 60",
+    "last": "2024-06",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Water.SingleLayer.Reflection 0 | r.Shadow.Virtual.Enable 1 | r.DistanceFieldShadowing 1 | r.Shadow.CSM.MaxCascades 1 | r.MaterialQualityLevel 1 | r.MipMapLODBias 1 | r.PostProcessing.DisableMaterials 1 | sg.GlobalilluminationQuality 0 | r.SkylightIntensityMultiplier 10 | r.shadowquality 0 | r.volumetriccloud 0 | r.Volumetricfog 0",
+    "last": "2024-06",
+    "risk": [
+     "turns off screen effects"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricFog 0 | r.VolumetricCloud 0 | grass.sizeScale 0.5 | grass.densityScale 0.5 | r.DynamicGlobalIlluminationMethod 0 | sg.FoliageQuality 0",
+    "last": "2024-06",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.Water.SingleLayer.Reflection 0 | r.EyeAdaptationQuality 0 | r.grass.DensityQualityLevel 0 | r.VolumetricFog 0 | r.ShadowQuality 0 | r.Nanite.MaxPixelsPerEdge 4 | r.DynamicGlobalIlluminationMethod 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16",
+    "last": "2024-06",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.Water.SingleLayer.Reflection 0 | r.LightShaftQuality 0 | r.VolumetricCloud 0 | sg.TextureQuality 0 | r.BloomQuality 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Shadow.CSM.MaxCascades 0 | r.DistanceFieldShadowing 0 | r.Shadow.Virtual.Enable 0 | r.shadowquality 0 | r.VolumetricFog 0 | r.ContactShadows 0 | gamma 3 | r.postprocessing.disablematerials 1",
+    "last": "2024-06",
+    "risk": [
+     "turns off screen effects"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Fog 0 | r.Nanite.MaxPixelsPerEdge 4 | grass.densityScale 0 | grass.sizeScale 0 | r.Water.SingleLayer.Reflection 0 | r.shadowQuality 3 | r.DynamicGlobalIlluminationMethod 2",
+    "last": "2024-06",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.Nanite.MaxPixelsPerEdge 4 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.DynamicGlobalIlluminationMethod 2 | r.VolumetricCloud 0 | r.shadowquality 0 | sg.FoliageQuality 0 | r.Water.SingleLayer.Reflection 0 | r.ContactShadows 0 | sg.GloballuminationQuality 1 | r.skylightintensitymultiplier 2 | r.postprocessing.disablematerials 1 | Gamma 3 | wp.runtime.hlod 0 | r.fog 0 | r.Water.SingleLayer 1 | r.shadow.csm.maxcascades 0 | r.Shading.FurnaceTest.SampleCount 0 | grass.densityScale 0 | grass.sizeScale 0",
+    "last": "2024-06",
+    "risk": [
+     "turns off screen effects"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Water.SingleLayer.Reflection 0 | grass.sizeScale 0.5",
+    "last": "2024-06",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "grass.sizescale 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Water.SingleLayer.Reflection 0 | r.shadowQuality 0 | r.ContactShadows 0 | r.shadow.csm.maxcascades 0 | r.DynamicGlobalIlluminationMethod 2 | r.Lumen.Reflections.Allow 0 | r.MaterialQualityLevel 0 | wp.runtime.hlod 0 | r.Fog 0 | r.SkylightIntensityMultiplier 10 | r.Water.SingleLayer 1 | r.Shading.FurnaceTest.SampleCount 0 | r.postprocessing.disablematerials 1 | grass.densityScale 0 | r.SkyAtmosphere 0 | r.Shadow.Virtual.Enable 0 | r.Nanite.MaxPixelsPerEdge 4 | r.LightShaftQuality 0 | r.ScreenPercentage 100",
+    "last": "2024-06",
+    "risk": [
+     "turns off screen effects",
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.bloomquality 0 | r.PostProcessing.DisableMaterials 1 | r.screenpercentage 100 | Gamma 3 | r.Water.SingleLayer.Reflection 0 | r.Lumen.Diffuselndirect.Allow 1 | wp.Runtime.HLOD 0 | grass.sizeScale 0 | r.mipmaplodbias 1 | r.contactshadows 0 | r.Nanite.MaxPixelsPerEdge 4 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.dynamicglobalilluminationmethod 0",
+    "last": "2024-06",
+    "risk": [
+     "turns off screen effects"
+    ],
+    "cut": false
+   },
+   {
+    "cmd": "r.Water.SingleLayer.Reflection 0 | r.LightShaftQuality 0 | r.VolumetricCloud 0 | r.Shadow.Virtual.Enable 0 | r.Shadow.CSM.MaxCascades 0 | wp.Runtime.HLOD 0 | r.Water.SingleLayer 0 | r.Nanite.ViewMeshLODBias.Offset 1 | r.ContactShadows 0 | r.SkylightIntensityMultiplier 3 | r.SkyAtmosphere 1 | r.MaterialQualityLevel 1 | r.Nanite.MaxPixelsPerEdge 4 | sg.FoliageQuality 0 | sg.TextureQuality 0 | r.bloomquality 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 1 | r.DistanceFieldShadowing 0 | r.shadowquality 0 | r.PostProcessing.DisableMaterials 1 | r.Shading.FurnaceTest.SampleCount 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.DynamicGlobalIlluminationMethod 2 | r.VolumetricFog 0 | r.fog 0 | sg.ShadingQuality 0 | sg.EffectsQuality 0 | sg.GlobalIlluminationQuality 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0 | r.ScreenPercentage 100 | Grass.SizeScale 0",
+    "last": "2024-06",
+    "risk": [
+     "turns off screen effects",
+     "hides the water surface"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.Water.SingleLayer.Reflection 1 | r.VolumetricFog 0 | r.ShadowQuality 0 | grass.densityScale 0 | r.VolumetricCloud 0 | r.MaterialQualityLevel 0 | r.shadow.virtual.enable 1",
+    "last": "2024-05",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.Lumen.AsyncCompute 1 | r.DynamicGlobalIlluminationMethod 1 | r.Lumen.Reflections.Allow 0 | r.ReflectionMethod 2 | r.Lumen.DiffuseIndirect.Allow 1 | r.Lumen.ScreenProbeGather.DiffuseIntegralMethod 1 | r.Shadow.Virtual.Enable 1 | r.Shadow.CSM.MaxCascades 2 | r.AntiAliasingMethod 2 | r.Nanite.MaxPixelsPerEdge 2 | r.lightshaftquality 1 | r.LightShaftDownSampleFactor 4 | r.BloomQuality 0 | r.contactshadows 1",
+    "last": "2024-05",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Tonemapper.Sharpen 0 | r.ShadowQuality 0 | r.DynamicGloballillumationmethod 0",
+    "last": "2024-05",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.Nanite.MaxPixelsPerEdge 5 | r.MaterialQualityLevel 1 | r.Water.SingleLayer 0 | r.Shadow.CSM.MaxCascades 0 | r.DistanceFieldShadowing 0 | r.Shadow.Virtual.Enable 0 | sg.FoliageQuality 0 | grass.densityscale 0 | r.Water.SingleLayer.Reflection 0 | r.VolumetricCloud 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Lumen.Reflections.Allow 0 | r.MipMapLODBias 1 | r.skyatmosphere 0 | r.ShadowQuality 0 | r.PostProcessing.DisableMaterials 1 | Grass.sizescale 0 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0",
+    "last": "2024-05",
+    "risk": [
+     "turns off screen effects",
+     "hides the water surface",
+     "removes the sky"
+    ],
+    "cut": false
+   },
+   {
+    "cmd": "r.ShadowQuality 0 | r.DynamicGloballilluminationMethod 0 | r.VolumetricFog 0 | r.VolumetricCloud 0",
+    "last": "2024-04",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "R.fog 0 | r.Volumetriccloud 0 | r.vsync 1 | r.grasssizecale 0",
+    "last": "2024-04",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "grass.sizeScale 0 | r.fog 0 | r.VolumetricCloud 0 | r.ContactShadows 0 | r.Water.SingleLayer.Reflection 0 | sg.FoliageQuality 0 | r.Shadow.CSM.MaxCascades 0 | r.DistanceFieldShadowing 0 | r.Shadow.Virtual.Enable 0 | r.Lumen.DiffuseIndirect.Allow 0",
+    "last": "2024-04",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.Shading.FurnaceTest 0 | r.Shading.FurnaceTest.SampleCount 0 | r.Water.SingleLayer 0 | r.PostProcessing.DisableMaterials 1 | sg.FoliageQuality 0 | r.BloomQuality 0 | r.LightShaftQuality 0 | r.Nanite.MaxPixelsPerEdge 6 | r.DynamicGlobalIlluminationMethod 2 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.ShadowQuality 0 | r.ContactShadows 0 | r.Shadow.Virtual.Enable 0 | r.DistanceFieldShadowing 0 | r.Shadow.CSM.MaxCascades 0 | r.fog 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.depthoffieldquality 0 | sg.TextureQuality 0 | r.Water.SingleLayer.Reflection 0 | wp.Runtime.HLOD.ForceDisable 1 | r.MaterialQualityLevel 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0",
+    "last": "2024-04",
+    "risk": [
+     "turns off screen effects",
+     "hides the water surface",
+     "flattens all lighting"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "ark.VertexCountScaling 1 | r.shadowquality 0 | r.volumetriccloud 0 | r.fog 0 | grass.densityscale 0",
+    "last": "2024-04",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.screenpercentage 70 | sg.FoliageQuality 0 | sg.TextureQuality 0 | wp.Runtime.HLOD 0 | r.Shading.FurnaceTest 0 | r.Shading.FurnaceTest.SampleCount 0 | r.Water.SingleLayer 0 | r.postprocessing.disablematerials 1 | r.VolumetricCloud 0 | r.Water.SingleLayer.Reflection 0 | r.ShadowQuality 0 | r.ContactShadows 0 | r.depthoffieldquality 0 | r.Fog 0 | r.LightShafts 0",
+    "last": "2024-04",
+    "risk": [
+     "turns off screen effects",
+     "hides the water surface",
+     "flattens all lighting"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.Vsync 1 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.MaterialQualityLevel 0 | r.ShadowQuality 0 | r.Water.SingleLayer.Reflection 0 | grass.densityScale 0",
+    "last": "2024-04",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.ShadowQuality 0 | r.ContactShadows 0 | r.EyeAdaptationQuality 0 | r.grass.DensityQualityLevel 0 | r.SkyAtmosphere 0 | r.LensFlareQuality 0 | sg.FoliageQuality 0 | r.Water.SingleLayer.Reflection 0 | r.LightShaftQuality 0 | sg.TextureQuality 0 | r.BloomQuality 0 | r.Nanite.MaxPixelsPerEdge 3 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.DynamicGlobalIlluminationMethod 2 | r.Nite.MaxPixelsPerEdge 4",
+    "last": "2024-04",
+    "risk": [
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "sg.FoliageQuality 0 | r.VolumetricCloud 0 | r.Water.SingleLayer.Reflection 0 | r.shadowquality 0 | r.ContactShadows 0 | r.depthoffieldquality 0 | r.fog 0 | r.Water.SingleLayer 0 | r.lightshafts 0 | r.bloomquality 0 | r.LightCulling.Quality 0 | r.SkyAtmosphere 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Shadow.Virtual.Enable 0 | r.DistanceFieldShadowing 0 | r.Shadow.CSM.MaxCascades 0 | r.MipMapLODBias 1",
+    "last": "2024-03",
+    "risk": [
+     "hides the water surface",
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.ScreenPercentage 80 | r.Fog 0 | r.VolumetricCloud 0 | r.VolunetricFog 0",
+    "last": "2024-03",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.Water.SingleLayer.Reflection 0 | r.shadowquality 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Water.SingleLayer 0 | r.SkyAtmosphere 0",
+    "last": "2024-02",
+    "risk": [
+     "hides the water surface",
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "wp.runtime.hlod 0 | r.shadowquality 0 | r.VolumetricCloud 0 | r.fog 0 | r.skylightintensitymultiplier 2 | r.Water.SingleLayer 1 | r.Water.SingleLayer.Reflection 0 | r.shadow.csm.maxcascades 0 | r.Shading.FurnaceTest.SampleCount 0 | r.postprocessing.disablematerials 1 | grass.densityScale 0 | grass.sizeScale 0",
+    "last": "2024-02",
+    "risk": [
+     "turns off screen effects"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.shadowquality 0 | r.SkyAtmosphere 0 | r.BloomQuality 0 | sg.TextureQuality 0 | r.LightShaftQuality 0 | r.Water.SingleLayer.Reflection 0 | fov 100 | r.Nanite.MaxPixelsPerEdge 2 | r.DistanceFieldShadowing 0 | r.Shadow.CSM.MaxCascades 0 | r.ContactShadows 0 | r.SkylightIntensityMultiplier 3 | wp.Runtime.HLOD 0 | r.PostProcessing.DisableMaterials 1 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | Grass.Densityscale 0 | r.Shadow.Virtual.Enable 0 | sg.FoliageQuality 0 | r.Water.SingleLayer 1 | r.Shading.FurnaceTest.SampleCount 0",
+    "last": "2024-01",
+    "risk": [
+     "turns off screen effects",
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.Shadow.Virtual.Enable 0 | r.DistanceFieldShadowing 1 | r.ShadowQuality 0 | r.SkyAtmosphere 1 | r.VolumetricCloud 0 | r.VolumetricFog 0 | sg.GlobalIlluminationQuality 1 | r.SkylightIntensityMultiplier 3 | r.Shadow.CSMr.SkylightIntensityMultiplier 3 | r.Shadow.CSM.MaxCascades 0 | r.ContactShadows 0 | wp.Runtime.HLOD 0 | r.Nanite.MaxPixelsPerEdge 1 | r.PostProcessing.DisableMaterials 1 | gamma 3 | Grass.densityscale 0 | r.Lumen.DiffuseIndirect.Allow 1",
+    "last": "2024-01",
+    "risk": [
+     "turns off screen effects"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Water.SingleLayer.Reflection 0 | r.Shadow.CSM.MaxCascades 0",
+    "last": "2024-01",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "sg.FoliageQuality 0 | r.LightShaftQuality 0 | r.VolumetricCloud 0 | sg.TextureQuality 0 | r.BloomQuality 0 | r.volumetricfog 0 | r.SkyAtmosphere 1 | r.Nanite.MaxPixelsPerEdge 4 | wp.Runtime.HLOD 0 | r.Shadow.CSM.MaxCascades 0 | r.Shadow.Virtual.Enable 1 | sg.GlobalIlluminationQuality 2 | sg.ResolutionQuality 80 | sg.AntiAliasingQuality 1 | sg.ShadowQuality 2 | sg.ShadingQuality 1 | sg.PostProcessQuality 1 | sg.EffectsQuality 1 | sg.ReflectionQuality 1 | r.Vsync 1 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.ScreenPercentage 50 | r.DynamicRes.MinScreenPercentage 60 | r.DynamicRes.MaxScreenPercentage 60 | grass.sizeScale 0.5 | grass.densityscale 0.8 | r.Lumen.Reflections.Allow 0 | r.ContactShadows 0",
+    "last": "2024-01",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.shadowquality 0 | r.DynamicGlobalIlluminationMethod 0 | r.Lumen.Reflections.Allow 0 | r.Nanite.MaxPixelsPerEdge 4",
+    "last": "2024-01",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.volumetricfog 0 | r.volumetriccloud 0 | r.shadowquality 0 | r.materialqualitylevel 2 | ark.MaxActiveDestroyedMeshGeoCollectionCount 0",
+    "last": "2024-01",
+    "risk": [],
+    "cut": true
+   }
+  ],
+  "2023": [
+   {
+    "cmd": "R.Vsync 1 | Ark.VertexCountScaling 1 | R.Volumetriccloud 0 | R.fog 0",
+    "last": "2023-12",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.volumetricfog 0 | r.VolumetricCloud 0 | r.shadowquality 0 | r.materialqualitylevel 2 | wp.Runtime.HLOD 0 | sg.FoliageQuality 0 | r.Water.SingleLayer.Reflection 0 | r.LightShaftQuality 0 | sg.TextureQuality 0 | r.BloomQuality 0 | r.water.singlelayer 0",
+    "last": "2023-12",
+    "risk": [
+     "hides the water surface"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.SkyAtmosphere 0 | r.VolumetricCloud 0 | r.Water.SingleLayer.Reflection 0 | r.Water.SingleLayer 0 | r.MaterialQualityLevel 0",
+    "last": "2023-12",
+    "risk": [
+     "hides the water surface",
+     "removes the sky"
+    ],
+    "cut": false
+   },
+   {
+    "cmd": "r.ShadowQuality 0 | r.VolumetricCloud 0 | r.fog 0 | sg.ReflectionQuality 0 | gamma 4",
+    "last": "2023-12",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.SkyAtmosphere 0 | r.shadowquality 0 | r.lightshafts 0 | r.bloomquality 0 | r.ContactShadows 0 | sg.FoliageQuality 0 | r.VolumetricCloud 0 | r.Water.SingleLayer.Reflection 0 | wp.Runtime.HLOD 0 | r.fog 0 | r.AmbientOcclusionLevels 0 | r.depthoffieldquality 0 | r.LightCulling.Quality 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Shadow.Virtual.Enable 0 | r.DistanceFieldShadowing 0 | r.Nanite.MaxPixelsPerEdge 4 | r.Shadow.CSM.MaxCascades 0 | r.grass.DensityQualityLevel 0 | r.VolumetricFog 0 | r.EyeAdaptationQuality 0 | r.DynamicGlobalIlluminationMethod 2 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | sg.GlobalIlluminationQuality 1 | r.MaterialQualityLevel 1 | r.PostProcessing.DisableMaterials 1 | gamma 3",
+    "last": "2023-12",
+    "risk": [
+     "turns off screen effects",
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricFog 0 | r.VolumetricCloud 0 | r.DepthOfFieldQuality 0 | grass.sizeScale 0.5",
+    "last": "2023-12",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.MaterialQualityLevel 1 | r.volumetriccloud 0 | r.volumetricfog 0 | r.lumen.reflection.allow 0 | r.lumen.diffuseindirect.allow 0 | r.shadowquality 0 | r.Water.SingleLayer.Reflection 0 | r.LightShaftQuality 0 | r.Water.SingleLayer 0 | r.PostProcessing.DisableMaterial 1",
+    "last": "2023-12",
+    "risk": [
+     "hides the water surface"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.Water.SingleLayer.Reflection 0 | r.LightShaftQuality 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.BloomQuality 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Shadow.Virtual.Enable 0 | r.Shadow.CSM.MaxCascades 0 | sg.FoliageQuality 0 | r.PostProcessing.DisableMaterials 1 | r.ContactShadows 0 | r.depthoffieldquality 0 | r.fog 0 | r.lightshafts 0 | r.LightCulling.Quality 0 | r.shadowquality 0 | r.DynamicGlobalIlluminationMethod 0 | r.SkylightIntensityMultiplier 5 | r.Shading.FurnaceTest.SampleCount 0 | r.ScreenPercentage 50 | r.detailmode 0 | r.viewdistance 0 | r.foliage.WPODisableMultiplier 1 | r.foliage.AutoBoundsWPODisableMax 1 | r.Shading.FurnaceTest 1",
+    "last": "2023-12",
+    "risk": [
+     "turns off screen effects",
+     "flattens all lighting"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.ShadowQuality 0 | r.FoliageQuality 0 | r.VolumetricFog 0 | r.bloomquality 0 | r.DynamicGlobalIlluminationMethod 2 | r.Nanite.MaxPixelsPerEdge 2 | r.Water.SingleLayer.Reflection 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.Diffuselndirect.Allow 0 | wp.Runtime.HLOD 0 | r.SkylightIntensityMultiplier 3 | r.ContactShadows 0 | r.Shadow.CSM.MaxCascades 0",
+    "last": "2023-12",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Lumen.Reflections.Allow 0 | r.Water.SingleLayer.Reflection 0",
+    "last": "2023-12",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.ShadowQuality 0 | r.SkyAtmosphere 0 | r.Water.SingleLayer.Reflection 0",
+    "last": "2023-12",
+    "risk": [
+     "removes the sky"
+    ],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricFog 0 | r.Shadow.Virtual.Enable 1 | r.Shadow.CSM.MaxCascades 1 | r.Water.SingleLayer 0",
+    "last": "2023-12",
+    "risk": [
+     "hides the water surface"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.Water.SingleLayer 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.ShadowQuality 0 | r.SkyAtmosphere 0 | r.BloomQuality 0 | sg.TextureQuality 0 | r.LightShaftQuality 0",
+    "last": "2023-12",
+    "risk": [
+     "hides the water surface",
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.SkyAtmosphere 0 | r.Water.SingleLayer 0 | r.shadowquality 0",
+    "last": "2023-12",
+    "risk": [
+     "hides the water surface",
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricFog 0 | r.Fog 0 | r.VolumetricCloud 0 | sg.FoliageQuality 0 | r.Shadow.CSM.MaxCascades 0",
+    "last": "2023-12",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.shadowquality 0 | r.volumetricShadow 0",
+    "last": "2023-12",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.Lumen.Reflections.Allow 0 | r.DFFullResolution 0 | r.MotionBlur.Scale 0.5 | r.DynamicGlobalIlluminationMethod 0",
+    "last": "2023-11",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.Water.SingleLayer 0 | r.volumetricFog 0 | r.volumetricCloud 0 | r.ShadowQuality 0",
+    "last": "2023-11",
+    "risk": [
+     "hides the water surface"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.Nanite.MaxPixelsPerEdge 4 | r.VolumetricCloud 0 | r.ShadowQuality 0 | r.VolumetricFog 0 | r.DistanceFieldShadowing 0 | r.Water.SingleLayer.Reflection 0 | sg.FoliageQuality 2 | r.ContactShadows 0 | r.Shadow.CSM.MaxCascades 0 | r.MipMapLODBias 0 | r.Shadow.Virtual.Enable 0",
+    "last": "2023-11",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.DynamicGlobalIlluminationMethod 0 | r.Lumen.Reflections.Allow 0 | r.Nanite.MaxPixelsPerEdge 2 | r.ContactShadows 1 | r.Shadow.CSM.MaxCascades 0 | r.Water.SingleLayer.Reflections 1 | r.MaterialQualityLevel 0 | r.ark.UseFarMaterialOverrides 0 | ark.VolumeBoxOptimization 0 | ark.VertexCountScaling 1 | ark.NoAsyncAssetLoading 1 | r.VolumetricCloud 0 | r.VolumetricFog 0",
+    "last": "2023-11",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "R.volumetricfog 0 | R.volumetriccloud 0 | R.water.singlelayer.reflection 0 | Sg.resolutionquality 100",
+    "last": "2023-11",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.shadowquality 0 | r.fog 0 | r.nanite.maxpixelsperedge 4 | r.volumetriccloud 0",
+    "last": "2023-11",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "wp.Runtime.HLOD 0 | r.Lumen.Reflections.Allow 0 | r.DynamicGlobalIlluminationMethod 2 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.Nanite.MaxPixelsPerEdge 4 | r.VolumetricCloud 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Water.SingleLayer.Reflection 0 | sg.FoliageQuality 0 | r.Shadow.Virtual.Enable 0 | r.DistanceFieldShadowing 0 | r.Shadow.CSM.MaxCascades 0 | r.PostProcessing.DisableMaterials 1",
+    "last": "2023-11",
+    "risk": [
+     "turns off screen effects"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.volumetriccloud 0 | r.dynamicglobalilluminationmethod 0 | r.shadowquality 0 | r.fog 0",
+    "last": "2023-11",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.volumetriccloud 0 | r.skyatmosphere 0 | r.fog 0 | r.bloomquality 0 | r.volumetricfog 0 | r.watersinglelayer.reflection 0",
+    "last": "2023-11",
+    "risk": [
+     "removes the sky"
+    ],
+    "cut": false
+   },
+   {
+    "cmd": "r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.VolumetricCloud 0 | r.Water.SingleLayer.Reflection 0 | r.Shadow.Virtual.Enable 0 | r.DistanceFieldShadowing 0 | r.Shadow.CSM.MaxCascades 0 | r.Water.SingleLayer 0 | r.MaterialQualityLevel 0 | r.MipMapLODBias 15",
+    "last": "2023-11",
+    "risk": [
+     "hides the water surface"
+    ],
+    "cut": false
+   },
+   {
+    "cmd": "R.Fog 0 | r.VolumetricCloud 0 | r.ShadowQuality 0 | r.SkyAtmosphere 0 | r.Water.SingleLayer.Reflection 0 | grass.densityScale 0 | r.Lumen.Reflections.Allow 0 | r.Shadow.Virtual.Enable 0 | r.DistanceFieldShadowing 0 | Wp.runtime.hlod 0",
+    "last": "2023-11",
+    "risk": [
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.SkyAtmosphere 0 | r.VolumetricCloud 0 | r.Water.SingleLayer.Reflection 0 | r.ShadowQuality 0 | r.postprocessing.disablematerials 1 | r.Water.SingleLayer 0 | r.Nanite.MaxPixelsPerEdge 4 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.Lumen.DiffuseIndirect.Allow 0",
+    "last": "2023-11",
+    "risk": [
+     "turns off screen effects",
+     "hides the water surface",
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.shadowquality 0 | r.volumetricfog 0 | r.DynamicGlobalIlluminationMethod 0",
+    "last": "2023-11",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "sg.FoliageQuality 0 | r.LightShaftQuality 0 | r.VolumetricCloud 0 | sg.TextureQuality 0 | r.BloomQuality 0 | r.volumetricfog 0 | r.SkyAtmosphere 0 | r.nanite.MaxPixelsPerEdge 3 | wp.Runtime.HLOD 0 | r.Shadow.CSM.MaxCascades 0",
+    "last": "2023-11",
+    "risk": [
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.Nanite.MaxPixelsPerEdge 4 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.Lumen.DiffuseIndirect.Allow 0 | r.Lumen.Reflections.Allow 0 | r.DynamicGlobalIlluminationMethod 2 | r.DistanceFieldShadowing 0 | r.VolumetricCloud 0 | r.ShadowQuality 0 | r.VolumetricFog 0 | sg.FoliageQuality 0 | r.ContactShadows 0 | r.Shadow.CSM.MaxCascades 0 | r.MipMapLODBias -2 | r.Shadow.Virtual.Enable 0",
+    "last": "2023-11",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.ark.UseFarMaterialOverrides 0 | ark.NoAsyncAssetLoading 1 | ark.VertexCountScaling 1 | ark.VolumeBoxOptimization 0 | r.ShadowQuality 0 | r.Fog 0 | r.VolumetricFog 0 | wp.Runtime.HLOD 0 | r.Water.SingleLayer.Reflection 0 | r.DynamicGlobalIlluminationMethod 2 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.Nanite.MaxPixelsPerEdge 4 | r.VolumetricCloud 0 | r.SkyAtmosphere 0",
+    "last": "2023-11",
+    "risk": [
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.ark.UseFarMaterialOverrides 0 | ark.VolumeBoxOptimization 0 | ark.VertexCountScaling 1 | ark.NoAsyncAssetLoading 1 | r.VolumetricCloud 0 | r.VolumetricFog 0",
+    "last": "2023-11",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Water.SingleLayer.Reflection 0 | r.Shadow.Virtual.Enable 0 | r.DistanceFieldShadowing 0 | r.Shadow.CSM.MaxCascades 0 | r.Nanite.MaxPixelsPerEdge 4 | r.DepthOfFieldQuality 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.grass.DensityQualityLevel 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.BloomQuality 0 | gamma 3",
+    "last": "2023-11",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.volumetricCloud 0 | r.contactShadows 0 | r.shadow.csm.maxcascades 0 | r.volumetricfog 0",
+    "last": "2023-11",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 1 | r.Water.SingleLayer.Reflection 1 | r.ContactShadows 0 | r.Nanite.MaxPixelsPerEdge 2 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.DynamicGlobalIlluminationMethod 2 | r.vsync 1",
+    "last": "2023-11",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.Water.SingleLayer 0 | r.MipMapLODBias 15 | r.VolumetricFog 0 | r.Nanite.MaxPixelsPerEdge 4 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.DynamicGlobalIlluminationMethod 2 | r.ShadowQuality 0 | r.Water.SingleLayer.Reflection 0",
+    "last": "2023-11",
+    "risk": [
+     "hides the water surface"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.ShadowQuality 0 | r.EyeAdaptationQuality 0 | r.grass.DensityQualityLevel 0 | Gamma 5 | r.LensFlareQuality 0",
+    "last": "2023-11",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.ShadowQuality 0 | r.VolumetricFog 0 | r.Nanite.MaxPixelsPerEdge 4 | r.EyeAdaptationQuality 0 | r.VolumetricCloud 0 | r.Water.SingleLayer.Reflection 0 | gamma 3",
+    "last": "2023-11",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "sg.FoliageQuality 0 | r.VolumetricCloud 0 | r.Water.SingleLayer.Reflection 0 | r.shadowquality 0 | r.ContactShadows 0",
+    "last": "2023-11",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.Shadow.CSM.MaxCascades 0 | r.water.singlelayer 0 | r.volumetriccloud 0 | r.shadowquality 0",
+    "last": "2023-11",
+    "risk": [
+     "hides the water surface"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.Nanite.MaxPixelsPerEdge 4 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.DynamicGlobalIlluminationMethod 2 | r.VolumetricCloud 0 | r.ShadowQuality 0 | r.VolumetricFog 0 | r.EyeAdaptationQuality 0 | r.grass.DensityQualityLevel 0 | r.LensFlareQuality 0",
+    "last": "2023-11",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.shadowquality 0 | r.VolumetricCloud 0 | r.Water.SingleLayer.Reflection 0 | r.ContactShadows 0 | sg.FoliageQuality 0 | r.LightCulling.Quality 0 | r.LightShaftQuality 0 | sg.TextureQuality 0 | r.BloomQuality 0 | r.Water.SingleLayer 0",
+    "last": "2023-11",
+    "risk": [
+     "hides the water surface"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.ShadowQuality 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Water.SingleLayer.Reflection 0 | r.Water.SingleLayer 0 | r.FoliageQuality 0 | r.bloomquality 0",
+    "last": "2023-11",
+    "risk": [
+     "hides the water surface"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.Nanite.MaxPixelsPerEdge 6 | r.VolumetricCloud 0 | r.ContactShadows 0 | r.DistanceFieldShadowing 0 | r.Shadow.CSM.MaxCascades 0",
+    "last": "2023-11",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Water.SingleLayer.Reflection 0 | sg.GlobalIlluminationQuality 1 | r.SkylightIntensityMultiplier 3 | r.Shadow.Virtual.Enable 1 | r.Shadow.CSM.MaxCascades 1 | r.DistanceFieldShadowing 1 | r.ContactShadows 0 | wp.Runtime.HLOD 0 | r.Nanite.MaxPixelsPerEdge 1 | r.PostProcessing.DisableMaterials 1 | r.MaterialQualityLevel 1 | r.MipMapLODBias 15 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | sg.FoliageQuality 0 | r.Water.SingleLayer 0",
+    "last": "2023-11",
+    "risk": [
+     "turns off screen effects",
+     "hides the water surface"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.shadowquality 0 | r.volumetricfog 0 | r.volumetricclouds 0 | r.water.singlelayer.reflection 0",
+    "last": "2023-11",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.Nanite.MaxPixelsPerEdge 4 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.lumen.Reflections.allow 0 | r.Shadow.Virtual.Enable 0 | r.vsync 1 | r.VolumetricCloud 0",
+    "last": "2023-11",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.Diffuselndirect.Allow 0 | r.Shadow.Virtual.Enable 1 | r.DistanceFieldShadowing 1 | r.Shadow.CSM.MaxCascades 1 | r.MaterialQualityLevel 1",
+    "last": "2023-11",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.Nanite.MaxPixelsPerEdge 5 | r.MipMapLODBias 0 | r.volumetricfog 0 | r.Water.SingleLayer.Reflection 0 | sg.foliagequality 0",
+    "last": "2023-10",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Water.SingleLayer.Reflection 0 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.SkyAtmosphere 0 | r.ShadowQuality 0 | r.Nanite.MaxPixelsPerEdge 8 | r.Shadow.Virtual.Enable 1 | r.DistanceFieldShadowing 1 | r.Shadow.CSM.MaxCascades 1 | r.MipMapLODBias 0 | r.MaterialQualityLevel 0",
+    "last": "2023-10",
+    "risk": [
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.DynamicGlobalIlluminationMethod 2 | r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Shadow.Virtual.Enable 50 | r.DistanceFieldShadowing 0",
+    "last": "2023-10",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.Shadow.Virtual.Enable 0 | r.Nanite.MaxPixelsPerEdge 2 | sg.FoliageQuality 0",
+    "last": "2023-10",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.Water.SingleLayer.Reflection 0 | r.VolumetricFog 0 | r.EyeAdaptationQuality 1 | r.Lumen.Reflections.Allow 0 | r.grass.DensityQualityLevel 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Shadow.Virtual.Enable 1 | r.DistanceFieldShadowing 1 | r.ShadowQuality 0 | r.Nanite.MaxPixelsPerEdge 4 | r.DynamicGlobalIlluminationMethod 0 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.Shadow.CSM.MaxCascades 1 | r.MaterialQualityLevel 1 | r.MipMapLODBias 2",
+    "last": "2023-10",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.ShadowQuality 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Water.SingleLayer.Reflection 0 | sg.FoliageQuality 0 | r.VolumetricFog 0 | r.Shadow.Virtual.Enable 1 | r.DistanceFieldShadowing 1 | r.Shadow.CSM.MaxCascades 1 | r.MaterialQualityLevel 1 | r.Water.SingleLayer 0 | r.MipMapLODBias 15 | r.ViewDistanceScale .5 | r.ScreenPercentage 55 | r.DetailMode 0 | r.SkyAtmosphere 0",
+    "last": "2023-10",
+    "risk": [
+     "hides the water surface",
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.ShadowQuality 0 | r.FoliageQuality 0 | r.VolumetricFog 0 | r.bloomquality 0 | r.DynamicGlobalIlluminationMethod 2 | r.Nanite.MaxPixelsPerEdge 4",
+    "last": "2023-10",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.Nanite.MaxPixelsPerEdge 4 | r.VolumetricCloud 0 | r.shadowquality 0 | r.VolumetricFog 0 | sg.FoliageQuality 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Water.Singlelayer.Reflection 0",
+    "last": "2023-10",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.Nanite.MaxPixelsPerEdge 4 | r.shadowquality 0 | r.VolumetricFog 0 | r.VolumetricCloud 0",
+    "last": "2023-10",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.MipMapLODBias 15 | r.Water.SingleLayer 0",
+    "last": "2023-10",
+    "risk": [
+     "hides the water surface"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.SkyAtmosphere 1 | r.VolumetricCloud 0 | r.Water.SingleLayer.Reflection 0 | r.Water.SingleLayer 1 | r.MaterialQualityLevel 1",
+    "last": "2023-10",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.VolumetricFog 0 | r.ContactShadows 0 | r.Water.SingleLayer.Reflection 0",
+    "last": "2023-10",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.volumetricloud 0 | r.Nanite.MaxPixelsPerEdge 4 | r.RadianceCache.ProbeResolution 16 | r.DynamicGlobalIlluminationMethod 2 | r.VolumetricCloud 0 | r.ShadowQuality 0 | r.SkyAtmosphere 0",
+    "last": "2023-10",
+    "risk": [
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.Nanite.MaxPixelsPerEdge 4 | r.Lumen.ScreenProbeGather.RadianceCache.ProbeResolution 16 | r.DynamicGlobalIlluminationMethod 2 | r.VolumetricCloud 0 | r.ShadowQuality 1 | r.Water.SingleLayer.Reflection 0",
+    "last": "2023-10",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.nanite.maxpixelsperedge 4 | r.lumen.screenprobegather.radiance.cache.proberesolution 16 | r.dynamicglobalilluminationmethod 2",
+    "last": "2023-10",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.ShadowQuality 0 | r.lightshafts 0 | r.bloomquality 0 | r.VolumetricCloud 0 | r.SkyAtmosphere 0 | r.Water.SingleLayer.Reflection 0 | r.Water.SingleLayer 0 | r.MaterialQualityLevel 0",
+    "last": "2023-10",
+    "risk": [
+     "hides the water surface",
+     "removes the sky"
+    ],
+    "cut": false
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.Water.SingleLayer.Reflection 0 | r.shadowquality 0 | r.Lumen.Reflections.Allow 0 | r.Lumen.Diffuselndirect.Allow 0 | r.Water.SingleLayer 0",
+    "last": "2023-10",
+    "risk": [
+     "hides the water surface"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.fog 0 | r.shadowquality 0 | sg.FoliageQuality 0",
+    "last": "2023-10",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.MipMapLODBias 1 | r.Lumen.Reflections.Allow 0 | r.Lumen.DiffuseIndirect.Allow 0 | r.Water.SingleLayer.Reflection 0 | sg.FoliageQuality 0 | r.VolumetricFog 0 | r.DistanceFieldShadowing 0 | r.MaterialQualityLevel 1 | r.VolumetricCloud 0",
+    "last": "2023-10",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumericFog 0 | r.VolumetricCloud 0 | r.Fog 0 | r.Nanite.ProgramableRaster.Shadows 0 | grass.DisableDynamicShadows 0",
+    "last": "2023-10",
+    "risk": [],
+    "cut": true
+   },
+   {
+    "cmd": "r.VolumetricCloud 0 | r.ShadowQuality 0 | r.VolumetricFog 0 | r.SkyAtmosphere 0 | r.Water.SingleLayer.Reflection 0 | r.Water.SingleLayer 0 | r.MaterialQualityLevel 0 | r.EyeAdaptationQuality 0 | r.grass.DensityQualityLevel 0",
+    "last": "2023-10",
+    "risk": [
+     "hides the water surface",
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.SkyAtmosphere 0 | r.VolumetricCloud 0 | r.DetailMode 0 | r.AOTrimOldRecordsFraction 0 | r.AmbientOcclusionLevels 0 | r.Atmosphere 0 | r.BloomQuality 0 | r.ClearWithExcludeRects 0 | r.CompileShadersForDevelopment 0 | r.DepthOfFieldQuality 0 | r.EarlyZPass 0 | r.ExposureOffset 0.3 | r.HZBOcclusion 0 | r.LensFlareQuality 0 | r.LightFunctionQuality 0 | r.LightShaftQuality 0 | r.LightShafts 0 | r.MaxAnisotropy 0 | r.MotionBlurQuality 0 | r.OneFrameThreadLag 1 | r.Shadow.DistanceScale 0.1 | r.Shadow.MaxResolution 1 | r.Shadow.RadiusThreshold 0.1 | r.TonemapperQuality 0 | r.SkylightIntensityMultiplier 3 | r.ContrastShadows 0 | r.Shadow.CSM.MaxCascades 0 | r.Nanite.MaxPixelPerEdge 2 | r.VolumetricFog 0 | wp.Runtime.HLOD 0",
+    "last": "2023-10",
+    "risk": [
+     "removes the sky"
+    ],
+    "cut": true
+   },
+   {
+    "cmd": "r.fog 0 | r.Lumen.Reflections.Allow 0 | r.Water.SingleLayer.Reflection 0 | r.VolumetricCloud 0 | r.Shadow.CSM.MaxCascades 0",
+    "last": "2023-10",
+    "risk": [],
+    "cut": false
+   },
+   {
+    "cmd": "r.shadowquality 0 | r.bloomquality 0 | r.lightshafts 0 | r.VolumetricCloud 0",
+    "last": "2023-10",
+    "risk": [],
+    "cut": false
+   }
+  ]
+ }
+}

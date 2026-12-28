@@ -45,7 +45,7 @@ class Fake:
                 return self.msgs[m[2]]
             after = re.search(r'after=(\d+)', path)
             got = [x for x in self.msgs.values() if x['channel'] == m[1] and (not after or int(x['id']) > int(after[1]))]
-            return sorted(got, key=lambda x: -int(x['id']))[:1 if 'limit=1' in path and not after else 50]
+            return sorted(got, key=lambda x: -int(x['id']))[:1 if re.search(r'limit=1(?!\d)', path) and not after else 50]
         m = re.fullmatch(r'/channels/(\d+)', path)
         if m and method == 'GET':
             return {'guild_id': '1', 'available_tags': self.tags.get(m[1], [])}
@@ -69,11 +69,16 @@ total = len(L.POSTS['forum']) + len(L.POSTS['messages'])
 assert len(posted) == len(set(posted)) == total, (len(posted), total)
 titles = [t['name'] for t in api.threads.values()]
 assert len(titles) == len(set(titles)) == len(L.POSTS['forum'])
-L._existing.clear()
+in_threads = lambda: sum(m['channel'] in api.threads for m in api.msgs.values())
+before = in_threads()
+assert before == sum('thread' in p for p in L.POSTS['messages']) > 0
+L._existing.clear(); L._thread_text.clear()
 st2 = {}
 while L.post_next(st2, api, now=1e9):
     pass
 assert len(api.threads) == len(L.POSTS['forum']), 'duplicates after losing state'
+assert in_threads() == before, 'archive messages duplicated after losing state'
+assert not re.search(r'grass\.enable|setnearclipplane|foliage\.loddistance|discord(\.gg|\.com|app)', json.dumps(L.POSTS), re.I)
 print('posting ok:', total, 'entries')
 
 # rate limit: wait, then carry on

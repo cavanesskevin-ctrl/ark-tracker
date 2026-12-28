@@ -10,3 +10,4 @@
 - Change a build or preset: edit `build_posts.py`, run it, then `python library/test_library.py`.
 - New entries are posted on the next run. Entries already posted are never posted twice and are not edited.
 - Tribe spots (`!spot`) are stored only in a Discord message, never here.
+- ound_inis.json: console commands people shared on Discord, cleaned by `build_found_inis.py`. No server or player names go in it.
