@@ -16,7 +16,7 @@
       }
     },
     "9742": {
-      "last": 20,
+      "last": 21,
       "down": false,
       "name": "NA-PVP-SmallTribes-Dragontopia9742",
       "info": {
@@ -40,9 +40,9 @@
         "peak": 2,
         "peak_at": "12:17 PM",
         "low": 0,
-        "low_at": "9:06 PM",
+        "low_at": "9:12 PM",
         "sum": 70,
-        "samples": 524,
+        "samples": 529,
         "joins": 6,
         "leaves": 6,
         "stretches": [
@@ -116,12 +116,12 @@
       "9742": {
         "name": "NA-PVP-SmallTribes-Dragontopia9742",
         "peak": 21,
-        "peak_at": "9:04 PM",
+        "peak_at": "9:12 PM",
         "low": 20,
-        "low_at": "9:06 PM",
-        "sum": 82,
-        "samples": 4,
-        "joins": 0,
+        "low_at": "9:09 PM",
+        "sum": 185,
+        "samples": 9,
+        "joins": 1,
         "leaves": 1
       }
     }
@@ -3014,8 +3014,8 @@
           0
         ],
         [
-          8,
-          8,
+          13,
+          13,
           0,
           0,
           0,
@@ -13848,9 +13848,9 @@
           0
         ],
         [
-          4,
+          9,
           0,
-          82,
+          185,
           0,
           0,
           0
@@ -13907,5 +13907,10 @@
       "count": 0,
       "since": "2026-12-27T19:34:21.093798-06:00"
     }
-  }
+  },
+  "guide": {
+    "id": "1586943769180250216",
+    "text": "# \ud83d\udc4b Welcome to 404 Base Not Found\nWe're an ARK: Survival Ascended **Small Tribes PvP** tribe. Here's everything you need.\n\n**1\ufe0f\u20e3 First, do this**\n\u2022 Say hi in <#1586935300700242032> with your in-game name\n\u2022 Ask the **Tribe Owner** for your role: Scout, Trader, Breeder or Raid Leader\n\u2022 Right-click <#1586935767916220446> \u2192 Notification Settings \u2192 **All Messages**, so you don't miss a raid\n\n**2\ufe0f\u20e3 Where things go**\n\ud83d\udce2 <#1586935941153558649> tribe news, check it often\n\ud83d\udccd <#1586935700350173246> bases and spots you find: server number, map, coords, screenshot\n\ud83d\udc80 <#1586935722764673205> who we're up against\n\ud83d\udca3 <#1586935745250197646> planning raids\n\ud83d\udea8 <#1586935767916220446> we're being hit or need help **now**\n\ud83d\udcb0 <#1586935632024829972> buying, selling, swapping\n\ud83e\udd5a <#1586935654757957632> eggs, babies, imprints, stats\n\u26cf\ufe0f <#1586935677356867604> what the tribe needs farmed\n\ud83c\udfac <#1586935963458736261> clips and memes\n\n**3\ufe0f\u20e3 Player alerts**\n<#1586935528396300379> posts by itself when someone joins or leaves a server we watch.\n\ud83d\udea8 = someone joined, \ud83d\udc4b = someone left. It shows how many are online, not names.\n\n**4\ufe0f\u20e3 Voice and music**\n\u2694\ufe0f <#1586935822630912000> for fights, \ud83c\udfb6 <#1586935895842496606> for hanging out\nJoin a voice channel, then type `/play` and a song name in <#1586935552093982810>. `/help` shows more.\n\n**5\ufe0f\u20e3 Keep it in the tribe**\nDon't share our coords, plans or screenshots outside this server."
+  },
+  "welcome_last_id": "1586936724016070769"
 }
