@@ -8,6 +8,8 @@ TZ = ZoneInfo(os.environ.get('TRACKER_TZ', 'America/Chicago'))
 # Secrets (set in GitHub, never in this file)
 WEBHOOK_URL = os.environ.get('DISCORD_WEBHOOK', '').strip()
 BOT_TOKEN = os.environ.get('DISCORD_BOT_TOKEN', '').strip()
+# If set, the bot posts here itself and the webhook is not used
+CHANNEL_ID = os.environ.get('DISCORD_CHANNEL_ID', '').strip()
 BOT_NAME = os.environ.get('BOT_NAME', 'ARK Tracker')  # name shown on every message
 
 # Starting list -- only used the very first time; after that !add / !remove in Discord control it
@@ -34,15 +36,31 @@ def http_json(url, method='GET', body=None, headers=None, timeout=30):
         return json.loads(raw) if raw else None
 
 
+def use_bot():
+    return bool(CHANNEL_ID and BOT_TOKEN)
+
+
+def discord_message(method, body, msg_id=None):
+    """Post (or edit msg_id) as the bot when a channel is set, otherwise through the webhook."""
+    headers = {'User-Agent': DISCORD_UA}
+    if use_bot():
+        url = f'{DISCORD_API}/channels/{CHANNEL_ID}/messages' + (f'/{msg_id}' if msg_id else '')
+        headers['Authorization'] = f'Bot {BOT_TOKEN}'
+        body = {k: v for k, v in body.items() if k != 'username'}  # webhook-only field
+    else:
+        url = WEBHOOK_URL + (f'/messages/{msg_id}' if msg_id else '?wait=true')
+    return http_json(url, method, body, headers=headers, timeout=10)
+
+
 def send_to_discord(msg, ping=False):
-    if not WEBHOOK_URL:
+    if not (use_bot() or WEBHOOK_URL):
         print(f'[webhook] not set, would send: {msg}')
         return
     try:
         # only generator alerts may ping roles; everything else never pings anyone
         body = {'content': msg[:2000], 'username': BOT_NAME,
                 'allowed_mentions': {'parse': ['roles'] if ping else []}}
-        http_json(WEBHOOK_URL, 'POST', body, headers={'User-Agent': DISCORD_UA}, timeout=10)
+        discord_message('POST', body)
     except Exception as e:
         print(f'[webhook] error: {e}')
 
@@ -96,9 +114,9 @@ def bot_get(path):
 
 
 def get_channel_id():
-    # the channel the webhook posts to is the channel we read commands from
+    # commands are read from the same channel the tracker posts to
     try:
-        cid = http_json(WEBHOOK_URL, headers={'User-Agent': DISCORD_UA})['channel_id']
+        cid = CHANNEL_ID or http_json(WEBHOOK_URL, headers={'User-Agent': DISCORD_UA})['channel_id']
         me = bot_get('/users/@me')
         print(f'[commands] bot {me.get("username")} reading channel {cid}')
         bot_get(f'/channels/{cid}')  # fails here if the bot can't see the channel
@@ -886,9 +904,7 @@ def salt_command(state, parts):
 def webhook_post(content):
     """Post and return the new message id (None on failure)."""
     try:
-        r = http_json(WEBHOOK_URL + '?wait=true', 'POST',
-                      {'content': content[:2000], 'username': BOT_NAME, 'allowed_mentions': {'parse': []}},
-                      headers={'User-Agent': DISCORD_UA}, timeout=10)
+        r = discord_message('POST', {'content': content[:2000], 'username': BOT_NAME, 'allowed_mentions': {'parse': []}})
         return r['id']
     except Exception as e:
         print(f'[board] post error: {e}')
@@ -898,8 +914,7 @@ def webhook_post(content):
 def webhook_edit(msg_id, content):
     """Returns False if the message is gone."""
     try:
-        http_json(f'{WEBHOOK_URL}/messages/{msg_id}', 'PATCH', {'content': content[:2000]},
-                  headers={'User-Agent': DISCORD_UA}, timeout=10)
+        discord_message('PATCH', {'content': content[:2000]}, msg_id)
     except urllib.error.HTTPError as e:
         print(f'[board] edit HTTP {e.code}')
         return e.code != 404
@@ -1041,7 +1056,7 @@ def servers_command(state, parts):
 # ---------- main loop ----------
 
 state = load_state()
-channel_id = get_channel_id() if (BOT_TOKEN and WEBHOOK_URL) else None
+channel_id = get_channel_id() if BOT_TOKEN and (CHANNEL_ID or WEBHOOK_URL) else None
 print(f'ARK tracker running... watching {", ".join(state["servers"]) or "nothing"}'
       f'; commands {"on" if channel_id else "off"}')
 
