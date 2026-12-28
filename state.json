@@ -11,7 +11,7 @@
           "Dinos": true
         },
         "version": "104.13",
-        "day": 4942,
+        "day": 4946,
         "map": "LostColony"
       }
     },
@@ -26,302 +26,53 @@
           "Dinos": false
         },
         "version": "104.13",
-        "day": 226,
+        "day": 229,
         "map": "Dragontopia"
       }
     }
   },
   "last_msg_id": "1586942699431264340",
   "daily": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "servers": {
       "9652": {
         "name": "EU-PVP-SmallTribes-LostColony9652",
-        "peak": 2,
-        "peak_at": "12:17 PM",
+        "peak": 1,
+        "peak_at": "12:26 AM",
         "low": 0,
-        "low_at": "9:12 PM",
-        "sum": 70,
-        "samples": 529,
-        "joins": 6,
-        "leaves": 6,
+        "low_at": "2:42 AM",
+        "sum": 16,
+        "samples": 158,
+        "joins": 1,
+        "leaves": 1,
         "stretches": [
           [
-            1,
-            "2026-12-27T00:00:00-06:00",
-            "2026-12-27T00:00:34.681318-06:00"
-          ],
-          [
             0,
-            "2026-12-27T00:00:34.681318-06:00",
-            "2026-12-27T07:20:45.188087-06:00"
+            "2026-12-28T00:00:00-06:00",
+            "2026-12-28T00:11:04.930553-06:00"
           ],
           [
             1,
-            "2026-12-27T07:20:45.188087-06:00",
-            "2026-12-27T07:27:14.224872-06:00"
-          ],
-          [
-            0,
-            "2026-12-27T07:27:14.224872-06:00",
-            "2026-12-27T09:22:27.411129-06:00"
-          ],
-          [
-            1,
-            "2026-12-27T09:22:27.411129-06:00",
-            "2026-12-27T09:24:30.825531-06:00"
-          ],
-          [
-            0,
-            "2026-12-27T09:24:30.825531-06:00",
-            "2026-12-27T10:11:57.630977-06:00"
-          ],
-          [
-            1,
-            "2026-12-27T10:11:57.630977-06:00",
-            "2026-12-27T10:16:14.644852-06:00"
-          ],
-          [
-            0,
-            "2026-12-27T10:16:14.644852-06:00",
-            "2026-12-27T11:48:34.112961-06:00"
-          ],
-          [
-            1,
-            "2026-12-27T11:48:34.112961-06:00",
-            "2026-12-27T12:11:48.983275-06:00"
-          ],
-          [
-            2,
-            "2026-12-27T12:11:48.983275-06:00",
-            "2026-12-27T12:18:09.351647-06:00"
-          ],
-          [
-            1,
-            "2026-12-27T12:18:09.351647-06:00",
-            "2026-12-27T18:11:46.433913-06:00"
-          ],
-          [
-            0,
-            "2026-12-27T19:06:09.432846-06:00",
-            "2026-12-27T19:32:19.177916-06:00"
-          ],
-          [
-            1,
-            "2026-12-27T19:32:19.177916-06:00",
-            "2026-12-27T19:34:21.093798-06:00"
+            "2026-12-28T00:11:04.930553-06:00",
+            "2026-12-28T00:27:32.892648-06:00"
           ]
         ]
       },
       "9742": {
         "name": "NA-PVP-SmallTribes-Dragontopia9742",
-        "peak": 21,
-        "peak_at": "9:12 PM",
-        "low": 20,
-        "low_at": "9:09 PM",
-        "sum": 185,
-        "samples": 9,
-        "joins": 1,
-        "leaves": 1
+        "peak": 22,
+        "peak_at": "2:39 AM",
+        "low": 18,
+        "low_at": "2:02 AM",
+        "sum": 3186,
+        "samples": 158,
+        "joins": 10,
+        "leaves": 10
       }
     }
   },
   "history": {
     "9652": {
-      "2026-12-13": [
-        [
-          57,
-          0,
-          100,
-          14,
-          43,
-          0
-        ],
-        [
-          40,
-          14,
-          31,
-          21,
-          5,
-          0
-        ],
-        [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          27,
-          0,
-          71,
-          0,
-          10,
-          17
-        ],
-        [
-          57,
-          0,
-          221,
-          0,
-          0,
-          19
-        ],
-        [
-          57,
-          0,
-          193,
-          0,
-          0,
-          39
-        ],
-        [
-          56,
-          0,
-          176,
-          0,
-          4,
-          40
-        ],
-        [
-          57,
-          0,
-          67,
-          47,
-          10,
-          0
-        ],
-        [
-          57,
-          0,
-          57,
-          57,
-          0,
-          0
-        ],
-        [
-          1,
-          0,
-          1,
-          1,
-          0,
-          0
-        ],
-        [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      ],
       "2026-12-14": [
         [
           1,
@@ -3014,8 +2765,202 @@
           0
         ],
         [
-          13,
-          13,
+          59,
+          59,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          58,
+          56,
+          2,
+          2,
+          0,
+          0
+        ],
+        [
+          59,
+          55,
+          4,
+          4,
+          0,
+          0
+        ]
+      ],
+      "2026-12-28": [
+        [
+          58,
+          42,
+          16,
+          16,
+          0,
+          0
+        ],
+        [
+          58,
+          58,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          42,
+          42,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
           0,
           0,
           0,
@@ -13848,9 +13793,203 @@
           0
         ],
         [
-          9,
+          55,
           0,
-          185,
+          1226,
+          0,
+          0,
+          0
+        ],
+        [
+          58,
+          0,
+          1368,
+          0,
+          0,
+          0
+        ],
+        [
+          59,
+          0,
+          1222,
+          0,
+          0,
+          0
+        ]
+      ],
+      "2026-12-28": [
+        [
+          58,
+          0,
+          1178,
+          0,
+          0,
+          0
+        ],
+        [
+          58,
+          0,
+          1153,
+          0,
+          0,
+          0
+        ],
+        [
+          42,
+          0,
+          855,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
           0,
           0,
           0
@@ -13877,40 +14016,40 @@
   "stretch": {
     "9086": {
       "count": 1,
-      "since": "2026-12-27T00:00:00-06:00"
+      "since": "2026-12-28T00:00:00-06:00"
     },
     "9144": {
       "count": 0,
-      "since": "2026-12-27T00:00:00-06:00"
+      "since": "2026-12-28T00:00:00-06:00"
     },
     "9469": {
       "count": 3,
-      "since": "2026-12-27T00:00:00-06:00"
+      "since": "2026-12-28T00:00:00-06:00"
     },
     "9349": {
       "count": 2,
-      "since": "2026-12-27T00:00:00-06:00"
+      "since": "2026-12-28T00:00:00-06:00"
     },
     "9408": {
       "count": 3,
-      "since": "2026-12-27T00:00:00-06:00"
+      "since": "2026-12-28T00:00:00-06:00"
     },
     "9528": {
       "count": 1,
-      "since": "2026-12-27T00:00:00-06:00"
+      "since": "2026-12-28T00:00:00-06:00"
     },
     "9724": {
       "count": 2,
-      "since": "2026-12-27T00:00:00-06:00"
+      "since": "2026-12-28T00:00:00-06:00"
     },
     "9652": {
       "count": 0,
-      "since": "2026-12-27T19:34:21.093798-06:00"
+      "since": "2026-12-28T00:27:32.892648-06:00"
     }
   },
   "guide": {
     "id": "1586943769180250216",
-    "text": "# \ud83d\udc4b Welcome to 404 Base Not Found\nWe're an ARK: Survival Ascended **Small Tribes PvP** tribe. Here's everything you need.\n\n**1\ufe0f\u20e3 First, do this**\n\u2022 Say hi in <#1586935300700242032> with your in-game name\n\u2022 Ask the **Tribe Owner** for your role: Scout, Trader, Breeder or Raid Leader\n\u2022 Right-click <#1586935767916220446> \u2192 Notification Settings \u2192 **All Messages**, so you don't miss a raid\n\n**2\ufe0f\u20e3 Where things go**\n\ud83d\udce2 <#1586935941153558649> tribe news, check it often\n\ud83d\udccd <#1586935700350173246> bases and spots you find: server number, map, coords, screenshot\n\ud83d\udc80 <#1586935722764673205> who we're up against\n\ud83d\udca3 <#1586935745250197646> planning raids\n\ud83d\udea8 <#1586935767916220446> we're being hit or need help **now**\n\ud83d\udcb0 <#1586935632024829972> buying, selling, swapping\n\ud83e\udd5a <#1586935654757957632> eggs, babies, imprints, stats\n\u26cf\ufe0f <#1586935677356867604> what the tribe needs farmed\n\ud83c\udfac <#1586935963458736261> clips and memes\n\n**3\ufe0f\u20e3 Player alerts**\n<#1586935528396300379> posts by itself when someone joins or leaves a server we watch.\n\ud83d\udea8 = someone joined, \ud83d\udc4b = someone left. It shows how many are online, not names.\n\n**4\ufe0f\u20e3 Voice and music**\n\u2694\ufe0f <#1586935822630912000> for fights, \ud83c\udfb6 <#1586935895842496606> for hanging out\nJoin a voice channel, then type `/play` and a song name in <#1586935552093982810>. `/help` shows more.\n\n**5\ufe0f\u20e3 Keep it in the tribe**\nDon't share our coords, plans or screenshots outside this server."
+    "text": "# \ud83d\udc4b Welcome to 404 Base Not Found\nWe're an ARK: Survival Ascended **Small Tribes PvP** tribe. Here's everything you need.\n\n**1\ufe0f\u20e3 First, do this**\n\u2022 Say hi in <#1586935300700242032> with your in-game name\n\u2022 Ask any **Admin** for your role: Scout, Trader, Breeder or Raid Leader\n\u2022 Right-click <#1586935767916220446> \u2192 Notification Settings \u2192 **All Messages**, so you don't miss a raid\n\n**2\ufe0f\u20e3 Where things go**\n\ud83d\udce2 <#1586935941153558649> tribe news, check it often\n\ud83d\udccd <#1586935700350173246> bases and spots you find: server number, map, coords, screenshot\n\ud83d\udc80 <#1586935722764673205> who we're up against\n\ud83d\udca3 <#1586935745250197646> planning raids\n\ud83d\udea8 <#1586935767916220446> we're being hit or need help **now**\n\ud83d\udcb0 <#1586935632024829972> buying, selling, swapping\n\ud83e\udd5a <#1586935654757957632> eggs, babies, imprints, stats\n\u26cf\ufe0f <#1586935677356867604> what the tribe needs farmed\n\ud83c\udfac <#1586935963458736261> clips and memes\n\n**3\ufe0f\u20e3 Player alerts**\n<#1586935528396300379> posts by itself when someone joins or leaves a server we watch.\n\ud83d\udea8 = someone joined, \ud83d\udc4b = someone left. It shows how many are online, not names.\n\n**4\ufe0f\u20e3 Voice and music**\n\u2694\ufe0f <#1586935822630912000> for fights, \ud83c\udfb6 <#1586935895842496606> for hanging out\nJoin a voice channel, then type `/play` and a song name in <#1586935552093982810>. `/help` shows more.\n\n**5\ufe0f\u20e3 Keep it in the tribe**\nDon't share our coords, plans or screenshots outside this server."
   },
-  "welcome_last_id": "1586936724016070769"
+  "welcome_last_id": "1586982670900928602"
 }
