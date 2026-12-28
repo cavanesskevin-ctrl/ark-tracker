@@ -138,6 +138,7 @@ HELP = ('**ARK tracker commands**\n'
         '`!add 1234` start tracking server 1234\n'
         '`!remove 1234` stop tracking it\n'
         '`!list` show tracked servers\n'
+        '`!ele open` / `!ele closed` when you see the Ele biome change · `!ele` shows the times\n'
         '`!info` (or `!info 1234`) map, in-game day, game version, and whether character/item/dino uploads are allowed\n'
         '`!today` population stats so far today\n'
         '`!empty` when each server sat at 0 players today + hours it is usually empty\n'
@@ -403,6 +404,9 @@ def handle_command(state, text):
             send_to_discord(f'🗑️ Stopped tracking **{name}**.')
         else:
             send_to_discord(f'Not tracking `{arg or "?"}`. Use `!list` to see what is tracked.')
+        return True
+    if cmd == '!ele':
+        ele_command(state, parts)
         return True
     if cmd == '!list':
         if not servers:
@@ -1122,6 +1126,109 @@ def greet_new_members(state):
             'allowed_mentions': {'users': [who['id']]}})
 
 
+# ---------- Ele biome timer ----------
+# The barrier can't be read from outside the game, so someone tells the bot when it changes (!ele open / !ele closed)
+# and the bot counts on from there.
+
+ELE_SERVER = '9742'
+ELE_MINUTES = 160          # reported length of open and of closed on Official; change with !ele length
+ELE_WARN = 30 * 60
+ELE_LATE = 5 * 60          # an alert that is later than this is skipped, never sent late
+ELE_STALE = 24 * 3600      # after this long without a sync the times are marked as an estimate
+
+
+def ele_events(ele, start, end):
+    """All (time, kind) with start < time <= end, in order."""
+    open_s, closed_s = ele['open_min'] * 60, ele['closed_min'] * 60
+    cycle = open_s + closed_s
+    first_open = ele['at'] if ele['state'] == 'open' else ele['at'] + closed_s
+    out = []
+    n = int((start - first_open) // cycle) - 1
+    while first_open + n * cycle - ELE_WARN <= end:
+        o = first_open + n * cycle
+        out += [(o - ELE_WARN, 'soon'), (o, 'open'), (o + open_s - ELE_WARN, 'closing'), (o + open_s, 'closed')]
+        n += 1
+    return sorted(e for e in out if start < e[0] <= end)
+
+
+def ele_next(ele, now, kind):
+    span = (ele['open_min'] + ele['closed_min']) * 60 + 1
+    return next(int(t) for t, k in ele_events(ele, now, now + span) if k == kind)
+
+
+def ele_is_open(ele, now):
+    return ele_next(ele, now, 'closed') < ele_next(ele, now, 'open')
+
+
+def ele_note(ele, now):
+    return '\n⚠️ Estimate: not synced for over 24h.' if now - ele['at'] > ELE_STALE else ''
+
+
+def check_ele(state, now=None):
+    ele = state.get('ele')
+    if not ele:
+        return
+    now = now or time.time()
+    due = [e for e in ele_events(ele, ele['checked'], now) if now - e[0] <= ELE_LATE]
+    ele['checked'] = now
+    for t, kind in due:
+        ele['sent'] = [kind, t]
+        at = {'soon': int(t + ELE_WARN), 'closing': int(t + ELE_WARN)}.get(kind)
+        text = {
+            'soon': f'🟣 **Ele biome** opens in 30 min (<t:{at}:t>)',
+            'open': f'🟢 **Ele biome** is now OPEN! Closes <t:{ele_next(ele, t, "closed")}:t>',
+            'closing': f'⚠️ **Ele biome** closes in 30 min (<t:{at}:t>). GET OUT before then: the barrier kills you and your tames',
+            'closed': f'🔴 **Ele biome** is now CLOSED. Opens again <t:{ele_next(ele, t, "open")}:t>',
+        }[kind]
+        send_to_discord(f'{text} · {ELE_SERVER}{ele_note(ele, now)}')
+
+
+def ele_command(state, parts, now=None):
+    now = now or time.time()
+    ele = state.get('ele')
+    what = parts[1].lower() if len(parts) > 1 else ''
+    what = {'opened': 'open', 'close': 'closed'}.get(what, what)
+    nums = [int(x) for x in parts[2:] if x.isdigit()]
+    if what in ('open', 'closed'):
+        ago = nums[0] if nums else 0
+        if ago > 1440:
+            send_to_discord('That is over a day ago. Sync when you next see it change.')
+            return
+        at = now - ago * 60
+        old = ele or {}
+        ele = {'open_min': old.get('open_min', ELE_MINUTES), 'closed_min': old.get('closed_min', ELE_MINUTES),
+               'state': what, 'at': at, 'checked': at - 1, 'sent': old.get('sent')}
+        sent = ele['sent']
+        if sent and sent[0] == what and now - sent[1] < 20 * 60:
+            ele['checked'] = now  # this change was already announced
+        state['ele'] = ele
+    elif what == 'length' and len(nums) == 2 and all(35 <= n <= 1440 for n in nums):
+        if not ele:
+            send_to_discord('Sync it first with `!ele open` or `!ele closed`.')
+            return
+        ele['open_min'], ele['closed_min'], ele['checked'] = nums[0], nums[1], now
+    elif what == 'off':
+        state.pop('ele', None)
+        send_to_discord('🟣 Ele biome alerts are off. Turn them on with `!ele open` or `!ele closed`.')
+        return
+    elif what:
+        send_to_discord('Usage: `!ele open` or `!ele closed` right when it changes (`!ele open 12` = 12 min ago), '
+                        '`!ele` to see the times, `!ele length 160 160` minutes open and closed, `!ele off`')
+        return
+    if not ele:
+        send_to_discord('🟣 Ele biome is not synced yet. When you see it change, type `!ele open` or `!ele closed`.')
+        return
+    is_open = ele_is_open(ele, now)
+    nxt = ele_next(ele, now, 'closed' if is_open else 'open')
+    opens, t = [], now
+    for _ in range(4):
+        t = ele_next(ele, t, 'open')
+        opens.append(f'<t:{t}:f>')
+    send_to_discord(f'🟣 **Ele biome · {ELE_SERVER}**: {"🟢 OPEN, closes" if is_open else "🔴 CLOSED, opens"} <t:{nxt}:t> (<t:{nxt}:R>)\n'
+                    f'Next openings: {", ".join(opens)}\n'
+                    f'Last sync <t:{int(ele["at"])}:R> · {ele["open_min"]} min open, {ele["closed_min"]} min closed{ele_note(ele, now)}')
+
+
 # ---------- main loop ----------
 
 state = load_state()
@@ -1137,12 +1244,14 @@ reported_errors = set()
 
 while time.time() < end_at:
     # a bug in one part must never stop the whole tracker: log it, tell Discord once, keep going
-    for step in ('commands', 'gens', 'servers', 'board', 'guide', 'welcome'):
+    for step in ('commands', 'gens', 'ele', 'servers', 'board', 'guide', 'welcome'):
         try:
             if step == 'commands' and channel_id and check_commands(state, channel_id):
                 next_server_check = 0  # new server added: check it right away
             elif step == 'gens':
                 check_gens(state)
+            elif step == 'ele':
+                check_ele(state)
             elif step == 'servers' and time.time() >= next_server_check:
                 next_server_check = time.time() + SERVER_POLL_SECONDS
                 check_servers(state)
